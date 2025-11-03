@@ -1,0 +1,838 @@
+[2025-10-12 06:58:05Z INFO AgentProcess] Agent package linux-x64.
+[2025-10-12 06:58:05Z INFO AgentProcess] Running on Linux (X64).
+[2025-10-12 06:58:05Z INFO AgentProcess] RuntimeInformation: Ubuntu 24.04.3 LTS.
+[2025-10-12 06:58:05Z INFO AgentProcess] Version: 4.261.0
+[2025-10-12 06:58:05Z INFO AgentProcess] Commit: 45f3f01c6d914d3e7d326f2e3d91aedd33886883
+[2025-10-12 06:58:05Z INFO AgentProcess] Culture: 
+[2025-10-12 06:58:05Z INFO AgentProcess] UI Culture: 
+[2025-10-12 06:58:05Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:58:05Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:58:05Z INFO AgentProcess] Validating directory permissions for: '/home/azureuser/myagent'
+[2025-10-12 06:58:05Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:58:05Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:58:05Z INFO AgentProcess] Successfully loaded 1 environment variables from .env file
+[2025-10-12 06:58:06Z INFO CommandSettings] Run {
+  "Commit": false,
+  "Diagnostics": false,
+  "RunOnce": false,
+  "StartupType": null,
+  "DebugMode": false,
+  "Help": false,
+  "Version": false
+}
+[2025-10-12 06:58:06Z INFO AgentProcess] Command line arguments parsed successfully - ready for command execution
+[2025-10-12 06:58:06Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:58:06Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:58:06Z INFO HostContext] Well known config file 'Proxy': '/home/azureuser/myagent/.proxy'
+[2025-10-12 06:58:06Z INFO VstsAgentWebProxy] No proxy setting found.
+[2025-10-12 06:58:06Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:58:06Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:58:06Z INFO HostContext] Well known config file 'Certificates': '/home/azureuser/myagent/.certificates'
+[2025-10-12 06:58:06Z INFO AgentCertificateManager] No certificate setting found.
+[2025-10-12 06:58:06Z INFO ConfigurationStore] currentAssemblyLocation: /home/azureuser/myagent/bin/Agent.Listener.dll
+[2025-10-12 06:58:06Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:58:06Z INFO ConfigurationStore] binPath: /home/azureuser/myagent/bin
+[2025-10-12 06:58:06Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:58:06Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:58:06Z INFO ConfigurationStore] RootFolder: /home/azureuser/myagent
+[2025-10-12 06:58:06Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:58:06Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:58:06Z INFO HostContext] Well known config file 'Agent': '/home/azureuser/myagent/.agent'
+[2025-10-12 06:58:06Z INFO ConfigurationStore] ConfigFilePath: /home/azureuser/myagent/.agent
+[2025-10-12 06:58:06Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:58:06Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:58:06Z INFO HostContext] Well known config file 'Credentials': '/home/azureuser/myagent/.credentials'
+[2025-10-12 06:58:06Z INFO ConfigurationStore] CredFilePath: /home/azureuser/myagent/.credentials
+[2025-10-12 06:58:06Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:58:06Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:58:06Z INFO HostContext] Well known config file 'Service': '/home/azureuser/myagent/.service'
+[2025-10-12 06:58:06Z INFO ConfigurationStore] ServiceConfigFilePath: /home/azureuser/myagent/.service
+[2025-10-12 06:58:06Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:58:06Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:58:06Z INFO HostContext] Well known config file 'Autologon': '/home/azureuser/myagent/.autologon'
+[2025-10-12 06:58:06Z INFO ConfigurationStore] AutoLogonSettingsFilePath: /home/azureuser/myagent/.autologon
+[2025-10-12 06:58:06Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:58:06Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:58:06Z INFO HostContext] Well known config file 'Options': '/home/azureuser/myagent/.options'
+[2025-10-12 06:58:06Z INFO ConfigurationStore] RuntimeOptionsFilePath: /home/azureuser/myagent/.options
+[2025-10-12 06:58:06Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:58:06Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:58:06Z INFO HostContext] Well known config file 'SetupInfo': '/home/azureuser/myagent/.setup_info'
+[2025-10-12 06:58:06Z INFO ConfigurationStore] SetupInfoFilePath: /home/azureuser/myagent/.setup_info
+[2025-10-12 06:58:06Z INFO Agent] Loading agent configuration from settings store
+[2025-10-12 06:58:06Z INFO ConfigurationManager] LoadSettings
+[2025-10-12 06:58:06Z INFO ConfigurationStore] IsConfigured()
+[2025-10-12 06:58:06Z INFO ConfigurationStore] IsConfigured: True
+[2025-10-12 06:58:06Z INFO ConfigurationManager] Is configured: True
+[2025-10-12 06:58:06Z INFO ConfigurationStore] Read setting file: 202 chars
+[2025-10-12 06:58:06Z INFO ConfigurationManager] Settings Loaded
+[2025-10-12 06:58:06Z INFO ConfigurationStore] IsServiceConfigured()
+[2025-10-12 06:58:06Z INFO ConfigurationStore] IsServiceConfigured: False
+[2025-10-12 06:58:06Z INFO ConfigurationStore] IsConfigured()
+[2025-10-12 06:58:06Z INFO ConfigurationStore] IsConfigured: True
+[2025-10-12 06:58:06Z INFO ConfigurationManager] Is configured: True
+[2025-10-12 06:58:06Z INFO Agent] Could not parse the argument value '' for StartupType. Defaulting to Manual
+[2025-10-12 06:58:06Z INFO Agent] Set agent startup type - Manual
+[2025-10-12 06:58:06Z INFO CommandSettings] Flag 'debug': 'False'
+[2025-10-12 06:58:06Z INFO ConfigurationStore] HasCredentials()
+[2025-10-12 06:58:06Z INFO ConfigurationStore] stored True
+[2025-10-12 06:58:06Z INFO CredentialManager] GetCredentialProvider
+[2025-10-12 06:58:06Z INFO CredentialManager] Creating type OAuth
+[2025-10-12 06:58:06Z INFO CredentialManager] Creating credential type: OAuth
+[2025-10-12 06:58:06Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:58:06Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:58:06Z INFO HostContext] Well known config file 'RSACredentials': '/home/azureuser/myagent/.credentials_rsaparams'
+[2025-10-12 06:58:06Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:58:06Z INFO ConfigurationManager] LoadSettings
+[2025-10-12 06:58:06Z INFO ConfigurationStore] IsConfigured()
+[2025-10-12 06:58:06Z INFO ConfigurationStore] IsConfigured: True
+[2025-10-12 06:58:06Z INFO ConfigurationManager] Is configured: True
+[2025-10-12 06:58:06Z INFO ConfigurationManager] Settings Loaded
+[2025-10-12 06:58:06Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-10-12 06:58:06Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Basic realm="https://tfsprodcin2.visualstudio.com/", Bearer, TFS-Federated
+X-TFS-ProcessId: f2a1aa88-dc76-4514-b32f-b7c298bd0b22
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+ActivityId: 0cad6268-63b7-4a69-968a-a011afa9691b
+X-TFS-Session: 1fc32114-2569-40b5-a93a-2f52992ce510
+X-VSS-E2EID: 5b5de582-34ba-45e5-9de0-d8154c414631
+X-VSS-SenderDeploymentId: aa671e66-2da2-b247-ea94-ede72b24f5c9
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodcin2.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/journey2azuredevops/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/journey2azuredevops/
+X-VSS-ResourceTenant: 00000000-0000-0000-0000-000000000000
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodcin1.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fjourney2azuredevops%2F_apis%2FconnectionData%3FconnectOptions%3D1%26lastChangeId%3D-1%26lastChangeId64%3D-1&redirect=1&hid=b6bdd078-a523-44ee-aff3-0f2f2bebdc29&context=eyJodCI6MiwiaGlkIjoiZWE0MTNmYWEtNTc0Yi00ZDQ4LTkyOWMtOTM1ZTI5YWFiODMzIiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90&lltid=b3514fae-2406-4267-9efe-60483e5d1fbd#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+Request-Context: appId=cid-v1:5123a874-15d5-4ee8-bd3f-81c7fb764bd6
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: FE0D7B7DF9FD44E68B79C6DD531AEB29 Ref B: MWH011020806036 Ref C: 2025-10-12T06:58:06Z
+Date: Sun, 12 Oct 2025 06:58:06 GMT
+
+[2025-10-12 06:58:06Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:58:06Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:58:08Z INFO VisualStudioServices] AAD Correlation ID for this token request: Unknown
+[2025-10-12 06:58:08Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-10-12 06:58:09Z INFO CommandSettings] Flag 'once': 'False'
+[2025-10-12 06:58:09Z INFO CommandSettings] Flag 'once': 'False'
+[2025-10-12 06:58:09Z INFO Agent] Entering main agent execution loop(0)
+[2025-10-12 06:58:09Z INFO ConfigurationStore] HasCredentials()
+[2025-10-12 06:58:09Z INFO ConfigurationStore] stored True
+[2025-10-12 06:58:09Z INFO CredentialManager] GetCredentialProvider
+[2025-10-12 06:58:09Z INFO CredentialManager] Creating type OAuth
+[2025-10-12 06:58:09Z INFO CredentialManager] Creating credential type: OAuth
+[2025-10-12 06:58:09Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:58:09Z INFO ConfigurationManager] LoadSettings
+[2025-10-12 06:58:09Z INFO ConfigurationStore] IsConfigured()
+[2025-10-12 06:58:09Z INFO ConfigurationStore] IsConfigured: True
+[2025-10-12 06:58:09Z INFO ConfigurationManager] Is configured: True
+[2025-10-12 06:58:09Z INFO ConfigurationManager] Settings Loaded
+[2025-10-12 06:58:09Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-10-12 06:58:09Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Basic realm="https://tfsprodcin2.visualstudio.com/", Bearer, TFS-Federated
+X-TFS-ProcessId: 7495865b-3765-479f-b893-53d2954de52f
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+ActivityId: 67464153-f6d5-44f0-b371-f8158ca929b5
+X-TFS-Session: 1fc32114-2569-40b5-a93a-2f52992ce510
+X-VSS-E2EID: 6b5cb444-7e19-48bf-8c52-c8a25aec81de
+X-VSS-SenderDeploymentId: aa671e66-2da2-b247-ea94-ede72b24f5c9
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodcin2.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/journey2azuredevops/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/journey2azuredevops/
+X-VSS-ResourceTenant: 00000000-0000-0000-0000-000000000000
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodcin1.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fjourney2azuredevops%2F_apis%2FconnectionData%3FconnectOptions%3D1%26lastChangeId%3D-1%26lastChangeId64%3D-1&redirect=1&hid=b6bdd078-a523-44ee-aff3-0f2f2bebdc29&context=eyJodCI6MiwiaGlkIjoiZWE0MTNmYWEtNTc0Yi00ZDQ4LTkyOWMtOTM1ZTI5YWFiODMzIiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90&lltid=2ebb4cf0-0f41-437f-ac6f-724eb3959db0#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+Request-Context: appId=cid-v1:5123a874-15d5-4ee8-bd3f-81c7fb764bd6
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: 736645E8FD5A41A9974AF665C0FA7795 Ref B: CO6AA3150219031 Ref C: 2025-10-12T06:58:09Z
+Date: Sun, 12 Oct 2025 06:58:09 GMT
+
+[2025-10-12 06:58:09Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:58:09Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:58:11Z INFO VisualStudioServices] AAD Correlation ID for this token request: Unknown
+[2025-10-12 06:58:11Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-10-12 06:58:12Z INFO Agent] Initializing message listener - establishing connection to Azure DevOps
+[2025-10-12 06:58:12Z INFO ConfigurationManager] LoadSettings
+[2025-10-12 06:58:12Z INFO ConfigurationStore] IsConfigured()
+[2025-10-12 06:58:12Z INFO ConfigurationStore] IsConfigured: True
+[2025-10-12 06:58:12Z INFO ConfigurationManager] Is configured: True
+[2025-10-12 06:58:12Z INFO ConfigurationManager] Settings Loaded
+[2025-10-12 06:58:12Z INFO MessageListener] {
+  "AcceptTeeEula": true,
+  "AgentId": 9,
+  "AgentName": "azureagent",
+  "PoolId": 10,
+  "PoolName": "azureagent",
+  "ServerUrl": "https://dev.azure.com/journey2azuredevops/",
+  "WorkFolder": "_work"
+}
+[2025-10-12 06:58:12Z INFO Terminal] WRITE LINE: Scanning for tool capabilities.
+[2025-10-12 06:58:12Z INFO ExtensionManager] Getting extensions for interface: 'Microsoft.VisualStudio.Services.Agent.Capabilities.ICapabilitiesProvider'
+[2025-10-12 06:58:12Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Capabilities.AgentCapabilitiesProvider, Microsoft.VisualStudio.Services.Agent
+[2025-10-12 06:58:12Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Capabilities.EnvironmentCapabilitiesProvider, Microsoft.VisualStudio.Services.Agent
+[2025-10-12 06:58:12Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Capabilities.NixCapabilitiesProvider, Microsoft.VisualStudio.Services.Agent
+[2025-10-12 06:58:12Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Capabilities.UserCapabilitiesProvider, Microsoft.VisualStudio.Services.Agent
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Adding '_': '/home/azureuser/myagent/bin/Agent.Listener'
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Adding 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus'
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Adding 'HOME': '/home/azureuser'
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Adding 'LANG': 'C.UTF-8'
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Adding 'LESSCLOSE': '/usr/bin/lesspipe %s %s'
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Adding 'LESSOPEN': '| /usr/bin/lesspipe %s'
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Adding 'LOGNAME': 'azureuser'
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Skipping: 'LS_COLORS'
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Adding 'OLDPWD': '/home/azureuser'
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Adding 'PATH': '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Adding 'PWD': '/home/azureuser/myagent'
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Adding 'SGX_AESM_ADDR': '1'
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Adding 'SHELL': '/bin/bash'
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Skipping: 'SHLVL'
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Adding 'SSH_CLIENT': '152.58.8.96 57173 22'
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Adding 'SSH_CONNECTION': '152.58.8.96 57173 10.0.0.4 22'
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Adding 'SSH_TTY': '/dev/pts/0'
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Skipping: 'TERM'
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Adding 'USER': 'azureuser'
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Adding 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop'
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Adding 'XDG_RUNTIME_DIR': '/run/user/1000'
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Adding 'XDG_SESSION_CLASS': 'user'
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Adding 'XDG_SESSION_ID': '13'
+[2025-10-12 06:58:12Z INFO EnvironmentCapabilitiesProvider] Adding 'XDG_SESSION_TYPE': 'tty'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'android'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Checking file: 'tools/android'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Checking file: '/home/azureuser/Library/Developer/Xamarin/android-sdk-macosx/tools/android'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'ant'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'waagent'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Location: '{matches.First()}'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Adding 'AzureGuestAgent': '/usr/sbin/waagent'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'bundle'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'clang'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'cmake'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'curl'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Location: '{matches.First()}'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Adding 'curl': '/usr/bin/curl'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'docker'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Location: '{matches.First()}'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Adding 'docker': '/usr/bin/docker'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'dotnet'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'git'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Location: '{matches.First()}'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Adding 'git': '/usr/bin/git'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'gulp'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'java'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'javac'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'make'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'mvn'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'xbuild'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Checking file: '/Library/Frameworks/Mono.framework/Commands/xbuild'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'msbuild'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Checking file: '/Library/Frameworks/Mono.framework/Commands/msbuild'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'node'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'nodejs'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'npm'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'python'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'python3'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Location: '{matches.First()}'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Adding 'python3': '/usr/bin/python3'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'sh'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Location: '{matches.First()}'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Adding 'sh': '/usr/bin/sh'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'svn'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'ruby'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'rake'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'svn'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'mdtool'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Checking file: '/Applications/Xamarin Studio.app/Contents/MacOS/mdtool'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Checking file: '/Applications/Visual Studio.app/Contents/MacOS/vstool'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'generator'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Checking file: '/Library/Frameworks/Xamarin.Android.framework/Commands/generator'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Checking file: '/Library/Frameworks/Xamarin.Android.framework/Versions/Current/Version'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Which: 'xcode-select'
+[2025-10-12 06:58:12Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:58:12Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:58:12Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:58:12Z INFO AgentCapabilitiesProvider] Adding 'Agent.Name': 'azureagent'
+[2025-10-12 06:58:12Z INFO AgentCapabilitiesProvider] Adding 'Agent.OS': 'Linux'
+[2025-10-12 06:58:12Z INFO AgentCapabilitiesProvider] Adding 'Agent.OSArchitecture': 'X64'
+[2025-10-12 06:58:12Z INFO AgentCapabilitiesProvider] Adding 'InteractiveSession': 'True'
+[2025-10-12 06:58:12Z INFO AgentCapabilitiesProvider] Adding 'Agent.Version': '4.261.0'
+[2025-10-12 06:58:12Z INFO AgentCapabilitiesProvider] Adding 'Agent.ComputerName': 'azureagent'
+[2025-10-12 06:58:12Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:58:12Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:58:12Z INFO AgentCapabilitiesProvider] Adding 'Agent.HomeDirectory': '/home/azureuser/myagent'
+[2025-10-12 06:58:12Z INFO MessageListener] Loading Credentials
+[2025-10-12 06:58:12Z INFO ConfigurationStore] HasCredentials()
+[2025-10-12 06:58:12Z INFO ConfigurationStore] stored True
+[2025-10-12 06:58:12Z INFO CredentialManager] GetCredentialProvider
+[2025-10-12 06:58:12Z INFO CredentialManager] Creating type OAuth
+[2025-10-12 06:58:12Z INFO CredentialManager] Creating credential type: OAuth
+[2025-10-12 06:58:12Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:58:12Z INFO Terminal] WRITE LINE: Connecting to the server.
+[2025-10-12 06:58:12Z INFO MessageListener] Attempt to create session.
+[2025-10-12 06:58:12Z INFO MessageListener] Connecting to the Agent Server...
+[2025-10-12 06:58:12Z INFO AgentServer] Establish connection with 100 seconds timeout.
+[2025-10-12 06:58:12Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-10-12 06:58:13Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Basic realm="https://tfsprodcin2.visualstudio.com/", Bearer, TFS-Federated
+X-TFS-ProcessId: 7495865b-3765-479f-b893-53d2954de52f
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+ActivityId: 674640a5-f6d5-44f0-b371-f8158ca929b5
+X-TFS-Session: 1fc32114-2569-40b5-a93a-2f52992ce510
+X-VSS-E2EID: 80640799-fa7c-43dd-84fe-27c5f32585d2
+X-VSS-SenderDeploymentId: aa671e66-2da2-b247-ea94-ede72b24f5c9
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodcin2.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/journey2azuredevops/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/journey2azuredevops/
+X-VSS-ResourceTenant: 00000000-0000-0000-0000-000000000000
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodcin1.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fjourney2azuredevops%2F_apis%2FconnectionData%3FconnectOptions%3D1%26lastChangeId%3D-1%26lastChangeId64%3D-1&redirect=1&hid=b6bdd078-a523-44ee-aff3-0f2f2bebdc29&context=eyJodCI6MiwiaGlkIjoiZWE0MTNmYWEtNTc0Yi00ZDQ4LTkyOWMtOTM1ZTI5YWFiODMzIiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90&lltid=50a74285-8776-4df8-afae-237a493669b4#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+Request-Context: appId=cid-v1:5123a874-15d5-4ee8-bd3f-81c7fb764bd6
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: 1DF78DB0537B4C6889E0864B1BA7FF91 Ref B: CO6AA3150218037 Ref C: 2025-10-12T06:58:12Z
+Date: Sun, 12 Oct 2025 06:58:13 GMT
+
+[2025-10-12 06:58:13Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:58:13Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:58:15Z INFO VisualStudioServices] AAD Correlation ID for this token request: Unknown
+[2025-10-12 06:58:15Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-10-12 06:58:16Z INFO AgentServer] Establish connection with 60 seconds timeout.
+[2025-10-12 06:58:16Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-10-12 06:58:16Z INFO AgentServer] Establish connection with 60 seconds timeout.
+[2025-10-12 06:58:16Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-10-12 06:58:17Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-10-12 06:58:17Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-10-12 06:58:18Z INFO MessageListener] VssConnection created
+[2025-10-12 06:58:18Z INFO MessageListener] Session created.
+[2025-10-12 06:58:18Z INFO Agent] Session created successfully - agent is now listening for jobs
+[2025-10-12 06:58:18Z INFO Terminal] WRITE LINE: 2025-10-12 06:58:18Z: Listening for Jobs
+[2025-10-12 06:58:18Z INFO Agent] Initializing job notification service for real-time updates
+[2025-10-12 06:58:18Z INFO JobDispatcher] JobDispatcher initialized - agent/worker IPC timeout: 30 seconds
+[2025-10-12 06:58:18Z INFO Agent] Starting message processing loop - agent ready to receive jobs
+[2025-10-12 06:58:18Z INFO Agent] Next message wait initiated - Agent ready to receive next message from server
+[2025-10-12 06:58:19Z INFO MessageListener] Sleeping for 12.262 seconds before retrying.
+[2025-10-12 06:58:23Z INFO MessageListener] Sent GetAgentMessage to keep alive agent 9, session 'dbc14346-c9de-464b-bcf3-80aa053ac8fe'.
+[2025-10-12 06:58:33Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:58:33Z INFO MessageListener] Message '19' received from session 'dbc14346-c9de-464b-bcf3-80aa053ac8fe'.
+[2025-10-12 06:58:33Z INFO Agent] Next message wait completed - Received message from server: PipelineAgentJobRequest
+[2025-10-12 06:58:33Z INFO Agent] Dispatching job to worker process for execution
+[2025-10-12 06:58:33Z INFO JobDispatcher] Job request 17 for plan 6993a190-74ee-4cbf-a86a-a8ca0a58dcc5 job bc7cb43a-70fa-576e-2362-6bc22be261b6 received.
+[2025-10-12 06:58:33Z INFO JobDispatcher] Starting Dispatcher(RunAsync)
+[2025-10-12 06:58:33Z INFO JobDispatcher] Starting job execution [JobId:bc7cb43a-70fa-576e-2362-6bc22be261b6, PlanId:6993a190-74ee-4cbf-a86a-a8ca0a58dcc5, DisplayName:Agent job]
+[2025-10-12 06:58:33Z INFO JobDispatcher] No previous job detected - this is the first job request. [JobId:bc7cb43a-70fa-576e-2362-6bc22be261b6]
+[2025-10-12 06:58:33Z INFO Terminal] WRITE LINE: 2025-10-12 06:58:33Z: Running job: Agent job
+[2025-10-12 06:58:33Z INFO JobDispatcher] Refreshing server connection before job execution [ConnectionType:JobRequest, Timeout:30s, JobId:bc7cb43a-70fa-576e-2362-6bc22be261b6]
+[2025-10-12 06:58:33Z INFO AgentServer] Refresh JobRequest VssConnection to get on a different AFD node.
+[2025-10-12 06:58:33Z INFO AgentServer] Establish connection with 30 seconds timeout.
+[2025-10-12 06:58:33Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-10-12 06:58:33Z INFO JobDispatcher] Job dispatcher setup complete [JobId:bc7cb43a-70fa-576e-2362-6bc22be261b6, QueuePosition:1, ActiveJobs:1, DispatchMode:Normal]
+[2025-10-12 06:58:33Z INFO Agent] Message deletion from queue initiated - Deleting processed message: 19
+[2025-10-12 06:58:33Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-10-12 06:58:34Z INFO JobDispatcher] Start renew job request 17 for job bc7cb43a-70fa-576e-2362-6bc22be261b6.
+[2025-10-12 06:58:34Z INFO JobDispatcher] Job request renewal process initiated [PoolId:10, RequestId:17, FirstRenewal:True]
+[2025-10-12 06:58:34Z INFO JobDispatcher] Waiting for first job request renewal to confirm [JobId:bc7cb43a-70fa-576e-2362-6bc22be261b6, RequestId:17]
+[2025-10-12 06:58:34Z INFO JobDispatcher] Successfully renew job request 17, job is valid till 10/12/2025 07:08:34
+[2025-10-12 06:58:34Z INFO JobDispatcher] Initializing worker process communication channel for job: bc7cb43a-70fa-576e-2362-6bc22be261b6
+[2025-10-12 06:58:34Z INFO ConfigurationStore] HasCredentials()
+[2025-10-12 06:58:34Z INFO ConfigurationStore] stored True
+[2025-10-12 06:58:34Z INFO CredentialManager] GetCredentialProvider
+[2025-10-12 06:58:34Z INFO CredentialManager] Creating type OAuth
+[2025-10-12 06:58:34Z INFO CredentialManager] Creating credential type: OAuth
+[2025-10-12 06:58:34Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:58:34Z INFO ConfigurationManager] LoadSettings
+[2025-10-12 06:58:34Z INFO ConfigurationStore] IsConfigured()
+[2025-10-12 06:58:34Z INFO ConfigurationStore] IsConfigured: True
+[2025-10-12 06:58:34Z INFO ConfigurationManager] Is configured: True
+[2025-10-12 06:58:34Z INFO ConfigurationManager] Settings Loaded
+[2025-10-12 06:58:34Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-10-12 06:58:34Z INFO Agent] Message deletion completed - Message 19 successfully removed from queue
+[2025-10-12 06:58:34Z INFO Agent] Message cleanup completed - Message reference cleared, ready for next message
+[2025-10-12 06:58:34Z INFO Agent] Next message wait initiated - Agent ready to receive next message from server
+[2025-10-12 06:58:34Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Basic realm="https://tfsprodcin2.visualstudio.com/", Bearer, TFS-Federated
+X-TFS-ProcessId: 55a2b312-6846-4e9d-8b2b-cd3ea7d8f28f
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+ActivityId: 0f5d0644-3ce1-47cb-81ff-eb3bb2c2ebe0
+X-TFS-Session: 1fc32114-2569-40b5-a93a-2f52992ce510
+X-VSS-E2EID: 9a915e17-ffb3-4633-8b80-d0723828e278
+X-VSS-SenderDeploymentId: aa671e66-2da2-b247-ea94-ede72b24f5c9
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodcin2.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/journey2azuredevops/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/journey2azuredevops/
+X-VSS-ResourceTenant: 00000000-0000-0000-0000-000000000000
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodcin1.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fjourney2azuredevops%2F_apis%2FconnectionData%3FconnectOptions%3D1%26lastChangeId%3D-1%26lastChangeId64%3D-1&redirect=1&hid=b6bdd078-a523-44ee-aff3-0f2f2bebdc29&context=eyJodCI6MiwiaGlkIjoiZWE0MTNmYWEtNTc0Yi00ZDQ4LTkyOWMtOTM1ZTI5YWFiODMzIiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90&lltid=a79d7709-c678-4eea-b5a8-45d860227151#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+Request-Context: appId=cid-v1:5123a874-15d5-4ee8-bd3f-81c7fb764bd6
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: 7744796118324869954DFAA50DC58D62 Ref B: CO6AA3150218033 Ref C: 2025-10-12T06:58:34Z
+Date: Sun, 12 Oct 2025 06:58:33 GMT
+
+[2025-10-12 06:58:34Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:58:34Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:58:36Z INFO VisualStudioServices] AAD Correlation ID for this token request: Unknown
+[2025-10-12 06:58:36Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-10-12 06:58:37Z INFO JobDispatcher] First job request renewal completed successfully [RequestId:17, InitialRenewal:True, Status:Confirmed]
+[2025-10-12 06:58:37Z INFO JobDispatcher] Starting process channel server for worker communication [JobId:bc7cb43a-70fa-576e-2362-6bc22be261b6]
+[2025-10-12 06:58:37Z INFO JobDispatcher] Setting up worker process output capture [JobId:bc7cb43a-70fa-576e-2362-6bc22be261b6]
+[2025-10-12 06:58:37Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:58:37Z INFO JobDispatcher] Creating worker process for job execution [Executable:/home/azureuser/myagent/bin/Agent.Worker, Arguments:spawnclient, PipeOut:164, PipeIn:167, JobId:bc7cb43a-70fa-576e-2362-6bc22be261b6]
+[2025-10-12 06:58:37Z INFO ProcessInvokerWrapper] Starting process:
+[2025-10-12 06:58:37Z INFO ProcessInvokerWrapper]   File name: '/home/azureuser/myagent/bin/Agent.Worker'
+[2025-10-12 06:58:37Z INFO ProcessInvokerWrapper]   Arguments: 'spawnclient 164 167'
+[2025-10-12 06:58:37Z INFO ProcessInvokerWrapper]   Working directory: '/home/azureuser/myagent/bin'
+[2025-10-12 06:58:37Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2025-10-12 06:58:37Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2025-10-12 06:58:37Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'True'
+[2025-10-12 06:58:37Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2025-10-12 06:58:37Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2025-10-12 06:58:37Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2025-10-12 06:58:37Z INFO ProcessInvokerWrapper]   High priority process: 'True'
+[2025-10-12 06:58:37Z INFO ProcessInvokerWrapper]   ContinueAfterCancelProcessTreeKillAttempt: 'False'
+[2025-10-12 06:58:37Z INFO ProcessInvokerWrapper]   Sigint timeout: '00:00:07.5000000'
+[2025-10-12 06:58:37Z INFO ProcessInvokerWrapper]   Sigterm timeout: '00:00:02.5000000'
+[2025-10-12 06:58:37Z INFO ProcessInvokerWrapper]   Try to use graceful shutdown: False
+[2025-10-12 06:58:37Z INFO ProcessInvokerWrapper] Process started with process id 6250, waiting for process exit.
+[2025-10-12 06:58:37Z INFO JobDispatcher] Worker process started successfully
+[2025-10-12 06:58:37Z INFO JobDispatcher] Sending job request message to worker process - job: bc7cb43a-70fa-576e-2362-6bc22be261b6, size: 49 KB
+[2025-10-12 06:58:37Z INFO JobDispatcher] Took 7 ms to send job message to worker
+[2025-10-12 06:58:37Z INFO JobNotification] Entering JobStarted Notification
+[2025-10-12 06:58:37Z INFO JobNotification] Entering StartMonitor
+[2025-10-12 06:58:54Z INFO MessageListener] Sent GetAgentMessage to keep alive agent 9, session 'dbc14346-c9de-464b-bcf3-80aa053ac8fe'.
+[2025-10-12 06:59:24Z INFO MessageListener] Sent GetAgentMessage to keep alive agent 9, session 'dbc14346-c9de-464b-bcf3-80aa053ac8fe'.
+[2025-10-12 06:59:24Z INFO MessageListener] Sleeping for 12.054 seconds before retrying.
+[2025-10-12 06:59:27Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-10-12 06:59:27Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-10-12 06:59:27Z INFO ProcessInvokerWrapper] Exited process 6250 with exit code 100
+[2025-10-12 06:59:27Z INFO ProcessInvokerWrapper] Finished process 6250 with exit code 100, and elapsed time 00:00:49.7877266.
+[2025-10-12 06:59:27Z INFO JobDispatcher] Worker process completion detected [JobId:bc7cb43a-70fa-576e-2362-6bc22be261b6, MonitoringMode:WorkerFinished, Action:ProcessResults]
+[2025-10-12 06:59:27Z INFO JobDispatcher] Worker finished for job bc7cb43a-70fa-576e-2362-6bc22be261b6. Code: 100
+[2025-10-12 06:59:27Z INFO JobDispatcher] Finish job request for job bc7cb43a-70fa-576e-2362-6bc22be261b6 with result: Succeeded
+[2025-10-12 06:59:27Z INFO Terminal] WRITE LINE: 2025-10-12 06:59:27Z: Job Agent job completed with result: Succeeded
+[2025-10-12 06:59:27Z INFO JobDispatcher] Stop renew job request for job bc7cb43a-70fa-576e-2362-6bc22be261b6.
+[2025-10-12 06:59:27Z INFO JobDispatcher] job renew has been canceled, stop renew job request 17.
+[2025-10-12 06:59:27Z INFO JobDispatcher] Job request completion initiated - Completing job request for job: bc7cb43a-70fa-576e-2362-6bc22be261b6
+[2025-10-12 06:59:27Z INFO JobDispatcher] Job request completion completed
+[2025-10-12 06:59:27Z INFO JobDispatcher] Next job readiness - Sending job completion notification for job: bc7cb43a-70fa-576e-2362-6bc22be261b6
+[2025-10-12 06:59:27Z INFO JobNotification] Entering JobCompleted Notification
+[2025-10-12 06:59:27Z INFO JobNotification] Entering EndMonitor
+[2025-10-12 06:59:27Z INFO JobDispatcher] Job dispatcher cleanup completed - Ready for next job after job: bc7cb43a-70fa-576e-2362-6bc22be261b6
+[2025-10-12 06:59:38Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:59:38Z INFO MessageListener] Message '20' received from session 'dbc14346-c9de-464b-bcf3-80aa053ac8fe'.
+[2025-10-12 06:59:38Z INFO Agent] Next message wait completed - Received message from server: PipelineAgentJobRequest
+[2025-10-12 06:59:38Z INFO Agent] Dispatching job to worker process for execution
+[2025-10-12 06:59:38Z INFO JobDispatcher] Job request 18 for plan 6747be0a-f6d5-44f0-b371-f8158ca929b5 job 3dc8fd7e-4368-5a92-293e-d53cefc8c4b3 received.
+[2025-10-12 06:59:38Z INFO JobDispatcher] Starting Dispatcher(RunAsync)
+[2025-10-12 06:59:38Z INFO JobDispatcher] Starting job execution [JobId:3dc8fd7e-4368-5a92-293e-d53cefc8c4b3, PlanId:6747be0a-f6d5-44f0-b371-f8158ca929b5, DisplayName:Build]
+[2025-10-12 06:59:38Z INFO JobDispatcher] EnsureDispatchFinished initiated [JobId:bc7cb43a-70fa-576e-2362-6bc22be261b6, RequestId:17, CancelRunningJob:False, IsCompleted:True]
+[2025-10-12 06:59:38Z INFO JobDispatcher] Normal dispatch completion wait initiated [JobId:bc7cb43a-70fa-576e-2362-6bc22be261b6, WorkerCompleted:True]
+[2025-10-12 06:59:38Z INFO JobDispatcher] Job request bc7cb43a-70fa-576e-2362-6bc22be261b6 processed succeed.
+[2025-10-12 06:59:38Z INFO JobDispatcher] Worker dispatcher cleanup completed [JobId:bc7cb43a-70fa-576e-2362-6bc22be261b6, RemovedFromDictionary:True, Disposed:True, ActiveJobs:0]
+[2025-10-12 06:59:38Z INFO JobDispatcher] Previous job cleanup completed - ready for new job execution
+[2025-10-12 06:59:38Z INFO Terminal] WRITE LINE: 2025-10-12 06:59:38Z: Running job: Build
+[2025-10-12 06:59:38Z INFO JobDispatcher] Refreshing server connection before job execution [ConnectionType:JobRequest, Timeout:30s, JobId:3dc8fd7e-4368-5a92-293e-d53cefc8c4b3]
+[2025-10-12 06:59:38Z INFO AgentServer] Refresh JobRequest VssConnection to get on a different AFD node.
+[2025-10-12 06:59:38Z INFO AgentServer] Establish connection with 30 seconds timeout.
+[2025-10-12 06:59:38Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-10-12 06:59:38Z INFO JobDispatcher] Job dispatcher setup complete [JobId:3dc8fd7e-4368-5a92-293e-d53cefc8c4b3, QueuePosition:1, ActiveJobs:1, DispatchMode:Normal]
+[2025-10-12 06:59:38Z INFO Agent] Message deletion from queue initiated - Deleting processed message: 20
+[2025-10-12 06:59:38Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-10-12 06:59:39Z INFO JobDispatcher] Start renew job request 18 for job 3dc8fd7e-4368-5a92-293e-d53cefc8c4b3.
+[2025-10-12 06:59:39Z INFO JobDispatcher] Job request renewal process initiated [PoolId:10, RequestId:18, FirstRenewal:True]
+[2025-10-12 06:59:39Z INFO JobDispatcher] Waiting for first job request renewal to confirm [JobId:3dc8fd7e-4368-5a92-293e-d53cefc8c4b3, RequestId:18]
+[2025-10-12 06:59:39Z INFO Agent] Message deletion completed - Message 20 successfully removed from queue
+[2025-10-12 06:59:39Z INFO Agent] Message cleanup completed - Message reference cleared, ready for next message
+[2025-10-12 06:59:39Z INFO Agent] Next message wait initiated - Agent ready to receive next message from server
+[2025-10-12 06:59:39Z INFO JobDispatcher] Successfully renew job request 18, job is valid till 10/12/2025 07:09:39
+[2025-10-12 06:59:39Z INFO JobDispatcher] Initializing worker process communication channel for job: 3dc8fd7e-4368-5a92-293e-d53cefc8c4b3
+[2025-10-12 06:59:39Z INFO ConfigurationStore] HasCredentials()
+[2025-10-12 06:59:39Z INFO ConfigurationStore] stored True
+[2025-10-12 06:59:39Z INFO CredentialManager] GetCredentialProvider
+[2025-10-12 06:59:39Z INFO CredentialManager] Creating type OAuth
+[2025-10-12 06:59:39Z INFO CredentialManager] Creating credential type: OAuth
+[2025-10-12 06:59:39Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:59:39Z INFO ConfigurationManager] LoadSettings
+[2025-10-12 06:59:39Z INFO ConfigurationStore] IsConfigured()
+[2025-10-12 06:59:39Z INFO ConfigurationStore] IsConfigured: True
+[2025-10-12 06:59:39Z INFO ConfigurationManager] Is configured: True
+[2025-10-12 06:59:39Z INFO ConfigurationManager] Settings Loaded
+[2025-10-12 06:59:39Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-10-12 06:59:40Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Basic realm="https://tfsprodcin2.visualstudio.com/", Bearer, TFS-Federated
+X-TFS-ProcessId: 55a2b312-6846-4e9d-8b2b-cd3ea7d8f28f
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+ActivityId: 0f5d198f-3ce1-47cb-81ff-eb3bb2c2ebe0
+X-TFS-Session: 1fc32114-2569-40b5-a93a-2f52992ce510
+X-VSS-E2EID: 6411d7d0-b9a5-4050-8357-097ee71955ef
+X-VSS-SenderDeploymentId: aa671e66-2da2-b247-ea94-ede72b24f5c9
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodcin2.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/journey2azuredevops/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/journey2azuredevops/
+X-VSS-ResourceTenant: 00000000-0000-0000-0000-000000000000
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodcin1.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fjourney2azuredevops%2F_apis%2FconnectionData%3FconnectOptions%3D1%26lastChangeId%3D-1%26lastChangeId64%3D-1&redirect=1&hid=b6bdd078-a523-44ee-aff3-0f2f2bebdc29&context=eyJodCI6MiwiaGlkIjoiZWE0MTNmYWEtNTc0Yi00ZDQ4LTkyOWMtOTM1ZTI5YWFiODMzIiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90&lltid=21c294d7-730b-44b3-8c43-93c0b7d436fc#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+Request-Context: appId=cid-v1:5123a874-15d5-4ee8-bd3f-81c7fb764bd6
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: 39CAB57194D74839B62BF18D0A533846 Ref B: MWH011020808040 Ref C: 2025-10-12T06:59:39Z
+Date: Sun, 12 Oct 2025 06:59:39 GMT
+
+[2025-10-12 06:59:40Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:59:40Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:59:41Z INFO VisualStudioServices] AAD Correlation ID for this token request: Unknown
+[2025-10-12 06:59:41Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-10-12 06:59:42Z INFO JobDispatcher] First job request renewal completed successfully [RequestId:18, InitialRenewal:True, Status:Confirmed]
+[2025-10-12 06:59:42Z INFO JobDispatcher] Starting process channel server for worker communication [JobId:3dc8fd7e-4368-5a92-293e-d53cefc8c4b3]
+[2025-10-12 06:59:42Z INFO JobDispatcher] Setting up worker process output capture [JobId:3dc8fd7e-4368-5a92-293e-d53cefc8c4b3]
+[2025-10-12 06:59:42Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:59:42Z INFO JobDispatcher] Creating worker process for job execution [Executable:/home/azureuser/myagent/bin/Agent.Worker, Arguments:spawnclient, PipeOut:158, PipeIn:165, JobId:3dc8fd7e-4368-5a92-293e-d53cefc8c4b3]
+[2025-10-12 06:59:42Z INFO ProcessInvokerWrapper] Starting process:
+[2025-10-12 06:59:42Z INFO ProcessInvokerWrapper]   File name: '/home/azureuser/myagent/bin/Agent.Worker'
+[2025-10-12 06:59:42Z INFO ProcessInvokerWrapper]   Arguments: 'spawnclient 158 165'
+[2025-10-12 06:59:42Z INFO ProcessInvokerWrapper]   Working directory: '/home/azureuser/myagent/bin'
+[2025-10-12 06:59:42Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2025-10-12 06:59:42Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2025-10-12 06:59:42Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'True'
+[2025-10-12 06:59:42Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2025-10-12 06:59:42Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2025-10-12 06:59:42Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2025-10-12 06:59:42Z INFO ProcessInvokerWrapper]   High priority process: 'True'
+[2025-10-12 06:59:42Z INFO ProcessInvokerWrapper]   ContinueAfterCancelProcessTreeKillAttempt: 'False'
+[2025-10-12 06:59:42Z INFO ProcessInvokerWrapper]   Sigint timeout: '00:00:07.5000000'
+[2025-10-12 06:59:42Z INFO ProcessInvokerWrapper]   Sigterm timeout: '00:00:02.5000000'
+[2025-10-12 06:59:42Z INFO ProcessInvokerWrapper]   Try to use graceful shutdown: False
+[2025-10-12 06:59:42Z INFO ProcessInvokerWrapper] Process started with process id 6377, waiting for process exit.
+[2025-10-12 06:59:42Z INFO JobDispatcher] Worker process started successfully
+[2025-10-12 06:59:42Z INFO JobDispatcher] Sending job request message to worker process - job: 3dc8fd7e-4368-5a92-293e-d53cefc8c4b3, size: 45 KB
+[2025-10-12 06:59:42Z INFO JobDispatcher] Took 1 ms to send job message to worker
+[2025-10-12 06:59:42Z INFO JobNotification] Entering JobStarted Notification
+[2025-10-12 06:59:42Z INFO JobNotification] Entering StartMonitor
+[2025-10-12 06:59:55Z INFO MessageListener] Sent GetAgentMessage to keep alive agent 9, session 'dbc14346-c9de-464b-bcf3-80aa053ac8fe'.
+[2025-10-12 07:00:25Z INFO MessageListener] Sent GetAgentMessage to keep alive agent 9, session 'dbc14346-c9de-464b-bcf3-80aa053ac8fe'.
+[2025-10-12 07:00:29Z INFO MessageListener] Sleeping for 5.409 seconds before retrying.
+[2025-10-12 07:00:38Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-10-12 07:00:38Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-10-12 07:00:38Z INFO ProcessInvokerWrapper] Exited process 6377 with exit code 100
+[2025-10-12 07:00:38Z INFO ProcessInvokerWrapper] Finished process 6377 with exit code 100, and elapsed time 00:00:56.1566758.
+[2025-10-12 07:00:38Z INFO JobDispatcher] Worker process completion detected [JobId:3dc8fd7e-4368-5a92-293e-d53cefc8c4b3, MonitoringMode:WorkerFinished, Action:ProcessResults]
+[2025-10-12 07:00:38Z INFO JobDispatcher] Worker finished for job 3dc8fd7e-4368-5a92-293e-d53cefc8c4b3. Code: 100
+[2025-10-12 07:00:38Z INFO JobDispatcher] Finish job request for job 3dc8fd7e-4368-5a92-293e-d53cefc8c4b3 with result: Succeeded
+[2025-10-12 07:00:38Z INFO Terminal] WRITE LINE: 2025-10-12 07:00:38Z: Job Build completed with result: Succeeded
+[2025-10-12 07:00:38Z INFO JobDispatcher] Stop renew job request for job 3dc8fd7e-4368-5a92-293e-d53cefc8c4b3.
+[2025-10-12 07:00:38Z INFO JobDispatcher] job renew has been canceled, stop renew job request 18.
+[2025-10-12 07:00:38Z INFO JobDispatcher] Job request completion initiated - Completing job request for job: 3dc8fd7e-4368-5a92-293e-d53cefc8c4b3
+[2025-10-12 07:00:38Z INFO JobDispatcher] Job request completion completed
+[2025-10-12 07:00:38Z INFO JobDispatcher] Next job readiness - Sending job completion notification for job: 3dc8fd7e-4368-5a92-293e-d53cefc8c4b3
+[2025-10-12 07:00:38Z INFO JobNotification] Entering JobCompleted Notification
+[2025-10-12 07:00:38Z INFO JobNotification] Entering EndMonitor
+[2025-10-12 07:00:38Z INFO JobDispatcher] Job dispatcher cleanup completed - Ready for next job after job: 3dc8fd7e-4368-5a92-293e-d53cefc8c4b3
+[2025-10-12 07:00:43Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 07:00:43Z INFO MessageListener] Message '21' received from session 'dbc14346-c9de-464b-bcf3-80aa053ac8fe'.
+[2025-10-12 07:00:43Z INFO Agent] Next message wait completed - Received message from server: PipelineAgentJobRequest
+[2025-10-12 07:00:43Z INFO Agent] Dispatching job to worker process for execution
+[2025-10-12 07:00:43Z INFO JobDispatcher] Job request 19 for plan 6747be0a-f6d5-44f0-b371-f8158ca929b5 job efea93b2-7ae0-5d70-a516-88eca9cc51a8 received.
+[2025-10-12 07:00:43Z INFO JobDispatcher] Starting Dispatcher(RunAsync)
+[2025-10-12 07:00:43Z INFO JobDispatcher] Starting job execution [JobId:efea93b2-7ae0-5d70-a516-88eca9cc51a8, PlanId:6747be0a-f6d5-44f0-b371-f8158ca929b5, DisplayName:Push]
+[2025-10-12 07:00:43Z INFO JobDispatcher] EnsureDispatchFinished initiated [JobId:3dc8fd7e-4368-5a92-293e-d53cefc8c4b3, RequestId:18, CancelRunningJob:False, IsCompleted:True]
+[2025-10-12 07:00:43Z INFO JobDispatcher] Normal dispatch completion wait initiated [JobId:3dc8fd7e-4368-5a92-293e-d53cefc8c4b3, WorkerCompleted:True]
+[2025-10-12 07:00:43Z INFO JobDispatcher] Job request 3dc8fd7e-4368-5a92-293e-d53cefc8c4b3 processed succeed.
+[2025-10-12 07:00:43Z INFO JobDispatcher] Worker dispatcher cleanup completed [JobId:3dc8fd7e-4368-5a92-293e-d53cefc8c4b3, RemovedFromDictionary:True, Disposed:True, ActiveJobs:0]
+[2025-10-12 07:00:43Z INFO JobDispatcher] Previous job cleanup completed - ready for new job execution
+[2025-10-12 07:00:43Z INFO Terminal] WRITE LINE: 2025-10-12 07:00:43Z: Running job: Push
+[2025-10-12 07:00:43Z INFO JobDispatcher] Refreshing server connection before job execution [ConnectionType:JobRequest, Timeout:30s, JobId:efea93b2-7ae0-5d70-a516-88eca9cc51a8]
+[2025-10-12 07:00:43Z INFO AgentServer] Refresh JobRequest VssConnection to get on a different AFD node.
+[2025-10-12 07:00:43Z INFO AgentServer] Establish connection with 30 seconds timeout.
+[2025-10-12 07:00:43Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-10-12 07:00:43Z INFO JobDispatcher] Job dispatcher setup complete [JobId:efea93b2-7ae0-5d70-a516-88eca9cc51a8, QueuePosition:1, ActiveJobs:1, DispatchMode:Normal]
+[2025-10-12 07:00:43Z INFO Agent] Message deletion from queue initiated - Deleting processed message: 21
+[2025-10-12 07:00:43Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-10-12 07:00:44Z INFO Agent] Message deletion completed - Message 21 successfully removed from queue
+[2025-10-12 07:00:44Z INFO Agent] Message cleanup completed - Message reference cleared, ready for next message
+[2025-10-12 07:00:44Z INFO Agent] Next message wait initiated - Agent ready to receive next message from server
+[2025-10-12 07:00:44Z INFO JobDispatcher] Start renew job request 19 for job efea93b2-7ae0-5d70-a516-88eca9cc51a8.
+[2025-10-12 07:00:44Z INFO JobDispatcher] Job request renewal process initiated [PoolId:10, RequestId:19, FirstRenewal:True]
+[2025-10-12 07:00:44Z INFO JobDispatcher] Waiting for first job request renewal to confirm [JobId:efea93b2-7ae0-5d70-a516-88eca9cc51a8, RequestId:19]
+[2025-10-12 07:00:45Z INFO JobDispatcher] Successfully renew job request 19, job is valid till 10/12/2025 07:10:44
+[2025-10-12 07:00:45Z INFO JobDispatcher] Initializing worker process communication channel for job: efea93b2-7ae0-5d70-a516-88eca9cc51a8
+[2025-10-12 07:00:45Z INFO ConfigurationStore] HasCredentials()
+[2025-10-12 07:00:45Z INFO ConfigurationStore] stored True
+[2025-10-12 07:00:45Z INFO CredentialManager] GetCredentialProvider
+[2025-10-12 07:00:45Z INFO CredentialManager] Creating type OAuth
+[2025-10-12 07:00:45Z INFO CredentialManager] Creating credential type: OAuth
+[2025-10-12 07:00:45Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 07:00:45Z INFO ConfigurationManager] LoadSettings
+[2025-10-12 07:00:45Z INFO ConfigurationStore] IsConfigured()
+[2025-10-12 07:00:45Z INFO ConfigurationStore] IsConfigured: True
+[2025-10-12 07:00:45Z INFO ConfigurationManager] Is configured: True
+[2025-10-12 07:00:45Z INFO ConfigurationManager] Settings Loaded
+[2025-10-12 07:00:45Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-10-12 07:00:45Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Basic realm="https://tfsprodcin2.visualstudio.com/", Bearer, TFS-Federated
+X-TFS-ProcessId: f2a1aa88-dc76-4514-b32f-b7c298bd0b22
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+ActivityId: 0cad5cd8-63b7-4a69-968a-a011afa9691b
+X-TFS-Session: 1fc32114-2569-40b5-a93a-2f52992ce510
+X-VSS-E2EID: e40d1160-ee4f-4385-9509-c66afd41f223
+X-VSS-SenderDeploymentId: aa671e66-2da2-b247-ea94-ede72b24f5c9
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodcin2.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/journey2azuredevops/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/journey2azuredevops/
+X-VSS-ResourceTenant: 00000000-0000-0000-0000-000000000000
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodcin1.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fjourney2azuredevops%2F_apis%2FconnectionData%3FconnectOptions%3D1%26lastChangeId%3D-1%26lastChangeId64%3D-1&redirect=1&hid=b6bdd078-a523-44ee-aff3-0f2f2bebdc29&context=eyJodCI6MiwiaGlkIjoiZWE0MTNmYWEtNTc0Yi00ZDQ4LTkyOWMtOTM1ZTI5YWFiODMzIiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90&lltid=db1de3d4-00ed-4616-a107-940ef111e311#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+Request-Context: appId=cid-v1:5123a874-15d5-4ee8-bd3f-81c7fb764bd6
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: 7CADA7D0C198419BA7411FAE32E4D34E Ref B: CO6AA3150218029 Ref C: 2025-10-12T07:00:45Z
+Date: Sun, 12 Oct 2025 07:00:45 GMT
+
+[2025-10-12 07:00:45Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 07:00:45Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 07:00:47Z INFO VisualStudioServices] AAD Correlation ID for this token request: Unknown
+[2025-10-12 07:00:47Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-10-12 07:00:48Z INFO JobDispatcher] First job request renewal completed successfully [RequestId:19, InitialRenewal:True, Status:Confirmed]
+[2025-10-12 07:00:48Z INFO JobDispatcher] Starting process channel server for worker communication [JobId:efea93b2-7ae0-5d70-a516-88eca9cc51a8]
+[2025-10-12 07:00:48Z INFO JobDispatcher] Setting up worker process output capture [JobId:efea93b2-7ae0-5d70-a516-88eca9cc51a8]
+[2025-10-12 07:00:48Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 07:00:48Z INFO JobDispatcher] Creating worker process for job execution [Executable:/home/azureuser/myagent/bin/Agent.Worker, Arguments:spawnclient, PipeOut:146, PipeIn:166, JobId:efea93b2-7ae0-5d70-a516-88eca9cc51a8]
+[2025-10-12 07:00:48Z INFO ProcessInvokerWrapper] Starting process:
+[2025-10-12 07:00:48Z INFO ProcessInvokerWrapper]   File name: '/home/azureuser/myagent/bin/Agent.Worker'
+[2025-10-12 07:00:48Z INFO ProcessInvokerWrapper]   Arguments: 'spawnclient 146 166'
+[2025-10-12 07:00:48Z INFO ProcessInvokerWrapper]   Working directory: '/home/azureuser/myagent/bin'
+[2025-10-12 07:00:48Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2025-10-12 07:00:48Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2025-10-12 07:00:48Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'True'
+[2025-10-12 07:00:48Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2025-10-12 07:00:48Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2025-10-12 07:00:48Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2025-10-12 07:00:48Z INFO ProcessInvokerWrapper]   High priority process: 'True'
+[2025-10-12 07:00:48Z INFO ProcessInvokerWrapper]   ContinueAfterCancelProcessTreeKillAttempt: 'False'
+[2025-10-12 07:00:48Z INFO ProcessInvokerWrapper]   Sigint timeout: '00:00:07.5000000'
+[2025-10-12 07:00:48Z INFO ProcessInvokerWrapper]   Sigterm timeout: '00:00:02.5000000'
+[2025-10-12 07:00:48Z INFO ProcessInvokerWrapper]   Try to use graceful shutdown: False
+[2025-10-12 07:00:48Z INFO ProcessInvokerWrapper] Process started with process id 6507, waiting for process exit.
+[2025-10-12 07:00:48Z INFO JobDispatcher] Worker process started successfully
+[2025-10-12 07:00:48Z INFO JobDispatcher] Sending job request message to worker process - job: efea93b2-7ae0-5d70-a516-88eca9cc51a8, size: 45 KB
+[2025-10-12 07:00:48Z INFO JobDispatcher] Took 0 ms to send job message to worker
+[2025-10-12 07:00:48Z INFO JobNotification] Entering JobStarted Notification
+[2025-10-12 07:00:48Z INFO JobNotification] Entering StartMonitor
+[2025-10-12 07:01:23Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-10-12 07:01:23Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-10-12 07:01:23Z INFO ProcessInvokerWrapper] Exited process 6507 with exit code 100
+[2025-10-12 07:01:23Z INFO ProcessInvokerWrapper] Finished process 6507 with exit code 100, and elapsed time 00:00:34.9734246.
+[2025-10-12 07:01:23Z INFO JobDispatcher] Worker process completion detected [JobId:efea93b2-7ae0-5d70-a516-88eca9cc51a8, MonitoringMode:WorkerFinished, Action:ProcessResults]
+[2025-10-12 07:01:23Z INFO JobDispatcher] Worker finished for job efea93b2-7ae0-5d70-a516-88eca9cc51a8. Code: 100
+[2025-10-12 07:01:23Z INFO JobDispatcher] Finish job request for job efea93b2-7ae0-5d70-a516-88eca9cc51a8 with result: Succeeded
+[2025-10-12 07:01:23Z INFO Terminal] WRITE LINE: 2025-10-12 07:01:23Z: Job Push completed with result: Succeeded
+[2025-10-12 07:01:23Z INFO JobDispatcher] Stop renew job request for job efea93b2-7ae0-5d70-a516-88eca9cc51a8.
+[2025-10-12 07:01:23Z INFO JobDispatcher] job renew has been canceled, stop renew job request 19.
+[2025-10-12 07:01:23Z INFO JobDispatcher] Job request completion initiated - Completing job request for job: efea93b2-7ae0-5d70-a516-88eca9cc51a8
+[2025-10-12 07:01:23Z INFO JobDispatcher] Job request completion completed
+[2025-10-12 07:01:23Z INFO JobDispatcher] Next job readiness - Sending job completion notification for job: efea93b2-7ae0-5d70-a516-88eca9cc51a8
+[2025-10-12 07:01:23Z INFO JobNotification] Entering JobCompleted Notification
+[2025-10-12 07:01:23Z INFO JobNotification] Entering EndMonitor
+[2025-10-12 07:01:23Z INFO JobDispatcher] Job dispatcher cleanup completed - Ready for next job after job: efea93b2-7ae0-5d70-a516-88eca9cc51a8
+[2025-10-12 07:01:34Z INFO MessageListener] Sleeping for 10.247 seconds before retrying.
+[2025-10-12 07:01:45Z INFO MessageListener] Sleeping for 5.184 seconds before retrying.
+[2025-10-12 07:01:45Z INFO MessageListener] Sent GetAgentMessage to keep alive agent 9, session 'dbc14346-c9de-464b-bcf3-80aa053ac8fe'.
+[2025-10-12 07:02:40Z INFO MessageListener] Sleeping for 14.79 seconds before retrying.
+[2025-10-12 07:03:06Z INFO MessageListener] Sent GetAgentMessage to keep alive agent 9, session 'dbc14346-c9de-464b-bcf3-80aa053ac8fe'.
+[2025-10-12 07:03:36Z INFO MessageListener] Sent GetAgentMessage to keep alive agent 9, session 'dbc14346-c9de-464b-bcf3-80aa053ac8fe'.
+[2025-10-12 07:03:45Z INFO MessageListener] Sleeping for 8.966 seconds before retrying.
+[2025-10-12 07:04:44Z INFO MessageListener] Sleeping for 12.916 seconds before retrying.
+[2025-10-12 07:04:56Z INFO MessageListener] Sent GetAgentMessage to keep alive agent 9, session 'dbc14346-c9de-464b-bcf3-80aa053ac8fe'.
+[2025-10-12 07:05:27Z INFO MessageListener] Sent GetAgentMessage to keep alive agent 9, session 'dbc14346-c9de-464b-bcf3-80aa053ac8fe'.
+[2025-10-12 07:05:47Z INFO MessageListener] Sleeping for 8.716 seconds before retrying.
+[2025-10-12 07:05:57Z INFO MessageListener] Sent GetAgentMessage to keep alive agent 9, session 'dbc14346-c9de-464b-bcf3-80aa053ac8fe'.
+[2025-10-12 07:06:27Z INFO MessageListener] Sent GetAgentMessage to keep alive agent 9, session 'dbc14346-c9de-464b-bcf3-80aa053ac8fe'.
+[2025-10-12 07:06:36Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 07:06:36Z INFO MessageListener] Message '22' received from session 'dbc14346-c9de-464b-bcf3-80aa053ac8fe'.
+[2025-10-12 07:06:36Z INFO Agent] Next message wait completed - Received message from server: PipelineAgentJobRequest
+[2025-10-12 07:06:36Z INFO Agent] Dispatching job to worker process for execution
+[2025-10-12 07:06:36Z INFO JobDispatcher] Job request 20 for plan af1eae73-f0e9-4faf-81e5-5a983ac0656d job d04eb04a-c45b-5bbb-f80b-3bcb45f96221 received.
+[2025-10-12 07:06:36Z INFO JobDispatcher] Starting Dispatcher(RunAsync)
+[2025-10-12 07:06:36Z INFO JobDispatcher] Starting job execution [JobId:d04eb04a-c45b-5bbb-f80b-3bcb45f96221, PlanId:af1eae73-f0e9-4faf-81e5-5a983ac0656d, DisplayName:Agent job]
+[2025-10-12 07:06:36Z INFO JobDispatcher] EnsureDispatchFinished initiated [JobId:efea93b2-7ae0-5d70-a516-88eca9cc51a8, RequestId:19, CancelRunningJob:False, IsCompleted:True]
+[2025-10-12 07:06:36Z INFO JobDispatcher] Normal dispatch completion wait initiated [JobId:efea93b2-7ae0-5d70-a516-88eca9cc51a8, WorkerCompleted:True]
+[2025-10-12 07:06:36Z INFO JobDispatcher] Job request efea93b2-7ae0-5d70-a516-88eca9cc51a8 processed succeed.
+[2025-10-12 07:06:36Z INFO JobDispatcher] Worker dispatcher cleanup completed [JobId:efea93b2-7ae0-5d70-a516-88eca9cc51a8, RemovedFromDictionary:True, Disposed:True, ActiveJobs:0]
+[2025-10-12 07:06:36Z INFO JobDispatcher] Previous job cleanup completed - ready for new job execution
+[2025-10-12 07:06:36Z INFO Terminal] WRITE LINE: 2025-10-12 07:06:36Z: Running job: Agent job
+[2025-10-12 07:06:36Z INFO JobDispatcher] Refreshing server connection before job execution [ConnectionType:JobRequest, Timeout:30s, JobId:d04eb04a-c45b-5bbb-f80b-3bcb45f96221]
+[2025-10-12 07:06:36Z INFO AgentServer] Refresh JobRequest VssConnection to get on a different AFD node.
+[2025-10-12 07:06:36Z INFO AgentServer] Establish connection with 30 seconds timeout.
+[2025-10-12 07:06:36Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-10-12 07:06:36Z INFO JobDispatcher] Job dispatcher setup complete [JobId:d04eb04a-c45b-5bbb-f80b-3bcb45f96221, QueuePosition:1, ActiveJobs:1, DispatchMode:Normal]
+[2025-10-12 07:06:36Z INFO Agent] Message deletion from queue initiated - Deleting processed message: 22
+[2025-10-12 07:06:37Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-10-12 07:06:38Z INFO JobDispatcher] Start renew job request 20 for job d04eb04a-c45b-5bbb-f80b-3bcb45f96221.
+[2025-10-12 07:06:38Z INFO JobDispatcher] Job request renewal process initiated [PoolId:10, RequestId:20, FirstRenewal:True]
+[2025-10-12 07:06:38Z INFO JobDispatcher] Waiting for first job request renewal to confirm [JobId:d04eb04a-c45b-5bbb-f80b-3bcb45f96221, RequestId:20]
+[2025-10-12 07:06:38Z INFO JobDispatcher] Successfully renew job request 20, job is valid till 10/12/2025 07:16:38
+[2025-10-12 07:06:38Z INFO JobDispatcher] Initializing worker process communication channel for job: d04eb04a-c45b-5bbb-f80b-3bcb45f96221
+[2025-10-12 07:06:38Z INFO ConfigurationStore] HasCredentials()
+[2025-10-12 07:06:38Z INFO ConfigurationStore] stored True
+[2025-10-12 07:06:38Z INFO CredentialManager] GetCredentialProvider
+[2025-10-12 07:06:38Z INFO CredentialManager] Creating type OAuth
+[2025-10-12 07:06:38Z INFO CredentialManager] Creating credential type: OAuth
+[2025-10-12 07:06:38Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 07:06:38Z INFO ConfigurationManager] LoadSettings
+[2025-10-12 07:06:38Z INFO ConfigurationStore] IsConfigured()
+[2025-10-12 07:06:38Z INFO ConfigurationStore] IsConfigured: True
+[2025-10-12 07:06:38Z INFO ConfigurationManager] Is configured: True
+[2025-10-12 07:06:38Z INFO ConfigurationManager] Settings Loaded
+[2025-10-12 07:06:38Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-10-12 07:06:38Z INFO Agent] Message deletion completed - Message 22 successfully removed from queue
+[2025-10-12 07:06:38Z INFO Agent] Message cleanup completed - Message reference cleared, ready for next message
+[2025-10-12 07:06:38Z INFO Agent] Next message wait initiated - Agent ready to receive next message from server
+[2025-10-12 07:06:38Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Basic realm="https://tfsprodcin2.visualstudio.com/", Bearer, TFS-Federated
+X-TFS-ProcessId: 55a2b312-6846-4e9d-8b2b-cd3ea7d8f28f
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+ActivityId: 0f5d61b0-3ce1-47cb-81ff-eb3bb2c2ebe0
+X-TFS-Session: 1fc32114-2569-40b5-a93a-2f52992ce510
+X-VSS-E2EID: 202f955d-4b5c-49cb-b405-f0492e040ae5
+X-VSS-SenderDeploymentId: aa671e66-2da2-b247-ea94-ede72b24f5c9
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodcin2.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/journey2azuredevops/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/journey2azuredevops/
+X-VSS-ResourceTenant: 00000000-0000-0000-0000-000000000000
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodcin1.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fjourney2azuredevops%2F_apis%2FconnectionData%3FconnectOptions%3D1%26lastChangeId%3D-1%26lastChangeId64%3D-1&redirect=1&hid=b6bdd078-a523-44ee-aff3-0f2f2bebdc29&context=eyJodCI6MiwiaGlkIjoiZWE0MTNmYWEtNTc0Yi00ZDQ4LTkyOWMtOTM1ZTI5YWFiODMzIiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90&lltid=76cdefab-f1e2-4ce3-b8fc-bc3b15f7c287#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+Request-Context: appId=cid-v1:5123a874-15d5-4ee8-bd3f-81c7fb764bd6
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: 8F5058EE930B4ABA9891E53D8C3306C4 Ref B: MWH011020806042 Ref C: 2025-10-12T07:06:38Z
+Date: Sun, 12 Oct 2025 07:06:38 GMT
+
+[2025-10-12 07:06:38Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 07:06:38Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 07:06:39Z INFO VisualStudioServices] AAD Correlation ID for this token request: Unknown
+[2025-10-12 07:06:40Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-10-12 07:06:41Z INFO JobDispatcher] First job request renewal completed successfully [RequestId:20, InitialRenewal:True, Status:Confirmed]
+[2025-10-12 07:06:41Z INFO JobDispatcher] Starting process channel server for worker communication [JobId:d04eb04a-c45b-5bbb-f80b-3bcb45f96221]
+[2025-10-12 07:06:41Z INFO JobDispatcher] Setting up worker process output capture [JobId:d04eb04a-c45b-5bbb-f80b-3bcb45f96221]
+[2025-10-12 07:06:41Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 07:06:41Z INFO JobDispatcher] Creating worker process for job execution [Executable:/home/azureuser/myagent/bin/Agent.Worker, Arguments:spawnclient, PipeOut:158, PipeIn:165, JobId:d04eb04a-c45b-5bbb-f80b-3bcb45f96221]
+[2025-10-12 07:06:41Z INFO ProcessInvokerWrapper] Starting process:
+[2025-10-12 07:06:41Z INFO ProcessInvokerWrapper]   File name: '/home/azureuser/myagent/bin/Agent.Worker'
+[2025-10-12 07:06:41Z INFO ProcessInvokerWrapper]   Arguments: 'spawnclient 158 165'
+[2025-10-12 07:06:41Z INFO ProcessInvokerWrapper]   Working directory: '/home/azureuser/myagent/bin'
+[2025-10-12 07:06:41Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2025-10-12 07:06:41Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2025-10-12 07:06:41Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'True'
+[2025-10-12 07:06:41Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2025-10-12 07:06:41Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2025-10-12 07:06:41Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2025-10-12 07:06:41Z INFO ProcessInvokerWrapper]   High priority process: 'True'
+[2025-10-12 07:06:41Z INFO ProcessInvokerWrapper]   ContinueAfterCancelProcessTreeKillAttempt: 'False'
+[2025-10-12 07:06:41Z INFO ProcessInvokerWrapper]   Sigint timeout: '00:00:07.5000000'
+[2025-10-12 07:06:41Z INFO ProcessInvokerWrapper]   Sigterm timeout: '00:00:02.5000000'
+[2025-10-12 07:06:41Z INFO ProcessInvokerWrapper]   Try to use graceful shutdown: False
+[2025-10-12 07:06:41Z INFO ProcessInvokerWrapper] Process started with process id 6666, waiting for process exit.
+[2025-10-12 07:06:41Z INFO JobDispatcher] Worker process started successfully
+[2025-10-12 07:06:41Z INFO JobDispatcher] Sending job request message to worker process - job: d04eb04a-c45b-5bbb-f80b-3bcb45f96221, size: 49 KB
+[2025-10-12 07:06:41Z INFO JobDispatcher] Took 0 ms to send job message to worker
+[2025-10-12 07:06:41Z INFO JobNotification] Entering JobStarted Notification
+[2025-10-12 07:06:41Z INFO JobNotification] Entering StartMonitor
+[2025-10-12 07:07:16Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-10-12 07:07:16Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-10-12 07:07:16Z INFO ProcessInvokerWrapper] Exited process 6666 with exit code 100
+[2025-10-12 07:07:16Z INFO ProcessInvokerWrapper] Finished process 6666 with exit code 100, and elapsed time 00:00:35.2453565.
+[2025-10-12 07:07:16Z INFO JobDispatcher] Worker process completion detected [JobId:d04eb04a-c45b-5bbb-f80b-3bcb45f96221, MonitoringMode:WorkerFinished, Action:ProcessResults]
+[2025-10-12 07:07:16Z INFO JobDispatcher] Worker finished for job d04eb04a-c45b-5bbb-f80b-3bcb45f96221. Code: 100
+[2025-10-12 07:07:16Z INFO JobDispatcher] Finish job request for job d04eb04a-c45b-5bbb-f80b-3bcb45f96221 with result: Succeeded
+[2025-10-12 07:07:16Z INFO Terminal] WRITE LINE: 2025-10-12 07:07:16Z: Job Agent job completed with result: Succeeded
+[2025-10-12 07:07:16Z INFO JobDispatcher] Stop renew job request for job d04eb04a-c45b-5bbb-f80b-3bcb45f96221.
+[2025-10-12 07:07:16Z INFO JobDispatcher] job renew has been canceled, stop renew job request 20.
+[2025-10-12 07:07:16Z INFO JobDispatcher] Job request completion initiated - Completing job request for job: d04eb04a-c45b-5bbb-f80b-3bcb45f96221
+[2025-10-12 07:07:16Z INFO JobDispatcher] Job request completion completed
+[2025-10-12 07:07:16Z INFO JobDispatcher] Next job readiness - Sending job completion notification for job: d04eb04a-c45b-5bbb-f80b-3bcb45f96221
+[2025-10-12 07:07:16Z INFO JobNotification] Entering JobCompleted Notification
+[2025-10-12 07:07:16Z INFO JobNotification] Entering EndMonitor
+[2025-10-12 07:07:16Z INFO JobDispatcher] Job dispatcher cleanup completed - Ready for next job after job: d04eb04a-c45b-5bbb-f80b-3bcb45f96221
+[2025-10-12 07:07:28Z INFO MessageListener] Sleeping for 6.852 seconds before retrying.
+[2025-10-12 07:07:47Z INFO MessageListener] Sent GetAgentMessage to keep alive agent 9, session 'dbc14346-c9de-464b-bcf3-80aa053ac8fe'.
+[2025-10-12 07:08:25Z INFO MessageListener] Sleeping for 8.844 seconds before retrying.
+[2025-10-12 07:09:08Z INFO MessageListener] Sent GetAgentMessage to keep alive agent 9, session 'dbc14346-c9de-464b-bcf3-80aa053ac8fe'.
+[2025-10-12 07:09:24Z INFO MessageListener] Sleeping for 5.557 seconds before retrying.
+[2025-10-12 07:10:20Z INFO MessageListener] Sleeping for 13.437 seconds before retrying.
+[2025-10-12 07:10:28Z INFO MessageListener] Sent GetAgentMessage to keep alive agent 9, session 'dbc14346-c9de-464b-bcf3-80aa053ac8fe'.
+[2025-10-12 07:11:24Z INFO MessageListener] Sleeping for 10.551 seconds before retrying.
+[2025-10-12 07:11:48Z INFO MessageListener] Sent GetAgentMessage to keep alive agent 9, session 'dbc14346-c9de-464b-bcf3-80aa053ac8fe'.
+[2025-10-12 07:12:05Z INFO Terminal] WRITE LINE: Exiting...
+[2025-10-12 07:12:05Z INFO ConfigurationStore] IsServiceConfigured()
+[2025-10-12 07:12:05Z INFO ConfigurationStore] IsServiceConfigured: False
+[2025-10-12 07:12:05Z INFO HostContext] Agent will be shutdown for UserCancelled
+[2025-10-12 07:12:05Z WARN VisualStudioServices] GET request to https://dev.azure.com/journey2azuredevops/_apis/distributedtask/pools/10/messages has been cancelled.
+[2025-10-12 07:12:05Z INFO MessageListener] Get next message has been cancelled.
+[2025-10-12 07:12:05Z INFO Agent] Message deletion skipped - Either skip flag set or no message to delete
+[2025-10-12 07:12:05Z INFO Agent] Beginning agent shutdown sequence - cleaning up resources
+[2025-10-12 07:12:05Z INFO Agent] Shutting down job dispatcher - terminating active jobs
+[2025-10-12 07:12:05Z INFO JobDispatcher] JobDispatcher shutdown initiated [ActiveJobs:1, QueuedJobs:1]
+[2025-10-12 07:12:05Z INFO JobDispatcher] Waiting for worker completion and cancelling any running jobs for job: d04eb04a-c45b-5bbb-f80b-3bcb45f96221
+[2025-10-12 07:12:05Z INFO JobDispatcher] EnsureDispatchFinished initiated [JobId:d04eb04a-c45b-5bbb-f80b-3bcb45f96221, RequestId:20, CancelRunningJob:True, IsCompleted:True]
+[2025-10-12 07:12:05Z INFO JobDispatcher] Normal dispatch completion wait initiated [JobId:d04eb04a-c45b-5bbb-f80b-3bcb45f96221, WorkerCompleted:True]
+[2025-10-12 07:12:05Z INFO JobDispatcher] Job request d04eb04a-c45b-5bbb-f80b-3bcb45f96221 processed succeed.
+[2025-10-12 07:12:05Z INFO JobDispatcher] Worker dispatcher cleanup completed [JobId:d04eb04a-c45b-5bbb-f80b-3bcb45f96221, RemovedFromDictionary:True, Disposed:True, ActiveJobs:0]
+[2025-10-12 07:12:05Z INFO JobDispatcher] Worker process shutdown completed successfully for job: d04eb04a-c45b-5bbb-f80b-3bcb45f96221
+[2025-10-12 07:12:05Z INFO JobDispatcher] JobDispatcher shutdown completed - all worker processes terminated
+[2025-10-12 07:12:05Z INFO Agent] Cleaning up agent listener session - disconnecting from Azure DevOps
+[2025-10-12 07:12:05Z INFO AgentProcess] Agent execution cancelled - graceful shutdown requested

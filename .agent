@@ -1,0 +1,9 @@
+﻿{
+  "acceptTeeEula": true,
+  "agentId": 9,
+  "agentName": "azureagent",
+  "poolId": 10,
+  "poolName": "azureagent",
+  "serverUrl": "https://dev.azure.com/journey2azuredevops/",
+  "workFolder": "_work"
+}

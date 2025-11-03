@@ -1,0 +1,376 @@
+[2025-10-12 06:47:39Z INFO AgentProcess] Agent package linux-x64.
+[2025-10-12 06:47:39Z INFO AgentProcess] Running on Linux (X64).
+[2025-10-12 06:47:39Z INFO AgentProcess] RuntimeInformation: Ubuntu 24.04.3 LTS.
+[2025-10-12 06:47:39Z INFO AgentProcess] Version: 4.261.0
+[2025-10-12 06:47:39Z INFO AgentProcess] Commit: 45f3f01c6d914d3e7d326f2e3d91aedd33886883
+[2025-10-12 06:47:39Z INFO AgentProcess] Culture: 
+[2025-10-12 06:47:39Z INFO AgentProcess] UI Culture: 
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:47:39Z INFO AgentProcess] Validating directory permissions for: '/home/azureuser/myagent'
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:47:39Z INFO AgentProcess] Successfully loaded 1 environment variables from .env file
+[2025-10-12 06:47:39Z INFO CommandSettings] Run {
+  "Commit": false,
+  "Diagnostics": false,
+  "RunOnce": false,
+  "StartupType": null,
+  "DebugMode": false,
+  "Help": false,
+  "Version": false
+}
+[2025-10-12 06:47:39Z INFO AgentProcess] Command line arguments parsed successfully - ready for command execution
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:47:39Z INFO HostContext] Well known config file 'Proxy': '/home/azureuser/myagent/.proxy'
+[2025-10-12 06:47:39Z INFO VstsAgentWebProxy] No proxy setting found.
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:47:39Z INFO HostContext] Well known config file 'Certificates': '/home/azureuser/myagent/.certificates'
+[2025-10-12 06:47:39Z INFO AgentCertificateManager] No certificate setting found.
+[2025-10-12 06:47:39Z INFO ConfigurationStore] currentAssemblyLocation: /home/azureuser/myagent/bin/Agent.Listener.dll
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:47:39Z INFO ConfigurationStore] binPath: /home/azureuser/myagent/bin
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:47:39Z INFO ConfigurationStore] RootFolder: /home/azureuser/myagent
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:47:39Z INFO HostContext] Well known config file 'Agent': '/home/azureuser/myagent/.agent'
+[2025-10-12 06:47:39Z INFO ConfigurationStore] ConfigFilePath: /home/azureuser/myagent/.agent
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:47:39Z INFO HostContext] Well known config file 'Credentials': '/home/azureuser/myagent/.credentials'
+[2025-10-12 06:47:39Z INFO ConfigurationStore] CredFilePath: /home/azureuser/myagent/.credentials
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:47:39Z INFO HostContext] Well known config file 'Service': '/home/azureuser/myagent/.service'
+[2025-10-12 06:47:39Z INFO ConfigurationStore] ServiceConfigFilePath: /home/azureuser/myagent/.service
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:47:39Z INFO HostContext] Well known config file 'Autologon': '/home/azureuser/myagent/.autologon'
+[2025-10-12 06:47:39Z INFO ConfigurationStore] AutoLogonSettingsFilePath: /home/azureuser/myagent/.autologon
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:47:39Z INFO HostContext] Well known config file 'Options': '/home/azureuser/myagent/.options'
+[2025-10-12 06:47:39Z INFO ConfigurationStore] RuntimeOptionsFilePath: /home/azureuser/myagent/.options
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:47:39Z INFO HostContext] Well known config file 'SetupInfo': '/home/azureuser/myagent/.setup_info'
+[2025-10-12 06:47:39Z INFO ConfigurationStore] SetupInfoFilePath: /home/azureuser/myagent/.setup_info
+[2025-10-12 06:47:39Z INFO Agent] Loading agent configuration from settings store
+[2025-10-12 06:47:39Z INFO ConfigurationManager] LoadSettings
+[2025-10-12 06:47:39Z INFO ConfigurationStore] IsConfigured()
+[2025-10-12 06:47:39Z INFO ConfigurationStore] IsConfigured: True
+[2025-10-12 06:47:39Z INFO ConfigurationManager] Is configured: True
+[2025-10-12 06:47:39Z INFO ConfigurationStore] Read setting file: 199 chars
+[2025-10-12 06:47:39Z INFO ConfigurationManager] Settings Loaded
+[2025-10-12 06:47:39Z INFO ConfigurationStore] IsServiceConfigured()
+[2025-10-12 06:47:39Z INFO ConfigurationStore] IsServiceConfigured: False
+[2025-10-12 06:47:39Z INFO ConfigurationStore] IsConfigured()
+[2025-10-12 06:47:39Z INFO ConfigurationStore] IsConfigured: True
+[2025-10-12 06:47:39Z INFO ConfigurationManager] Is configured: True
+[2025-10-12 06:47:39Z INFO Agent] Could not parse the argument value '' for StartupType. Defaulting to Manual
+[2025-10-12 06:47:39Z INFO Agent] Set agent startup type - Manual
+[2025-10-12 06:47:39Z INFO CommandSettings] Flag 'debug': 'False'
+[2025-10-12 06:47:39Z INFO ConfigurationStore] HasCredentials()
+[2025-10-12 06:47:39Z INFO ConfigurationStore] stored True
+[2025-10-12 06:47:39Z INFO CredentialManager] GetCredentialProvider
+[2025-10-12 06:47:39Z INFO CredentialManager] Creating type OAuth
+[2025-10-12 06:47:39Z INFO CredentialManager] Creating credential type: OAuth
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:47:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:47:39Z INFO HostContext] Well known config file 'RSACredentials': '/home/azureuser/myagent/.credentials_rsaparams'
+[2025-10-12 06:47:39Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:47:39Z INFO ConfigurationManager] LoadSettings
+[2025-10-12 06:47:39Z INFO ConfigurationStore] IsConfigured()
+[2025-10-12 06:47:39Z INFO ConfigurationStore] IsConfigured: True
+[2025-10-12 06:47:39Z INFO ConfigurationManager] Is configured: True
+[2025-10-12 06:47:39Z INFO ConfigurationManager] Settings Loaded
+[2025-10-12 06:47:39Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-10-12 06:47:40Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Basic realm="https://tfsprodcin2.visualstudio.com/", Bearer, TFS-Federated
+X-TFS-ProcessId: 7495865b-3765-479f-b893-53d2954de52f
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+ActivityId: 6747dd9a-f6d5-44f0-b371-f8158ca929b5
+X-TFS-Session: f466870d-c83a-4bb5-9747-0b2b3657b113
+X-VSS-E2EID: a76ff6d2-8864-4ee4-bf36-5742e4db44bb
+X-VSS-SenderDeploymentId: aa671e66-2da2-b247-ea94-ede72b24f5c9
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodcin2.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/journey2azuredevops/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/journey2azuredevops/
+X-VSS-ResourceTenant: 00000000-0000-0000-0000-000000000000
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodcin1.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fjourney2azuredevops%2F_apis%2FconnectionData%3FconnectOptions%3D1%26lastChangeId%3D-1%26lastChangeId64%3D-1&redirect=1&hid=b6bdd078-a523-44ee-aff3-0f2f2bebdc29&context=eyJodCI6MiwiaGlkIjoiZWE0MTNmYWEtNTc0Yi00ZDQ4LTkyOWMtOTM1ZTI5YWFiODMzIiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90&lltid=6d630654-ade6-4415-bd6f-d6478c73abf1#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+Request-Context: appId=cid-v1:5123a874-15d5-4ee8-bd3f-81c7fb764bd6
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: CCAE659BB08543C58B6A8B88CA7E658C Ref B: CO6AA3150219019 Ref C: 2025-10-12T06:47:40Z
+Date: Sun, 12 Oct 2025 06:47:40 GMT
+
+[2025-10-12 06:47:40Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:47:40Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:47:42Z INFO VisualStudioServices] AAD Correlation ID for this token request: Unknown
+[2025-10-12 06:47:42Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-10-12 06:47:43Z INFO CommandSettings] Flag 'once': 'False'
+[2025-10-12 06:47:43Z INFO CommandSettings] Flag 'once': 'False'
+[2025-10-12 06:47:43Z INFO Agent] Entering main agent execution loop(0)
+[2025-10-12 06:47:43Z INFO ConfigurationStore] HasCredentials()
+[2025-10-12 06:47:43Z INFO ConfigurationStore] stored True
+[2025-10-12 06:47:43Z INFO CredentialManager] GetCredentialProvider
+[2025-10-12 06:47:43Z INFO CredentialManager] Creating type OAuth
+[2025-10-12 06:47:43Z INFO CredentialManager] Creating credential type: OAuth
+[2025-10-12 06:47:43Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:47:43Z INFO ConfigurationManager] LoadSettings
+[2025-10-12 06:47:43Z INFO ConfigurationStore] IsConfigured()
+[2025-10-12 06:47:43Z INFO ConfigurationStore] IsConfigured: True
+[2025-10-12 06:47:43Z INFO ConfigurationManager] Is configured: True
+[2025-10-12 06:47:43Z INFO ConfigurationManager] Settings Loaded
+[2025-10-12 06:47:43Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-10-12 06:47:44Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Basic realm="https://tfsprodcin2.visualstudio.com/", Bearer, TFS-Federated
+X-TFS-ProcessId: 55a2b312-6846-4e9d-8b2b-cd3ea7d8f28f
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+ActivityId: 0f5e844c-3ce1-47cb-81ff-eb3bb2c2ebe0
+X-TFS-Session: f466870d-c83a-4bb5-9747-0b2b3657b113
+X-VSS-E2EID: e9598958-f774-489d-87c6-46bd0047ad1e
+X-VSS-SenderDeploymentId: aa671e66-2da2-b247-ea94-ede72b24f5c9
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodcin2.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/journey2azuredevops/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/journey2azuredevops/
+X-VSS-ResourceTenant: 00000000-0000-0000-0000-000000000000
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodcin1.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fjourney2azuredevops%2F_apis%2FconnectionData%3FconnectOptions%3D1%26lastChangeId%3D-1%26lastChangeId64%3D-1&redirect=1&hid=b6bdd078-a523-44ee-aff3-0f2f2bebdc29&context=eyJodCI6MiwiaGlkIjoiZWE0MTNmYWEtNTc0Yi00ZDQ4LTkyOWMtOTM1ZTI5YWFiODMzIiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90&lltid=f7d55526-9229-4549-a099-de73255a0c83#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+Request-Context: appId=cid-v1:5123a874-15d5-4ee8-bd3f-81c7fb764bd6
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: 7D0568F5CA504F30B7B25C24BE146B13 Ref B: CO6AA3150218025 Ref C: 2025-10-12T06:47:43Z
+Date: Sun, 12 Oct 2025 06:47:44 GMT
+
+[2025-10-12 06:47:44Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:47:44Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:47:45Z INFO VisualStudioServices] AAD Correlation ID for this token request: Unknown
+[2025-10-12 06:47:46Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-10-12 06:47:47Z INFO Agent] Initializing message listener - establishing connection to Azure DevOps
+[2025-10-12 06:47:47Z INFO ConfigurationManager] LoadSettings
+[2025-10-12 06:47:47Z INFO ConfigurationStore] IsConfigured()
+[2025-10-12 06:47:47Z INFO ConfigurationStore] IsConfigured: True
+[2025-10-12 06:47:47Z INFO ConfigurationManager] Is configured: True
+[2025-10-12 06:47:47Z INFO ConfigurationManager] Settings Loaded
+[2025-10-12 06:47:47Z INFO MessageListener] {
+  "AcceptTeeEula": true,
+  "AgentId": 11,
+  "AgentName": "azureagent",
+  "PoolId": 1,
+  "PoolName": "Default",
+  "ServerUrl": "https://dev.azure.com/journey2azuredevops/",
+  "WorkFolder": "_work"
+}
+[2025-10-12 06:47:47Z INFO Terminal] WRITE LINE: Scanning for tool capabilities.
+[2025-10-12 06:47:47Z INFO ExtensionManager] Getting extensions for interface: 'Microsoft.VisualStudio.Services.Agent.Capabilities.ICapabilitiesProvider'
+[2025-10-12 06:47:47Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Capabilities.AgentCapabilitiesProvider, Microsoft.VisualStudio.Services.Agent
+[2025-10-12 06:47:47Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Capabilities.EnvironmentCapabilitiesProvider, Microsoft.VisualStudio.Services.Agent
+[2025-10-12 06:47:47Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Capabilities.NixCapabilitiesProvider, Microsoft.VisualStudio.Services.Agent
+[2025-10-12 06:47:47Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Capabilities.UserCapabilitiesProvider, Microsoft.VisualStudio.Services.Agent
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Adding '_': '/home/azureuser/myagent/bin/Agent.Listener'
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Adding 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus'
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Adding 'HOME': '/home/azureuser'
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Adding 'LANG': 'C.UTF-8'
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Adding 'LESSCLOSE': '/usr/bin/lesspipe %s %s'
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Adding 'LESSOPEN': '| /usr/bin/lesspipe %s'
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Adding 'LOGNAME': 'azureuser'
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Skipping: 'LS_COLORS'
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Adding 'OLDPWD': '/home/azureuser'
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Adding 'PATH': '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Adding 'PWD': '/home/azureuser/myagent'
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Adding 'SGX_AESM_ADDR': '1'
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Adding 'SHELL': '/bin/bash'
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Skipping: 'SHLVL'
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Adding 'SSH_CLIENT': '152.58.8.96 57173 22'
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Adding 'SSH_CONNECTION': '152.58.8.96 57173 10.0.0.4 22'
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Adding 'SSH_TTY': '/dev/pts/0'
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Skipping: 'TERM'
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Adding 'USER': 'azureuser'
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Adding 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop'
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Adding 'XDG_RUNTIME_DIR': '/run/user/1000'
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Adding 'XDG_SESSION_CLASS': 'user'
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Adding 'XDG_SESSION_ID': '13'
+[2025-10-12 06:47:47Z INFO EnvironmentCapabilitiesProvider] Adding 'XDG_SESSION_TYPE': 'tty'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'android'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Checking file: 'tools/android'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Checking file: '/home/azureuser/Library/Developer/Xamarin/android-sdk-macosx/tools/android'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'ant'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'waagent'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Location: '{matches.First()}'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Adding 'AzureGuestAgent': '/usr/sbin/waagent'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'bundle'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'clang'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'cmake'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'curl'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Location: '{matches.First()}'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Adding 'curl': '/usr/bin/curl'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'docker'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Location: '{matches.First()}'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Adding 'docker': '/usr/bin/docker'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'dotnet'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'git'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Location: '{matches.First()}'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Adding 'git': '/usr/bin/git'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'gulp'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'java'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'javac'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'make'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'mvn'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'xbuild'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Checking file: '/Library/Frameworks/Mono.framework/Commands/xbuild'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'msbuild'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Checking file: '/Library/Frameworks/Mono.framework/Commands/msbuild'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'node'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'nodejs'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'npm'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'python'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'python3'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Location: '{matches.First()}'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Adding 'python3': '/usr/bin/python3'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'sh'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Location: '{matches.First()}'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Adding 'sh': '/usr/bin/sh'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'svn'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'ruby'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'rake'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'svn'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'mdtool'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Checking file: '/Applications/Xamarin Studio.app/Contents/MacOS/mdtool'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Checking file: '/Applications/Visual Studio.app/Contents/MacOS/vstool'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'generator'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Checking file: '/Library/Frameworks/Xamarin.Android.framework/Commands/generator'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Checking file: '/Library/Frameworks/Xamarin.Android.framework/Versions/Current/Version'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Which: 'xcode-select'
+[2025-10-12 06:47:47Z INFO CapabilitiesBuilder] Not found.
+[2025-10-12 06:47:47Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:47:47Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:47:47Z INFO AgentCapabilitiesProvider] Adding 'Agent.Name': 'azureagent'
+[2025-10-12 06:47:47Z INFO AgentCapabilitiesProvider] Adding 'Agent.OS': 'Linux'
+[2025-10-12 06:47:47Z INFO AgentCapabilitiesProvider] Adding 'Agent.OSArchitecture': 'X64'
+[2025-10-12 06:47:47Z INFO AgentCapabilitiesProvider] Adding 'InteractiveSession': 'True'
+[2025-10-12 06:47:47Z INFO AgentCapabilitiesProvider] Adding 'Agent.Version': '4.261.0'
+[2025-10-12 06:47:47Z INFO AgentCapabilitiesProvider] Adding 'Agent.ComputerName': 'azureagent'
+[2025-10-12 06:47:47Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:47:47Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:47:47Z INFO AgentCapabilitiesProvider] Adding 'Agent.HomeDirectory': '/home/azureuser/myagent'
+[2025-10-12 06:47:47Z INFO MessageListener] Loading Credentials
+[2025-10-12 06:47:47Z INFO ConfigurationStore] HasCredentials()
+[2025-10-12 06:47:47Z INFO ConfigurationStore] stored True
+[2025-10-12 06:47:47Z INFO CredentialManager] GetCredentialProvider
+[2025-10-12 06:47:47Z INFO CredentialManager] Creating type OAuth
+[2025-10-12 06:47:47Z INFO CredentialManager] Creating credential type: OAuth
+[2025-10-12 06:47:47Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:47:47Z INFO Terminal] WRITE LINE: Connecting to the server.
+[2025-10-12 06:47:47Z INFO MessageListener] Attempt to create session.
+[2025-10-12 06:47:47Z INFO MessageListener] Connecting to the Agent Server...
+[2025-10-12 06:47:47Z INFO AgentServer] Establish connection with 100 seconds timeout.
+[2025-10-12 06:47:47Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-10-12 06:47:47Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Basic realm="https://tfsprodcin2.visualstudio.com/", Bearer, TFS-Federated
+X-TFS-ProcessId: 7495865b-3765-479f-b893-53d2954de52f
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+ActivityId: 6747dcad-f6d5-44f0-b371-f8158ca929b5
+X-TFS-Session: f466870d-c83a-4bb5-9747-0b2b3657b113
+X-VSS-E2EID: e736dec4-31db-4a7a-8ef2-8939ec823872
+X-VSS-SenderDeploymentId: aa671e66-2da2-b247-ea94-ede72b24f5c9
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodcin2.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/journey2azuredevops/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/journey2azuredevops/
+X-VSS-ResourceTenant: 00000000-0000-0000-0000-000000000000
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodcin1.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fjourney2azuredevops%2F_apis%2FconnectionData%3FconnectOptions%3D1%26lastChangeId%3D-1%26lastChangeId64%3D-1&redirect=1&hid=b6bdd078-a523-44ee-aff3-0f2f2bebdc29&context=eyJodCI6MiwiaGlkIjoiZWE0MTNmYWEtNTc0Yi00ZDQ4LTkyOWMtOTM1ZTI5YWFiODMzIiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90&lltid=b75b3949-38cb-42e8-8c49-02fba37a3963#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+Request-Context: appId=cid-v1:5123a874-15d5-4ee8-bd3f-81c7fb764bd6
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: AE3C0DF3A56D4755857CC96006FFC88E Ref B: MWH011020808052 Ref C: 2025-10-12T06:47:47Z
+Date: Sun, 12 Oct 2025 06:47:47 GMT
+
+[2025-10-12 06:47:47Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:47:47Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:47:48Z INFO VisualStudioServices] AAD Correlation ID for this token request: Unknown
+[2025-10-12 06:47:49Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-10-12 06:47:49Z INFO AgentServer] Establish connection with 60 seconds timeout.
+[2025-10-12 06:47:49Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-10-12 06:47:49Z INFO AgentServer] Establish connection with 60 seconds timeout.
+[2025-10-12 06:47:49Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-10-12 06:47:50Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-10-12 06:47:50Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-10-12 06:47:51Z INFO MessageListener] VssConnection created
+[2025-10-12 06:47:51Z INFO MessageListener] Session created.
+[2025-10-12 06:47:51Z INFO Agent] Session created successfully - agent is now listening for jobs
+[2025-10-12 06:47:51Z INFO Terminal] WRITE LINE: 2025-10-12 06:47:51Z: Listening for Jobs
+[2025-10-12 06:47:51Z INFO Agent] Initializing job notification service for real-time updates
+[2025-10-12 06:47:51Z INFO JobDispatcher] JobDispatcher initialized - agent/worker IPC timeout: 30 seconds
+[2025-10-12 06:47:51Z INFO Agent] Starting message processing loop - agent ready to receive jobs
+[2025-10-12 06:47:51Z INFO Agent] Next message wait initiated - Agent ready to receive next message from server
+[2025-10-12 06:48:42Z INFO MessageListener] Sent GetAgentMessage to keep alive agent 11, session '3f60ce6c-7338-43da-a374-8bf9ce7cd517'.
+[2025-10-12 06:48:42Z INFO MessageListener] Sleeping for 12.262 seconds before retrying.
+[2025-10-12 06:49:45Z INFO MessageListener] Sleeping for 12.054 seconds before retrying.
+[2025-10-12 06:50:02Z INFO MessageListener] Sent GetAgentMessage to keep alive agent 11, session '3f60ce6c-7338-43da-a374-8bf9ce7cd517'.
+[2025-10-12 06:50:47Z INFO MessageListener] Sleeping for 5.409 seconds before retrying.
+[2025-10-12 06:51:22Z INFO MessageListener] Sent GetAgentMessage to keep alive agent 11, session '3f60ce6c-7338-43da-a374-8bf9ce7cd517'.
+[2025-10-12 06:51:43Z INFO MessageListener] Sleeping for 10.247 seconds before retrying.
+[2025-10-12 06:52:42Z INFO MessageListener] Sent GetAgentMessage to keep alive agent 11, session '3f60ce6c-7338-43da-a374-8bf9ce7cd517'.
+[2025-10-12 06:52:43Z INFO MessageListener] Sleeping for 5.184 seconds before retrying.
+[2025-10-12 06:53:39Z INFO MessageListener] Sleeping for 14.79 seconds before retrying.
+[2025-10-12 06:53:54Z INFO MessageListener] Sleeping for 8.966 seconds before retrying.
+[2025-10-12 06:54:03Z INFO MessageListener] Sent GetAgentMessage to keep alive agent 11, session '3f60ce6c-7338-43da-a374-8bf9ce7cd517'.
+[2025-10-12 06:54:54Z INFO MessageListener] Sleeping for 12.916 seconds before retrying.
+[2025-10-12 06:55:08Z INFO Terminal] WRITE LINE: Exiting...
+[2025-10-12 06:55:08Z INFO ConfigurationStore] IsServiceConfigured()
+[2025-10-12 06:55:08Z INFO ConfigurationStore] IsServiceConfigured: False
+[2025-10-12 06:55:08Z INFO HostContext] Agent will be shutdown for UserCancelled
+[2025-10-12 06:55:08Z WARN VisualStudioServices] GET request to https://dev.azure.com/journey2azuredevops/_apis/distributedtask/pools/1/messages has been cancelled.
+[2025-10-12 06:55:08Z WARN VisualStudioServices] GET request to https://dev.azure.com/journey2azuredevops/_apis/distributedtask/pools/1/messages has been cancelled.
+[2025-10-12 06:55:08Z INFO MessageListener] Get next message has been cancelled.
+[2025-10-12 06:55:08Z INFO Agent] Message deletion skipped - Either skip flag set or no message to delete
+[2025-10-12 06:55:08Z INFO Agent] Beginning agent shutdown sequence - cleaning up resources
+[2025-10-12 06:55:08Z INFO Agent] Shutting down job dispatcher - terminating active jobs
+[2025-10-12 06:55:08Z INFO JobDispatcher] JobDispatcher shutdown initiated [ActiveJobs:0, QueuedJobs:0]
+[2025-10-12 06:55:08Z INFO JobDispatcher] JobDispatcher shutdown completed - all worker processes terminated
+[2025-10-12 06:55:08Z INFO Agent] Cleaning up agent listener session - disconnecting from Azure DevOps
+[2025-10-12 06:55:09Z INFO AgentProcess] Agent execution cancelled - graceful shutdown requested

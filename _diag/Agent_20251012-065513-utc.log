@@ -1,0 +1,152 @@
+[2025-10-12 06:55:13Z INFO AgentProcess] Agent package linux-x64.
+[2025-10-12 06:55:13Z INFO AgentProcess] Running on Linux (X64).
+[2025-10-12 06:55:13Z INFO AgentProcess] RuntimeInformation: Ubuntu 24.04.3 LTS.
+[2025-10-12 06:55:13Z INFO AgentProcess] Version: 4.261.0
+[2025-10-12 06:55:13Z INFO AgentProcess] Commit: 45f3f01c6d914d3e7d326f2e3d91aedd33886883
+[2025-10-12 06:55:13Z INFO AgentProcess] Culture: 
+[2025-10-12 06:55:13Z INFO AgentProcess] UI Culture: 
+[2025-10-12 06:55:13Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:55:13Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:55:13Z INFO AgentProcess] Validating directory permissions for: '/home/azureuser/myagent'
+[2025-10-12 06:55:13Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:55:13Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:55:13Z INFO AgentProcess] Successfully loaded 1 environment variables from .env file
+[2025-10-12 06:55:13Z INFO HostContext] Setting up value for origin: Remove.Password
+[2025-10-12 06:55:13Z INFO HostContext] Value is empty.
+[2025-10-12 06:55:13Z INFO HostContext] Setting up value for origin: Remove.Token
+[2025-10-12 06:55:13Z INFO HostContext] Value is empty.
+[2025-10-12 06:55:13Z INFO HostContext] Setting up value for origin: Remove.TenantId
+[2025-10-12 06:55:13Z INFO HostContext] Value is empty.
+[2025-10-12 06:55:13Z INFO HostContext] Setting up value for origin: Remove.ClientId
+[2025-10-12 06:55:13Z INFO HostContext] Value is empty.
+[2025-10-12 06:55:13Z INFO HostContext] Setting up value for origin: Remove.ClientSecret
+[2025-10-12 06:55:13Z INFO HostContext] Value is empty.
+[2025-10-12 06:55:13Z INFO CommandSettings] Remove {
+  "Auth": null,
+  "LaunchBrowser": false,
+  "Password": null,
+  "Token": null,
+  "Unattended": false,
+  "UserName": null,
+  "ClientId": null,
+  "TenantId": null,
+  "ClientSecret": null,
+  "Help": false,
+  "Version": false
+}
+[2025-10-12 06:55:13Z INFO AgentProcess] Command line arguments parsed successfully - ready for command execution
+[2025-10-12 06:55:13Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:55:13Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:55:13Z INFO HostContext] Well known config file 'Proxy': '/home/azureuser/myagent/.proxy'
+[2025-10-12 06:55:13Z INFO VstsAgentWebProxy] No proxy setting found.
+[2025-10-12 06:55:13Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:55:13Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:55:13Z INFO HostContext] Well known config file 'Certificates': '/home/azureuser/myagent/.certificates'
+[2025-10-12 06:55:13Z INFO AgentCertificateManager] No certificate setting found.
+[2025-10-12 06:55:13Z INFO ConfigurationStore] currentAssemblyLocation: /home/azureuser/myagent/bin/Agent.Listener.dll
+[2025-10-12 06:55:13Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:55:13Z INFO ConfigurationStore] binPath: /home/azureuser/myagent/bin
+[2025-10-12 06:55:13Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:55:13Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:55:13Z INFO ConfigurationStore] RootFolder: /home/azureuser/myagent
+[2025-10-12 06:55:13Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:55:13Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:55:13Z INFO HostContext] Well known config file 'Agent': '/home/azureuser/myagent/.agent'
+[2025-10-12 06:55:13Z INFO ConfigurationStore] ConfigFilePath: /home/azureuser/myagent/.agent
+[2025-10-12 06:55:13Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:55:13Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:55:13Z INFO HostContext] Well known config file 'Credentials': '/home/azureuser/myagent/.credentials'
+[2025-10-12 06:55:13Z INFO ConfigurationStore] CredFilePath: /home/azureuser/myagent/.credentials
+[2025-10-12 06:55:13Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:55:13Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:55:13Z INFO HostContext] Well known config file 'Service': '/home/azureuser/myagent/.service'
+[2025-10-12 06:55:13Z INFO ConfigurationStore] ServiceConfigFilePath: /home/azureuser/myagent/.service
+[2025-10-12 06:55:13Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:55:13Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:55:13Z INFO HostContext] Well known config file 'Autologon': '/home/azureuser/myagent/.autologon'
+[2025-10-12 06:55:13Z INFO ConfigurationStore] AutoLogonSettingsFilePath: /home/azureuser/myagent/.autologon
+[2025-10-12 06:55:13Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:55:13Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:55:13Z INFO HostContext] Well known config file 'Options': '/home/azureuser/myagent/.options'
+[2025-10-12 06:55:13Z INFO ConfigurationStore] RuntimeOptionsFilePath: /home/azureuser/myagent/.options
+[2025-10-12 06:55:13Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:55:13Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:55:13Z INFO HostContext] Well known config file 'SetupInfo': '/home/azureuser/myagent/.setup_info'
+[2025-10-12 06:55:13Z INFO ConfigurationStore] SetupInfoFilePath: /home/azureuser/myagent/.setup_info
+[2025-10-12 06:55:13Z INFO ConfigurationStore] IsServiceConfigured()
+[2025-10-12 06:55:13Z INFO ConfigurationStore] IsServiceConfigured: False
+[2025-10-12 06:55:13Z INFO Terminal] WRITE LINE: Removing agent from the server
+[2025-10-12 06:55:13Z INFO ConfigurationStore] IsConfigured()
+[2025-10-12 06:55:13Z INFO ConfigurationStore] IsConfigured: True
+[2025-10-12 06:55:13Z INFO ConfigurationStore] HasCredentials()
+[2025-10-12 06:55:13Z INFO ConfigurationStore] stored True
+[2025-10-12 06:55:13Z INFO ConfigurationStore] Read setting file: 199 chars
+[2025-10-12 06:55:13Z INFO ConfigurationManager] GetCredentialProvider
+[2025-10-12 06:55:13Z INFO CommandSettings] Arg 'auth': ''
+[2025-10-12 06:55:13Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-10-12 06:55:13Z INFO PromptManager] ReadValue
+[2025-10-12 06:55:13Z INFO Terminal] WRITE: Enter authentication type (press enter for PAT) > 
+[2025-10-12 06:55:13Z INFO Terminal] READ LINE
+[2025-10-12 06:55:32Z INFO Terminal] Read value: ''
+[2025-10-12 06:55:32Z INFO PromptManager] Falling back to the default: 'PAT'
+[2025-10-12 06:55:32Z INFO ConfigurationManager] Creating credential for auth: PAT
+[2025-10-12 06:55:32Z INFO CredentialManager] GetCredentialProvider
+[2025-10-12 06:55:32Z INFO CredentialManager] Creating type PAT
+[2025-10-12 06:55:32Z INFO CredentialManager] Creating credential type: PAT
+[2025-10-12 06:55:32Z INFO PersonalAccessToken] EnsureCredential
+[2025-10-12 06:55:32Z INFO CommandSettings] Arg 'token': ''
+[2025-10-12 06:55:32Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-10-12 06:55:32Z INFO PromptManager] ReadValue
+[2025-10-12 06:55:32Z INFO Terminal] WRITE: Enter personal access token > 
+[2025-10-12 06:55:32Z INFO Terminal] READ SECRET
+[2025-10-12 06:55:34Z INFO HostContext] Setting up value for origin: Terminal.ReadSecret
+[2025-10-12 06:55:34Z INFO Terminal] Read value: '***'
+[2025-10-12 06:55:34Z INFO ConfigurationManager] cred retrieved
+[2025-10-12 06:55:34Z INFO ConfigurationManager] Agent configured for deploymentGroup : False
+[2025-10-12 06:55:34Z INFO ExtensionManager] Getting extensions for interface: 'Microsoft.VisualStudio.Services.Agent.Listener.Configuration.IConfigurationProvider'
+[2025-10-12 06:55:34Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Listener.Configuration.BuildReleasesAgentConfigProvider, Agent.Listener
+[2025-10-12 06:55:34Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Listener.Configuration.DeploymentGroupAgentConfigProvider, Agent.Listener
+[2025-10-12 06:55:34Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Listener.Configuration.SharedDeploymentAgentConfigProvider, Agent.Listener
+[2025-10-12 06:55:34Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Listener.Configuration.EnvironmentVMResourceConfigProvider, Agent.Listener
+[2025-10-12 06:55:34Z INFO PersonalAccessToken] GetVssCredentials
+[2025-10-12 06:55:34Z INFO PersonalAccessToken] token retrieved: 84 chars
+[2025-10-12 06:55:34Z INFO PersonalAccessToken] cred created
+[2025-10-12 06:55:35Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-10-12 06:55:36Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-10-12 06:55:37Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-10-12 06:55:37Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-10-12 06:55:37Z INFO PersonalAccessToken] GetVssCredentials
+[2025-10-12 06:55:37Z INFO PersonalAccessToken] token retrieved: 84 chars
+[2025-10-12 06:55:37Z INFO PersonalAccessToken] cred created
+[2025-10-12 06:55:37Z INFO Terminal] WRITE LINE: Connecting to server ...
+[2025-10-12 06:55:37Z INFO AgentServer] Establish connection with 100 seconds timeout.
+[2025-10-12 06:55:37Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-10-12 06:55:38Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-10-12 06:55:38Z INFO AgentServer] Establish connection with 60 seconds timeout.
+[2025-10-12 06:55:38Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-10-12 06:55:38Z INFO AgentServer] Establish connection with 60 seconds timeout.
+[2025-10-12 06:55:38Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-10-12 06:55:39Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-10-12 06:55:40Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-10-12 06:55:41Z INFO Terminal] WRITE LINE: Succeeded: Removing agent from the server
+[2025-10-12 06:55:41Z INFO Terminal] WRITE LINE: Removing .credentials
+[2025-10-12 06:55:41Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:55:41Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:55:41Z INFO HostContext] Well known config file 'RSACredentials': '/home/azureuser/myagent/.credentials_rsaparams'
+[2025-10-12 06:55:41Z INFO RSAFileKeyManager] Deleting RSA key parameters file /home/azureuser/myagent/.credentials_rsaparams
+[2025-10-12 06:55:41Z INFO Terminal] WRITE LINE: Succeeded: Removing .credentials
+[2025-10-12 06:55:41Z INFO Terminal] WRITE LINE: Removing .agent
+[2025-10-12 06:55:41Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:55:41Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:55:41Z INFO HostContext] Well known config file 'ProxyCredentials': '/home/azureuser/myagent/.proxycredentials'
+[2025-10-12 06:55:41Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:55:41Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:55:41Z INFO HostContext] Well known config file 'ProxyBypass': '/home/azureuser/myagent/.proxybypass'
+[2025-10-12 06:55:41Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:55:41Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:55:41Z INFO HostContext] Well known config file 'Proxy': '/home/azureuser/myagent/.proxy'
+[2025-10-12 06:55:41Z INFO VstsAgentWebProxy] Delete .proxy file: /home/azureuser/myagent/.proxy
+[2025-10-12 06:55:41Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-10-12 06:55:41Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-10-12 06:55:41Z INFO HostContext] Well known config file 'Certificates': '/home/azureuser/myagent/.certificates'
+[2025-10-12 06:55:41Z INFO Terminal] WRITE LINE: Succeeded: Removing .agent

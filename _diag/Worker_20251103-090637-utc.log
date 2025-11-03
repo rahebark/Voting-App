@@ -1,0 +1,1828 @@
+[2025-11-03 09:06:37Z INFO Program] Worker process entry point initiated [HostType:Worker, Arguments:spawnclient 158 167]
+[2025-11-03 09:06:37Z INFO Program] Worker process initialization starting - setting up runtime environment. Version: 4.261.0, Commit: 45f3f01c6d914d3e7d326f2e3d91aedd33886883, Culture: , UI Culture: 
+[2025-11-03 09:06:37Z INFO Program] Command validation successful [Mode:spawnclient, PipeIn:158, PipeOut:167]
+[2025-11-03 09:06:37Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:37Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:37Z INFO HostContext] Well known config file 'Proxy': '/home/azureuser/myagent/.proxy'
+[2025-11-03 09:06:37Z INFO VstsAgentWebProxy] No proxy setting found.
+[2025-11-03 09:06:37Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:37Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:37Z INFO HostContext] Well known config file 'Certificates': '/home/azureuser/myagent/.certificates'
+[2025-11-03 09:06:37Z INFO AgentCertificateManager] No certificate setting found.
+[2025-11-03 09:06:37Z INFO Worker] VSS client settings initialized [UserAgent:VstsAgentCore-linux-x64/4.261.0, ProxyConfigured:True, CertValidationSkipped:False]
+[2025-11-03 09:06:37Z INFO Worker] JobRunner service created - preparing for IPC channel establishment
+[2025-11-03 09:06:37Z INFO Worker] Starting process channel client - establishing IPC communication with listener - pipeIn: 158, pipeOut: 167
+[2025-11-03 09:06:37Z INFO Worker] IPC channel established successfully - communication link active with listener process
+[2025-11-03 09:06:37Z INFO Worker] Process channel established - waiting for job message from listener process
+[2025-11-03 09:06:37Z INFO Worker] Job message received from listener - beginning deserialization and validation
+[2025-11-03 09:06:37Z INFO Worker] Job message deserialized successfully [JobId:0c17f6f6-e005-570f-bbb0-c33762bd93bf, PlanId:e7a16dc5-7691-4aed-843f-c7e7b39a94c3, RequestId:24]
+[2025-11-03 09:06:37Z INFO Worker] Secret masker initialization initiated - processing job security configuration
+[2025-11-03 09:06:37Z INFO HostContext] Setting up regex for origin: Worker_AddingMaskHint.
+[2025-11-03 09:06:37Z INFO HostContext] Setting up value for origin: AddingMaskHint
+[2025-11-03 09:06:37Z INFO HostContext] Setting up regex for origin: Worker_AddingMaskHint.
+[2025-11-03 09:06:37Z INFO HostContext] Setting up value for origin: AddingMaskHint
+[2025-11-03 09:06:37Z INFO HostContext] Setting up regex for origin: Worker_AddingMaskHint.
+[2025-11-03 09:06:37Z INFO HostContext] Setting up value for origin: AddingMaskHint
+[2025-11-03 09:06:37Z INFO HostContext] Setting up regex for origin: Worker_AddingMaskHint.
+[2025-11-03 09:06:37Z INFO HostContext] Setting up value for origin: AddingMaskHint
+[2025-11-03 09:06:37Z INFO HostContext] Setting up regex for origin: Worker_AddingMaskHint.
+[2025-11-03 09:06:37Z INFO HostContext] Setting up value for origin: AddingMaskHint
+[2025-11-03 09:06:37Z INFO HostContext] Setting up regex for origin: Worker_AddingMaskHint.
+[2025-11-03 09:06:37Z INFO HostContext] Setting up value for origin: AddingMaskHint
+[2025-11-03 09:06:37Z INFO HostContext] Setting up regex for origin: Worker_AddingMaskHint.
+[2025-11-03 09:06:37Z INFO HostContext] Setting up value for origin: AddingMaskHint
+[2025-11-03 09:06:37Z INFO HostContext] Setting up regex for origin: Worker_AddingMaskHint.
+[2025-11-03 09:06:37Z INFO HostContext] Setting up value for origin: AddingMaskHint
+[2025-11-03 09:06:37Z INFO HostContext] Setting up value for origin: Worker_EndpointAuthorizationParameters_serviceprincipalid
+[2025-11-03 09:06:37Z INFO HostContext] Setting up value for origin: Worker_EndpointAuthorizationParameters_serviceprincipalkey
+[2025-11-03 09:06:37Z INFO HostContext] Setting up value for origin: Worker_EndpointAuthorizationParameters_AccessToken
+[2025-11-03 09:06:37Z INFO HostContext] Setting up value for origin: Worker_EndpointAuthorizationParameters_AccessToken
+[2025-11-03 09:06:37Z INFO Worker] Secret masker initialization complete [SecretVariables:0, EndpointSecrets:4, SecureFiles:0]
+[2025-11-03 09:06:37Z INFO Worker] Job preprocessing complete - starting JobRunner execution with detailed message logging
+[2025-11-03 09:06:37Z INFO Worker] Job message:
+ {
+  "mask": [
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***
+    },
+    {
+      "type": "regex",
+      "value": "***
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    }
+  ],
+  "steps": [
+    {
+      "inputs": {
+        "action": "deploy",
+        "connectionType": "azureResourceManager",
+        "azureSubscriptionEndpoint": "89854baf-a3ff-472c-b3f4-d406e6139f98",
+        "azureResourceGroup": "Sicario",
+        "kubernetesCluster": "azuredevops",
+        "useClusterAdmin": "false",
+        "namespace": "votechor",
+        "strategy": "none",
+        "trafficSplitMethod": "pod",
+        "percentage": "0",
+        "baselineAndCanaryReplicas": "1",
+        "manifests": "$(System.DefaultWorkingDirectory)/_Rahebar Project 2/k8s-specifications/vote-deployment.yaml",
+        "containers": "",
+        "imagePullSecrets": "",
+        "renderType": "helm",
+        "dockerComposeFile": "",
+        "helmChart": "",
+        "releaseName": "",
+        "overrideFiles": "",
+        "overrides": "",
+        "kustomizationPath": "",
+        "resourceToPatch": "file",
+        "resourceFileToPatch": "",
+        "kind": "",
+        "name": "",
+        "replicas": "",
+        "mergeStrategy": "strategic",
+        "arguments": "",
+        "patch": "",
+        "secretType": "dockerRegistry",
+        "secretName": "",
+        "secretArguments": "",
+        "rolloutStatusTimeout": "0",
+        "resourceType": "Microsoft.ContainerService/managedClusters"
+      },
+      "type": "task",
+      "reference": {
+        "id": "dee316a2-586f-4def-be79-488a1f503dfe",
+        "name": "KubernetesManifest",
+        "version": "1.264.0",
+        "buildConfig": "Default",
+        "contributionIdentifier": null,
+        "contributionVersion": null
+      },
+      "isServerOwned": true,
+      "condition": "succeeded()",
+      "id": "5e83eabc-15dc-5dcd-3617-51bab1cf5989",
+      "name": "KubernetesManifest1",
+      "displayName": "deploy"
+    },
+    {
+      "inputs": {
+        "action": "deploy",
+        "connectionType": "azureResourceManager",
+        "azureSubscriptionEndpoint": "89854baf-a3ff-472c-b3f4-d406e6139f98",
+        "azureResourceGroup": "Sicario",
+        "kubernetesCluster": "azuredevops",
+        "useClusterAdmin": "false",
+        "namespace": "votechor",
+        "strategy": "none",
+        "trafficSplitMethod": "pod",
+        "percentage": "0",
+        "baselineAndCanaryReplicas": "1",
+        "manifests": "$(System.DefaultWorkingDirectory)/_Rahebar Project 2/k8s-specifications/vote-service.yaml",
+        "containers": "",
+        "imagePullSecrets": "",
+        "renderType": "helm",
+        "dockerComposeFile": "",
+        "helmChart": "",
+        "releaseName": "",
+        "overrideFiles": "",
+        "overrides": "",
+        "kustomizationPath": "",
+        "resourceToPatch": "file",
+        "resourceFileToPatch": "",
+        "kind": "",
+        "name": "",
+        "replicas": "",
+        "mergeStrategy": "strategic",
+        "arguments": "",
+        "patch": "",
+        "secretType": "dockerRegistry",
+        "secretName": "",
+        "secretArguments": "",
+        "rolloutStatusTimeout": "0",
+        "resourceType": "Microsoft.ContainerService/managedClusters"
+      },
+      "type": "task",
+      "reference": {
+        "id": "dee316a2-586f-4def-be79-488a1f503dfe",
+        "name": "KubernetesManifest",
+        "version": "1.264.0",
+        "buildConfig": "Default",
+        "contributionIdentifier": null,
+        "contributionVersion": null
+      },
+      "isServerOwned": true,
+      "condition": "succeeded()",
+      "id": "77e12b80-11e3-5f52-5158-225f5b384192",
+      "name": "KubernetesManifest2",
+      "displayName": "deploy"
+    }
+  ],
+  "variables": {
+    "release.releaseName": {
+      "value": "Release-2",
+      "isReadOnly": true
+    },
+    "release.reason": {
+      "value": "Manual",
+      "isReadOnly": true
+    },
+    "release.definitionName": {
+      "value": "vote release pipeline",
+      "isReadOnly": true
+    },
+    "release.definitionId": {
+      "value": "2",
+      "isReadOnly": true
+    },
+    "release.releaseDescription": {
+      "value": "",
+      "isReadOnly": true
+    },
+    "release.environmentName": {
+      "value": "Stage 2",
+      "isReadOnly": true
+    },
+    "release.definitionEnvironmentId": {
+      "value": "2",
+      "isReadOnly": true
+    },
+    "release.deploymentId": {
+      "value": "5",
+      "isReadOnly": true
+    },
+    "release.environments.Stage 2.status": {
+      "value": "InProgress"
+    },
+    "release.triggeringartifact.alias": {
+      "value": ""
+    },
+    "release.artifacts._vote-service.definitionName": {
+      "value": "vote-service"
+    },
+    "release.artifacts._vote-service.definitionId": {
+      "value": "3"
+    },
+    "release.artifacts._vote-service.buildNumber": {
+      "value": "20251012.1"
+    },
+    "release.artifacts._vote-service.projectId": {
+      "value": "6fb842d1-8299-4af7-804e-bead3d90b78a"
+    },
+    "release.artifacts._vote-service.projectName": {
+      "value": "Rahebar Project 2"
+    },
+    "release.artifacts._vote-service.buildId": {
+      "value": "13"
+    },
+    "release.artifacts._vote-service.sourceBranch": {
+      "value": "[PII]",
+      "isReadOnly": true
+    },
+    "release.artifacts._vote-service.sourceBranchName": {
+      "value": "[PII]",
+      "isReadOnly": true
+    },
+    "release.artifacts._vote-service.sourceVersion": {
+      "value": "[PII]",
+      "isReadOnly": true
+    },
+    "release.artifacts._vote-service.buildUri": {
+      "value": "vstfs:///Build/Build/13"
+    },
+    "release.artifacts._vote-service.requestedForId": {
+      "value": "9f3bca1b-bdee-6d26-b49d-c2d155244988"
+    },
+    "release.artifacts._vote-service.requestedFor": {
+      "value": "[PII]",
+      "isReadOnly": true
+    },
+    "release.artifacts._vote-service.repository.provider": {
+      "value": "TfsGit"
+    },
+    "release.artifacts._vote-service.repository.name": {
+      "value": "Rahebar Project 2"
+    },
+    "release.artifacts._vote-service.repository.id": {
+      "value": "c75463e1-57d6-493b-9a92-e5e72a91b12d"
+    },
+    "release.artifacts._vote-service.type": {
+      "value": "Build"
+    },
+    "release.primaryArtifactSourceAlias": {
+      "value": "_vote-service"
+    },
+    "build.definitionName": {
+      "value": "vote-service",
+      "isReadOnly": true
+    },
+    "build.definitionId": {
+      "value": "3"
+    },
+    "build.buildNumber": {
+      "value": "20251012.1"
+    },
+    "build.projectId": {
+      "value": "6fb842d1-8299-4af7-804e-bead3d90b78a"
+    },
+    "build.projectName": {
+      "value": "Rahebar Project 2"
+    },
+    "build.buildId": {
+      "value": "13"
+    },
+    "build.sourceBranch": {
+      "value": "[PII]",
+      "isReadOnly": true
+    },
+    "build.sourceBranchName": {
+      "value": "[PII]",
+      "isReadOnly": true
+    },
+    "build.sourceVersion": {
+      "value": "[PII]",
+      "isReadOnly": true
+    },
+    "build.buildUri": {
+      "value": "vstfs:///Build/Build/13"
+    },
+    "build.requestedForId": {
+      "value": "9f3bca1b-bdee-6d26-b49d-c2d155244988"
+    },
+    "build.requestedFor": {
+      "value": "[PII]",
+      "isReadOnly": true
+    },
+    "build.repository.provider": {
+      "value": "TfsGit"
+    },
+    "build.repository.name": {
+      "value": "Rahebar Project 2"
+    },
+    "build.repository.id": {
+      "value": "c75463e1-57d6-493b-9a92-e5e72a91b12d"
+    },
+    "build.type": {
+      "value": "Build"
+    },
+    "release.artifacts._Rahebar Project 2.repository.provider": {
+      "value": "Git"
+    },
+    "release.artifacts._Rahebar Project 2.type": {
+      "value": "Git"
+    },
+    "release.artifacts._Rahebar Project 2.sourceBranch": {
+      "value": "[PII]",
+      "isReadOnly": true
+    },
+    "release.artifacts._Rahebar Project 2.buildNumber": {
+      "value": "e94f126e"
+    },
+    "release.artifacts._Rahebar Project 2.buildId": {
+      "value": "e94f126ef30f9f5ecc3ac79657bae27b9a13e2b4"
+    },
+    "release.artifacts._Rahebar Project 2.sourceVersion": {
+      "value": "[PII]",
+      "isReadOnly": true
+    },
+    "release.artifacts._Rahebar Project 2.projectId": {
+      "value": "6fb842d1-8299-4af7-804e-bead3d90b78a"
+    },
+    "release.artifacts._Rahebar Project 2.projectName": {
+      "value": "Rahebar Project 2"
+    },
+    "release.artifacts._Rahebar Project 2.definitionName": {
+      "value": "Rahebar Project 2"
+    },
+    "release.artifacts._Rahebar Project 2.defintionId": {
+      "value": "c75463e1-57d6-493b-9a92-e5e72a91b12d"
+    },
+    "release.artifacts._Rahebar Project 2.definitionId": {
+      "value": "c75463e1-57d6-493b-9a92-e5e72a91b12d"
+    },
+    "release.artifacts._Rahebar Project 2.repository.name": {
+      "value": "Rahebar Project 2"
+    },
+    "release.artifacts._Rahebar Project 2.repository.id": {
+      "value": "c75463e1-57d6-493b-9a92-e5e72a91b12d"
+    },
+    "release.artifacts._Rahebar Project 2.repository.uri": {
+      "value": "https://journey2azuredevops@dev.azure.com/journey2azuredevops/Rahebar%20Project%202/_git/Rahebar%20Project%202"
+    },
+    "release.skipartifactsDownload": {
+      "value": "False"
+    },
+    "system.enableAccessToken": {
+      "value": "False"
+    },
+    "system": {
+      "value": "release",
+      "isReadOnly": true
+    },
+    "system.hosttype": {
+      "value": "release",
+      "isReadOnly": true
+    },
+    "system.servertype": {
+      "value": "Hosted",
+      "isReadOnly": true
+    },
+    "system.culture": {
+      "value": "en-US",
+      "isReadOnly": true
+    },
+    "system.collectionId": {
+      "value": "b6bdd078-a523-44ee-aff3-0f2f2bebdc29",
+      "isReadOnly": true
+    },
+    "system.collectionUri": {
+      "value": "https://vsrm.dev.azure.com/journey2azuredevops/",
+      "isReadOnly": true
+    },
+    "system.teamFoundationCollectionUri": {
+      "value": "https://dev.azure.com/journey2azuredevops/",
+      "isReadOnly": true
+    },
+    "system.taskDefinitionsUri": {
+      "value": "https://dev.azure.com/journey2azuredevops/",
+      "isReadOnly": true
+    },
+    "system.pipelineStartTime": {
+      "value": "2025-11-03 09:06:27+00:00",
+      "isReadOnly": true
+    },
+    "system.teamProject": {
+      "value": "Rahebar Project 2",
+      "isReadOnly": true
+    },
+    "system.teamProjectId": {
+      "value": "6fb842d1-8299-4af7-804e-bead3d90b78a",
+      "isReadOnly": true
+    },
+    "system.definitionId": {
+      "value": "2",
+      "isReadOnly": true
+    },
+    "release.releaseId": {
+      "value": "5",
+      "isReadOnly": true
+    },
+    "release.deployment.startTime": {
+      "value": "2025-11-03 09:06:24Z",
+      "isReadOnly": true
+    },
+    "release.environmentProtectedTenants": {
+      "value": null,
+      "isReadOnly": true
+    },
+    "release.definitionSnapshotRevision": {
+      "value": null,
+      "isReadOnly": true
+    },
+    "release.releaseUri": {
+      "value": "vstfs:///ReleaseManagement/Release/5",
+      "isReadOnly": true
+    },
+    "release.environmentUri": {
+      "value": "vstfs:///ReleaseManagement/Environment/5",
+      "isReadOnly": true
+    },
+    "release.environmentId": {
+      "value": "5",
+      "isReadOnly": true
+    },
+    "release.attemptNumber": {
+      "value": "2",
+      "isReadOnly": true
+    },
+    "release.deployPhaseId": {
+      "value": "5",
+      "isReadOnly": true
+    },
+    "release.requestedForId": {
+      "value": "9f3bca1b-bdee-6d26-b49d-c2d155244988",
+      "isReadOnly": true
+    },
+    "requestedForId": {
+      "value": "9f3bca1b-bdee-6d26-b49d-c2d155244988",
+      "isReadOnly": true
+    },
+    "release.deployment.requestedForId": {
+      "value": "9f3bca1b-bdee-6d26-b49d-c2d155244988",
+      "isReadOnly": true
+    },
+    "release.releaseWebUrl": {
+      "value": "https://dev.azure.com/journey2azuredevops/6fb842d1-8299-4af7-804e-bead3d90b78a/_release?releaseId=5&_a=release-summary",
+      "isReadOnly": true
+    },
+    "release.requestedFor": {
+      "value": "[PII]",
+      "isReadOnly": true
+    },
+    "release.deployment.requestedFor": {
+      "value": "[PII]",
+      "isReadOnly": true
+    },
+    "release.requestedForEmail": {
+      "value": "[PII]",
+      "isReadOnly": true
+    },
+    "release.deployment.requestedForEmail": {
+      "value": "[PII]",
+      "isReadOnly": true
+    },
+    "AZURE_HTTP_USER_AGENT": {
+      "value": "VSTS_b6bdd078-a523-44ee-aff3-0f2f2bebdc29_Release__5_5_2",
+      "isReadOnly": true
+    },
+    "MSDEPLOY_HTTP_USER_AGENT": {
+      "value": "VSTS_b6bdd078-a523-44ee-aff3-0f2f2bebdc29_Release__5_5_2",
+      "isReadOnly": true
+    },
+    "system.jobParallelismTag": {
+      "value": "Private",
+      "isReadOnly": true
+    },
+    "system.isScheduled": {
+      "value": "False",
+      "isReadOnly": true
+    },
+    "system.definitionName": {
+      "value": "vote release pipeline",
+      "isReadOnly": true
+    },
+    "system.planId": {
+      "value": "e7a16dc5-7691-4aed-843f-c7e7b39a94c3",
+      "isReadOnly": true
+    },
+    "system.timelineId": {
+      "value": "e7a16dc5-7691-4aed-843f-c7e7b39a94c3",
+      "isReadOnly": true
+    },
+    "system.stageDisplayName": {
+      "value": "Stage 2",
+      "isReadOnly": true
+    },
+    "system.stageId": {
+      "value": "e14b79b7-6264-54c8-0988-32548035eef2",
+      "isReadOnly": true
+    },
+    "system.stageName": {
+      "value": "Stage_6fb842d182994af7804ebead3d90b78a_2_2",
+      "isReadOnly": true
+    },
+    "system.stageAttempt": {
+      "value": "1",
+      "isReadOnly": true
+    },
+    "system.phaseDisplayName": {
+      "value": "Agent job",
+      "isReadOnly": true
+    },
+    "system.phaseId": {
+      "value": "ff2d2b18-d327-5d3e-2b80-c18819953c9b",
+      "isReadOnly": true
+    },
+    "system.phaseName": {
+      "value": "Phase_1",
+      "isReadOnly": true
+    },
+    "system.phaseAttempt": {
+      "value": "1",
+      "isReadOnly": true
+    },
+    "system.jobIdentifier": {
+      "value": "Stage_6fb842d182994af7804ebead3d90b78a_2_2.Phase_1.__default",
+      "isReadOnly": true
+    },
+    "system.jobAttempt": {
+      "value": "1",
+      "isReadOnly": true
+    },
+    "System.JobPositionInPhase": {
+      "value": "1",
+      "isReadOnly": true
+    },
+    "System.TotalJobsInPhase": {
+      "value": "1",
+      "isReadOnly": true
+    },
+    "system.jobDisplayName": {
+      "value": "Agent job",
+      "isReadOnly": true
+    },
+    "system.jobId": {
+      "value": "0c17f6f6-e005-570f-bbb0-c33762bd93bf",
+      "isReadOnly": true
+    },
+    "system.jobName": {
+      "value": "__default",
+      "isReadOnly": true
+    },
+    "system.jobTimeout": {
+      "value": "0",
+      "isReadOnly": true
+    },
+    "DistributedTask.Agent.AgentEnablePipelineArtifactLargeChunkSize": {
+      "value": "True",
+      "isReadOnly": true
+    },
+    "DistributedTask.Agent.CheckIfTaskNodeRunnerIsDeprecated246": {
+      "value": "True",
+      "isReadOnly": true
+    },
+    "DistributedTask.Agent.CleanupPsModulesInPowershell": {
+      "value": "False",
+      "isReadOnly": true
+    },
+    "DistributedTask.Agent.EnableIssueSourceValidation": {
+      "value": "True",
+      "isReadOnly": true
+    },
+    "DistributedTask.Agent.EnableResourceUtilizationWarnings": {
+      "value": "False",
+      "isReadOnly": true
+    },
+    "DistributedTask.Agent.FailDeprecatedTask": {
+      "value": "True",
+      "isReadOnly": true
+    },
+    "DistributedTask.Agent.IgnoreVSTSTaskLib": {
+      "value": "True",
+      "isReadOnly": true
+    },
+    "DistributedTask.Agent.LogTaskNameInUserAgent": {
+      "value": "True",
+      "isReadOnly": true
+    },
+    "DistributedTask.Agent.LogToBlobstorageService": {
+      "value": "False",
+      "isReadOnly": true
+    },
+    "DistributedTask.Agent.UseGitLongPaths": {
+      "value": "True",
+      "isReadOnly": true
+    },
+    "DistributedTask.Agent.UseInteropToFindParentProcess": {
+      "value": "False",
+      "isReadOnly": true
+    },
+    "DistributedTask.Agent.UseLatestGitVersion": {
+      "value": "True",
+      "isReadOnly": true
+    },
+    "DistributedTask.Agent.UseMsalLibrary": {
+      "value": "True",
+      "isReadOnly": true
+    },
+    "DistributedTask.Agent.USENEWNODEHANDLERTELEMETRY": {
+      "value": "True",
+      "isReadOnly": true
+    },
+    "DistributedTask.Tasks.EnableExtensionVersionSupport": {
+      "value": "True",
+      "isReadOnly": true
+    },
+    "DistributedTask.Tasks.EnableMsalV3": {
+      "value": "True",
+      "isReadOnly": true
+    },
+    "DistributedTask.Tasks.ModifyNumberOfRetriesInRobocopy": {
+      "value": "True",
+      "isReadOnly": true
+    },
+    "DistributedTask.Tasks.Node.SkipDebugLogsWhenDebugModeOff": {
+      "value": "True",
+      "isReadOnly": true
+    },
+    "DistributedTask.Tasks.RetireAzureRMPowerShellModule": {
+      "value": "True",
+      "isReadOnly": true
+    },
+    "DistributedTask.Tasks.ShowWarningOnOlderAzureModules": {
+      "value": "False",
+      "isReadOnly": true
+    },
+    "DistributedTask.Tasks.Use7zV2409InUtilityCommonPackage": {
+      "value": "True",
+      "isReadOnly": true
+    },
+    "DistributedTask.Tasks.Use7zV2409InWebDeploymentCommonPackage": {
+      "value": "True",
+      "isReadOnly": true
+    },
+    "DistributedTask.Tasks.UseAzVersion": {
+      "value": "True",
+      "isReadOnly": true
+    },
+    "DistributedTask.Tasks.UseDigestImageFromFile": {
+      "value": "True",
+      "isReadOnly": true
+    },
+    "DistributedTask.Tasks.UseLatestAzCopyAsDefault": {
+      "value": "True",
+      "isReadOnly": true
+    },
+    "DistributedTask.Tasks.UseLatestOpensslVersion": {
+      "value": "True",
+      "isReadOnly": true
+    },
+    "DistributedTask.Tasks.UseOIDCToken2InAzureArmRest": {
+      "value": "True",
+      "isReadOnly": true
+    },
+    "agent.retainDefaultEncoding": {
+      "value": "false",
+      "isReadOnly": true
+    },
+    "USE_MSAL": {
+      "value": "true",
+      "isReadOnly": true
+    },
+    "system.preferRedirectGetContainerItem": {
+      "value": "true",
+      "isReadOnly": true
+    },
+    "AGENT_ENABLE_PIPELINEARTIFACT_LARGE_CHUNK_SIZE": {
+      "value": "true",
+      "isReadOnly": true
+    },
+    "AZP_AGENT_IGNORE_VSTSTASKLIB": {
+      "value": "true",
+      "isReadOnly": true
+    },
+    "FAIL_DEPRECATED_TASK": {
+      "value": "true",
+      "isReadOnly": true
+    },
+    "USE_OPENSSL_LATEST_VERSION": {
+      "value": "true",
+      "isReadOnly": true
+    },
+    "MODIFY_NUMBER_OF_RETRIES_IN_ROBOCOPY": {
+      "value": "true",
+      "isReadOnly": true
+    },
+    "AZP_75787_ENABLE_NEW_LOGIC": {
+      "value": "false",
+      "isReadOnly": true
+    },
+    "AZP_75787_ENABLE_NEW_LOGIC_LOG": {
+      "value": "false",
+      "isReadOnly": true
+    },
+    "AZP_75787_ENABLE_COLLECT": {
+      "value": "true",
+      "isReadOnly": true
+    },
+    "AZP_75787_ENABLE_NEW_PH_LOGIC": {
+      "value": "true",
+      "isReadOnly": true
+    },
+    "AZP_AGENT_CHECK_FOR_TASK_DEPRECATION": {
+      "value": "true",
+      "isReadOnly": true
+    },
+    "AZP_AGENT_MOUNT_WORKSPACE": {
+      "value": "false",
+      "isReadOnly": true
+    },
+    "AZP_PS_ENABLE_INVOKE_PROCESS": {
+      "value": "true",
+      "isReadOnly": true
+    },
+    "USE_MSDEPLOY_TOKEN_AUTH": {
+      "value": "true",
+      "isReadOnly": true
+    },
+    "USE_GIT_LONG_PATHS": {
+      "value": "true",
+      "isReadOnly": true
+    },
+    "USE_LATEST_GIT_VERSION": {
+      "value": "true",
+      "isReadOnly": true
+    },
+    "RETIRE_AZURERM_POWERSHELL_MODULE": {
+      "value": "true",
+      "isReadOnly": true
+    },
+    "AZP_AGENT_LOG_TASKNAME_IN_USERAGENT": {
+      "value": "true",
+      "isReadOnly": true
+    },
+    "ENABLE_ISSUE_SOURCE_VALIDATION": {
+      "value": "true",
+      "isReadOnly": true
+    },
+    "agent.taskRestrictionsEnforcementMode": {
+      "value": "Enabled",
+      "isReadOnly": true
+    },
+    "System.OidcRequestUri": {
+      "value": "https://vsrm.dev.azure.com/journey2azuredevops/6fb842d1-8299-4af7-804e-bead3d90b78a/_apis/distributedtask/hubs/release/plans/e7a16dc5-7691-4aed-843f-c7e7b39a94c3/jobs/0c17f6f6-e005-570f-bbb0-c33762bd93bf/oidctoken",
+      "isReadOnly": true
+    },
+    "USE_FIXED_AZ_CONFIG_INIT": {
+      "value": "true",
+      "isReadOnly": true
+    },
+    "USE_AKS_CREDENTIAL_API": {
+      "value": "true",
+      "isReadOnly": true
+    },
+    "agent.disablelogplugin.TestResultLogPlugin": {
+      "value": "true",
+      "isReadOnly": true
+    },
+    "agent.disablelogplugin.TestFilePublisherPlugin": {
+      "value": "true",
+      "isReadOnly": true
+    }
+  },
+  "messageType": "PipelineAgentJobRequest",
+  "plan": {
+    "scopeIdentifier": "6fb842d1-8299-4af7-804e-bead3d90b78a",
+    "planType": "Release",
+    "version": 14,
+    "planId": "e7a16dc5-7691-4aed-843f-c7e7b39a94c3",
+    "planGroup": "Release:6fb842d1-8299-4af7-804e-bead3d90b78a:5",
+    "artifactUri": "vstfs:///ReleaseManagement/Release/6fb842d1-8299-4af7-804e-bead3d90b78a/5/5/12/5",
+    "artifactLocation": null,
+    "definition": {
+      "_links": {
+        "web": {
+          "href": "https://dev.azure.com/journey2azuredevops/6fb842d1-8299-4af7-804e-bead3d90b78a/_release?definitionId=2"
+        },
+        "self": {
+          "href": "https://vsrm.dev.azure.com/journey2azuredevops/6fb842d1-8299-4af7-804e-bead3d90b78a/_apis/Release/definitions/2"
+        }
+      },
+      "id": 2,
+      "name": "vote release pipeline"
+    },
+    "owner": {
+      "_links": {
+        "web": {
+          "href": "https://dev.azure.com/journey2azuredevops/6fb842d1-8299-4af7-804e-bead3d90b78a/_release?releaseId=5&_a=release-summary"
+        },
+        "self": {
+          "href": "https://vsrm.dev.azure.com/journey2azuredevops/6fb842d1-8299-4af7-804e-bead3d90b78a/_apis/Release/releases/5"
+        }
+      },
+      "id": 5,
+      "name": "Release-2 / Stage 2"
+    }
+  },
+  "timeline": {
+    "id": "e7a16dc5-7691-4aed-843f-c7e7b39a94c3",
+    "changeId": 5,
+    "location": null
+  },
+  "jobId": "0c17f6f6-e005-570f-bbb0-c33762bd93bf",
+  "jobDisplayName": "Agent job",
+  "jobName": "__default",
+  "jobContainer": null,
+  "requestId": 0,
+  "lockedUntil": "0001-01-01T00:00:00",
+  "resources": {
+    "endpoints": [
+      {
+        "data": {
+          "subscriptionId": "48b36301-8ab0-4643-8e5a-831caace9045",
+          "subscriptionName": "Azure subscription 1",
+          "environment": "AzureCloud",
+          "scopeLevel": "Subscription",
+          "creationMode": "Automatic",
+          "azureSpnRoleAssignmentId": "66650a53-b0ae-40ae-94b9-d957e80aac03",
+          "azureSpnPermissions": "[{\"roleAssignmentId\":\"66650a53-b0ae-40ae-94b9-d957e80aac03\",\"resourceProvider\":\"Microsoft.RoleAssignment\",\"provisioned\":true}]",
+          "spnObjectId": "a652ecc1-06a3-451e-b307-69e238db754f",
+          "appObjectId": "59ae1aad-42c3-48ae-a97c-ad79f7cc0860",
+          "identityType": "AppRegistrationAutomatic",
+          "environmentUrl": "https://management.azure.com/",
+          "galleryUrl": "https://gallery.azure.com/",
+          "serviceManagementUrl": "https://management.core.windows.net/",
+          "resourceManagerUrl": "https://management.azure.com/",
+          "activeDirectoryAuthority": "https://login.microsoftonline.com/",
+          "environmentAuthorityUrl": "https://login.windows.net/",
+          "microsoftGraphUrl": "https://graph.microsoft.com/",
+          "managementPortalUrl": "https://manage.windowsazure.com/",
+          "armManagementPortalUrl": "https://portal.azure.com/",
+          "activeDirectoryServiceEndpointResourceId": "https://management.core.windows.net/",
+          "sqlDatabaseDnsSuffix": ".database.windows.net",
+          "AzureKeyVaultDnsSuffix": "vault.azure.net",
+          "AzureKeyVaultServiceEndpointResourceId": "https://vault.azure.net",
+          "StorageEndpointSuffix": "core.windows.net",
+          "EnableAdfsAuthentication": "false",
+          "AzureContianerRegistryRepoSuffix": ".azurecr.io",
+          "cloudEnvironmentCode": "pub"
+        },
+        "id": "89854baf-a3ff-472c-b3f4-d406e6139f98",
+        "name": "Azure subscription 1 (48b36301-8ab0-4643-8e5a-831caace9045)",
+        "type": "azurerm",
+        "owner": "Library",
+        "url": "https://management.azure.com/",
+        "createdBy": {
+          "displayName": "Journey2 devops",
+          "url": "https://spsprodcin1.vssps.visualstudio.com/Aea413faa-574b-4d48-929c-935e29aab833/_apis/Identities/9f3bca1b-bdee-6d26-b49d-c2d155244988",
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/journey2azuredevops/_apis/GraphProfile/MemberAvatars/msa.OWYzYmNhMWItYmRlZS03ZDI2LWI0OWQtYzJkMTU1MjQ0OTg4"
+            }
+          },
+          "id": "9f3bca1b-bdee-6d26-b49d-c2d155244988",
+          "uniqueName": "journey2azuredevops@gmail.com",
+          "imageUrl": "https://dev.azure.com/journey2azuredevops/_apis/GraphProfile/MemberAvatars/msa.OWYzYmNhMWItYmRlZS03ZDI2LWI0OWQtYzJkMTU1MjQ0OTg4",
+          "descriptor": "msa.OWYzYmNhMWItYmRlZS03ZDI2LWI0OWQtYzJkMTU1MjQ0OTg4"
+        },
+        "description": "",
+        "authorization": {
+          "parameters": {
+            "tenantid": "c1e108c5-a512-40e2-84ae-6b7f9d72c4ca",
+            "serviceprincipalid": "***",
+            "authenticationType": "spnKey",
+            "serviceprincipalkey": ***
+          },
+          "scheme": "ServicePrincipal"
+        },
+        "serviceManagementReference": null,
+        "isShared": false,
+        "isReady": true,
+        "operationStatus": {
+          "state": "Ready",
+          "statusMessage": "",
+          "severity": null,
+          "errorCode": null
+        }
+      },
+      {
+        "data": {
+          "ServerId": "b6bdd078-a523-44ee-aff3-0f2f2bebdc29",
+          "ServerName": "journey2azuredevops"
+        },
+        "name": "SystemVssConnection",
+        "url": "https://vsrm.dev.azure.com/journey2azuredevops/",
+        "authorization": {
+          "parameters": {
+            "AccessToken": ***
+          },
+          "scheme": "OAuth"
+        },
+        "serviceManagementReference": null,
+        "isShared": false,
+        "isReady": true
+      },
+      {
+        "data": {
+          "onpremtfsgit": "False"
+        },
+        "name": "c75463e1-57d6-493b-9a92-e5e72a91b12d",
+        "url": "https://journey2azuredevops@dev.azure.com/journey2azuredevops/Rahebar%20Project%202/_git/Rahebar%20Project%202",
+        "authorization": {
+          "parameters": {
+            "AccessToken": ***
+          },
+          "scheme": "OAuth"
+        },
+        "serviceManagementReference": null,
+        "isShared": false,
+        "isReady": true
+      }
+    ]
+  }
+}
+[2025-11-03 09:06:37Z INFO JobRunner] Creating job server connection [URL:https://vsrm.dev.azure.com/journey2azuredevops/]
+[2025-11-03 09:06:37Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-11-03 09:06:37Z INFO Worker] Entering message monitoring loop - listening for cancellation and shutdown signals
+[2025-11-03 09:06:37Z INFO Worker] Starting listener for control messages from listener process [Iteration:1]
+[2025-11-03 09:06:37Z INFO Worker] Waiting for the job to complete or for a cancel message from the channel.
+[2025-11-03 09:06:39Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-11-03 09:06:39Z INFO JobServerQueue] Start process web console line queue.
+[2025-11-03 09:06:39Z INFO JobServerQueue] Start process file upload queue.
+[2025-11-03 09:06:39Z INFO JobServerQueue] Start process timeline update queue.
+[2025-11-03 09:06:39Z INFO JobRunner] JobServer connection established successfully [URL:https://vsrm.dev.azure.com/journey2azuredevops/, ThrottlingEnabled:True]
+[2025-11-03 09:06:39Z INFO ConfigurationStore] currentAssemblyLocation: /home/azureuser/myagent/bin/Agent.Worker.dll
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:39Z INFO ConfigurationStore] binPath: /home/azureuser/myagent/bin
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:39Z INFO ConfigurationStore] RootFolder: /home/azureuser/myagent
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:39Z INFO HostContext] Well known config file 'Agent': '/home/azureuser/myagent/.agent'
+[2025-11-03 09:06:39Z INFO ConfigurationStore] ConfigFilePath: /home/azureuser/myagent/.agent
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:39Z INFO HostContext] Well known config file 'Credentials': '/home/azureuser/myagent/.credentials'
+[2025-11-03 09:06:39Z INFO ConfigurationStore] CredFilePath: /home/azureuser/myagent/.credentials
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:39Z INFO HostContext] Well known config file 'Service': '/home/azureuser/myagent/.service'
+[2025-11-03 09:06:39Z INFO ConfigurationStore] ServiceConfigFilePath: /home/azureuser/myagent/.service
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:39Z INFO HostContext] Well known config file 'Autologon': '/home/azureuser/myagent/.autologon'
+[2025-11-03 09:06:39Z INFO ConfigurationStore] AutoLogonSettingsFilePath: /home/azureuser/myagent/.autologon
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:39Z INFO HostContext] Well known config file 'Options': '/home/azureuser/myagent/.options'
+[2025-11-03 09:06:39Z INFO ConfigurationStore] RuntimeOptionsFilePath: /home/azureuser/myagent/.options
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:39Z INFO HostContext] Well known config file 'SetupInfo': '/home/azureuser/myagent/.setup_info'
+[2025-11-03 09:06:39Z INFO ConfigurationStore] SetupInfoFilePath: /home/azureuser/myagent/.setup_info
+[2025-11-03 09:06:39Z INFO ConfigurationStore] Read setting file: 202 chars
+[2025-11-03 09:06:39Z INFO ExecutionContext] Logs streaming mode: StreamToServer
+[2025-11-03 09:06:39Z INFO HostContext] Removing short secrets from masking dictionary
+[2025-11-03 09:06:39Z INFO JobRunner] ExecutionContext initialized successfully. [JobName: Agent job]
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:39Z INFO JobRunner] Validating directory permissions for: '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:39Z INFO JobRunner] Work directory validation successful [Path:/home/azureuser/myagent/_work]
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:39Z INFO JobRunner] Agent metadata populated [AgentId:9, AgentName:azureagent, OS:Linux, Architecture:X64, SelfHosted:True, CloudId:, MachineName:azureagent]
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:39Z INFO JobRunner] Environment detection initiated - setting up Azure VM and Docker container detection
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Tools': '/home/azureuser/myagent/_work/_tool'
+[2025-11-03 09:06:39Z INFO JobRunner] Tools directory initialized [Path:/home/azureuser/myagent/_work/_tool]
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:39Z INFO HostContext] Well known directory 'Temp': '/home/azureuser/myagent/_work/_temp'
+[2025-11-03 09:06:39Z INFO JobRunner] Temporary directory manager initialized - TEMP directories configured for job execution
+[2025-11-03 09:06:39Z INFO JobRunner] TaskServer connection setup initiated - establishing connection for task definitions
+[2025-11-03 09:06:39Z INFO JobRunner] Creating task server [URI:https://dev.azure.com/journey2azuredevops/]
+[2025-11-03 09:06:39Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-11-03 09:06:40Z INFO JobServerQueue] Try to append 1 batches web console lines for record '0c17f6f6-e005-570f-bbb0-c33762bd93bf', success rate: 1/1.
+[2025-11-03 09:06:41Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-11-03 09:06:41Z INFO JobRunner] TaskServer connection established successfully [URI: https://dev.azure.com/journey2azuredevops/]
+[2025-11-03 09:06:42Z INFO JobRunner] Endpoint data expansion completed for 3 endpoints
+[2025-11-03 09:06:42Z INFO JobRunner] Repository property expansion completed for 0 repositories
+[2025-11-03 09:06:42Z INFO JobRunner] Container property expansion completed - Containers: 0, Sidecars: 0
+[2025-11-03 09:06:42Z INFO JobRunner] Job extension initialization initiated - determining host type and loading appropriate extension
+[2025-11-03 09:06:42Z INFO ExtensionManager] Getting extensions for interface: 'Microsoft.VisualStudio.Services.Agent.Worker.IJobExtension'
+[2025-11-03 09:06:42Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.Build.BuildJobExtension, Agent.Worker
+[2025-11-03 09:06:42Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.Release.ReleaseJobExtension, Agent.Worker
+[2025-11-03 09:06:42Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.Release.DeploymentJobExtension, Agent.Worker
+[2025-11-03 09:06:42Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.Maintenance.MaintenanceJobExtension, Agent.Worker
+[2025-11-03 09:06:42Z INFO JobRunner] Job extension loaded successfully - HostType: Release, ExtensionType: ReleaseJobExtension
+[2025-11-03 09:06:42Z INFO JobRunner] Job steps initialization initiated - parsing step definitions and resolving task references
+[2025-11-03 09:06:42Z INFO ExecutionContext] Logs streaming mode: StreamToServer
+[2025-11-03 09:06:42Z INFO ReleaseJobExtension] Image version for job id 0c17f6f6-e005-570f-bbb0-c33762bd93bf is not set
+[2025-11-03 09:06:42Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-11-03 09:06:42Z INFO JobServerQueue] Try to append 1 batches web console lines for record '02e86fa8-3bff-4bab-a492-72c3bc4c51de', success rate: 1/1.
+[2025-11-03 09:06:42Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-11-03 09:06:43Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-11-03 09:06:44Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-11-03 09:06:45Z INFO ReleaseJobExtension] Run initial step from extension ReleaseJobExtension.
+[2025-11-03 09:06:45Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:45Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:45Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:45Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:45Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:45Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:45Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:45Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:45Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:45Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-11-03 09:06:45Z INFO JobServerQueue] Try to append 1 batches web console lines for record '02e86fa8-3bff-4bab-a492-72c3bc4c51de', success rate: 1/1.
+[2025-11-03 09:06:45Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-11-03 09:06:47Z INFO ReleaseJobExtension] Found Artifact = _Rahebar Project 2 of type TFGit
+[2025-11-03 09:06:47Z INFO ReleaseJobExtension] Downloading task definitions.
+[2025-11-03 09:06:47Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:47Z INFO HostContext] Well known config file 'TaskExceptionList': '/home/azureuser/myagent/bin/tasks-exception-list.json'
+[2025-11-03 09:06:47Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:47Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:47Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:47Z INFO HostContext] Well known directory 'Tasks': '/home/azureuser/myagent/_work/_tasks'
+[2025-11-03 09:06:47Z INFO TaskManager] Ensuring task exists: ID 'dee316a2-586f-4def-be79-488a1f503dfe', version '1.264.0', name 'KubernetesManifest', directory '/home/azureuser/myagent/_work/_tasks/KubernetesManifest_dee316a2-586f-4def-be79-488a1f503dfe/1.264.0'.
+[2025-11-03 09:06:47Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:47Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:47Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:47Z INFO HostContext] Well known directory 'Tasks': '/home/azureuser/myagent/_work/_tasks'
+[2025-11-03 09:06:47Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:47Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:47Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:47Z INFO HostContext] Well known directory 'Tasks': '/home/azureuser/myagent/_work/_tasks'
+[2025-11-03 09:06:47Z INFO ReleaseJobExtension] Downloading Node 6 runner.
+[2025-11-03 09:06:47Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:47Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:47Z INFO HostContext] Well known directory 'Externals': '/home/azureuser/myagent/externals'
+[2025-11-03 09:06:47Z INFO NodeJsUtil] Node 6 runner already exist.
+[2025-11-03 09:06:47Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-11-03 09:06:47Z INFO JobServerQueue] Try to append 1 batches web console lines for record '02e86fa8-3bff-4bab-a492-72c3bc4c51de', success rate: 1/1.
+[2025-11-03 09:06:47Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-11-03 09:06:48Z INFO ReleaseJobExtension] Parsing all task's condition inputs.
+[2025-11-03 09:06:48Z INFO ExpressionManager] Parsing expression: <succeeded()>
+[2025-11-03 09:06:48Z INFO ExpressionManager] Parsing expression: <succeeded()>
+[2025-11-03 09:06:48Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:48Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:48Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:48Z INFO HostContext] Well known directory 'Tasks': '/home/azureuser/myagent/_work/_tasks'
+[2025-11-03 09:06:48Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:48Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:48Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:48Z INFO HostContext] Well known directory 'TaskZips': '/home/azureuser/myagent/_work/_taskzips'
+[2025-11-03 09:06:48Z INFO TaskManager] Loading task definition '/home/azureuser/myagent/_work/_tasks/KubernetesManifest_dee316a2-586f-4def-be79-488a1f503dfe/1.264.0/task.json'.
+[2025-11-03 09:06:48Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:48Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:48Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:48Z INFO HostContext] Well known directory 'Tasks': '/home/azureuser/myagent/_work/_tasks'
+[2025-11-03 09:06:48Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:48Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:48Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:48Z INFO HostContext] Well known directory 'TaskZips': '/home/azureuser/myagent/_work/_taskzips'
+[2025-11-03 09:06:48Z INFO TaskManager] Loading task definition '/home/azureuser/myagent/_work/_tasks/KubernetesManifest_dee316a2-586f-4def-be79-488a1f503dfe/1.264.0/task.json'.
+[2025-11-03 09:06:48Z INFO ReleaseJobExtension] Adding pre-job step from extension.
+[2025-11-03 09:06:48Z INFO ReleaseJobExtension] Adding post-job step from extension.
+[2025-11-03 09:06:48Z INFO ExecutionContext] Logs streaming mode: StreamToServer
+[2025-11-03 09:06:48Z INFO ExecutionContext] Logs streaming mode: StreamToServer
+[2025-11-03 09:06:48Z INFO ExecutionContext] Logs streaming mode: StreamToServer
+[2025-11-03 09:06:48Z INFO ReleaseJobExtension] Adding post-job steps from tasks.
+[2025-11-03 09:06:48Z INFO ReleaseJobExtension] Total accessible running process: 113.
+[2025-11-03 09:06:48Z INFO JobRunner] Job extension initialization completed successfully
+[2025-11-03 09:06:48Z INFO JobRunner] Total job steps: 3.
+[2025-11-03 09:06:48Z INFO JobRunner] Run all job steps.
+[2025-11-03 09:06:48Z INFO JobRunner] Step execution pipeline initiated - beginning job steps execution with StepsRunner
+[2025-11-03 09:06:48Z INFO StepsRunner] Async command completion wait initiated - processing 2 pending commands
+[2025-11-03 09:06:48Z INFO StepsRunner] Async command initiated [Command:DetectDockerContainer, CommandType:AsyncCommandContext]
+[2025-11-03 09:06:48Z INFO AsyncCommandContext] Start flush buffered output.
+[2025-11-03 09:06:48Z INFO AsyncCommandContext] Finsh flush buffered output.
+[2025-11-03 09:06:48Z INFO AsyncCommandContext] Wait till async command task to finish.
+[2025-11-03 09:06:48Z INFO StepsRunner] Async command completed successfully: DetectDockerContainer
+[2025-11-03 09:06:48Z INFO StepsRunner] Async command initiated [Command:DetectDockerContainer, CommandType:AsyncCommandContext]
+[2025-11-03 09:06:48Z INFO AsyncCommandContext] Start flush buffered output.
+[2025-11-03 09:06:48Z INFO AsyncCommandContext] Finsh flush buffered output.
+[2025-11-03 09:06:48Z INFO AsyncCommandContext] Wait till async command task to finish.
+[2025-11-03 09:06:48Z INFO StepsRunner] Async command completed successfully: DetectDockerContainer
+[2025-11-03 09:06:48Z INFO StepsRunner] Async command completion wait finished - 2 commands processed
+[2025-11-03 09:06:48Z INFO StepsRunner] Step iteration loop initiated - beginning sequential step processing
+[2025-11-03 09:06:48Z INFO StepsRunner] Processing step 1/3: DisplayName='Download Artifacts', ContinueOnError=False, Enabled=True
+[2025-11-03 09:06:48Z INFO StepsRunner] ExecutionContext startup initiated for step: 'Download Artifacts'
+[2025-11-03 09:06:48Z INFO StepsRunner] Non-task step Download Artifacts started [StepType:JobExtensionRunner, Timeout:0min]
+[2025-11-03 09:06:48Z INFO StepsRunner] Variable expansion completed [Step:'Download Artifacts', Warnings:0, Target:None]
+[2025-11-03 09:06:48Z INFO StepsRunner] Job cancellation registration setup [Step:'Download Artifacts', JobCancellationRequested:False, RegistrationActive:True]
+[2025-11-03 09:06:48Z INFO ExpressionManager] Evaluating: SucceededNode()
+[2025-11-03 09:06:48Z INFO ExpressionManager] Result: True
+[2025-11-03 09:06:48Z INFO StepsRunner] Condition evaluation completed - Result: True, Step: 'Download Artifacts'
+[2025-11-03 09:06:48Z INFO StepsRunner] RunStepAsync execution initiated for step: 'Download Artifacts'
+[2025-11-03 09:06:48Z INFO StepsRunner] Individual step execution initiated: 'Download Artifacts'
+[2025-11-03 09:06:48Z INFO StepsRunner] UTF-8 codepage switching initiated for step: 'Download Artifacts'
+[2025-11-03 09:06:48Z INFO StepsRunner] UTF-8 codepage switching completed for step: 'Download Artifacts'
+[2025-11-03 09:06:48Z INFO StepsRunner] Codepage configuration [Platform:Unix, RetainEncoding:True, CurrentCodepage:65001]
+[2025-11-03 09:06:48Z INFO StepsRunner] Step main execution initiated: 'Download Artifacts'
+[2025-11-03 09:06:48Z INFO ExtensionManager] Getting extensions for interface: 'Microsoft.VisualStudio.Services.Agent.Worker.Release.IArtifactExtension'
+[2025-11-03 09:06:48Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.Release.Artifacts.BuildArtifact, Agent.Worker
+[2025-11-03 09:06:48Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.Release.Artifacts.JenkinsArtifact, Agent.Worker
+[2025-11-03 09:06:48Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.Release.Artifacts.GitHubArtifact, Agent.Worker
+[2025-11-03 09:06:48Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.Release.Artifacts.TfsGitArtifact, Agent.Worker
+[2025-11-03 09:06:48Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.Release.Artifacts.TfsVCArtifact, Agent.Worker
+[2025-11-03 09:06:48Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.Release.Artifacts.CustomArtifact, Agent.Worker
+[2025-11-03 09:06:48Z INFO ReleaseJobExtension] Found artifact extension of type TFGit
+[2025-11-03 09:06:48Z INFO ExtensionManager] Getting extensions for interface: 'Microsoft.VisualStudio.Services.Agent.Worker.Build.ISourceProvider'
+[2025-11-03 09:06:48Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.Build.ExternalGitSourceProvider, Agent.Worker
+[2025-11-03 09:06:48Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.Build.GitHubSourceProvider, Agent.Worker
+[2025-11-03 09:06:48Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.Build.GitHubEnterpriseSourceProvider, Agent.Worker
+[2025-11-03 09:06:48Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.Build.BitbucketSourceProvider, Agent.Worker
+[2025-11-03 09:06:48Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.Build.SvnSourceProvider, Agent.Worker
+[2025-11-03 09:06:48Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.Build.TfsGitSourceProvider, Agent.Worker
+[2025-11-03 09:06:48Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.Build.TfsVCSourceProvider, Agent.Worker
+[2025-11-03 09:06:48Z INFO SourceProvider] Get 'SourcesDirectory': '/home/azureuser/myagent/_work/r2/a/_Rahebar Project 2'
+[2025-11-03 09:06:48Z INFO SourceProvider] Get 'SourceBranch': 'main'
+[2025-11-03 09:06:48Z INFO SourceProvider] Get 'SourceVersion': 'e94f126ef30f9f5ecc3ac79657bae27b9a13e2b4'
+[2025-11-03 09:06:48Z INFO TfsGitSourceProvider] Repository url=https://journey2azuredevops@dev.azure.com/journey2azuredevops/Rahebar Project 2/_git/Rahebar Project 2
+[2025-11-03 09:06:48Z INFO TfsGitSourceProvider] targetPath=/home/azureuser/myagent/_work/r2/a/_Rahebar Project 2
+[2025-11-03 09:06:48Z INFO TfsGitSourceProvider] sourceBranch=main
+[2025-11-03 09:06:48Z INFO TfsGitSourceProvider] sourceVersion=e94f126ef30f9f5ecc3ac79657bae27b9a13e2b4
+[2025-11-03 09:06:48Z INFO TfsGitSourceProvider] clean=False
+[2025-11-03 09:06:48Z INFO TfsGitSourceProvider] checkoutSubmodules=False
+[2025-11-03 09:06:48Z INFO TfsGitSourceProvider] checkoutNestedSubmodules=True
+[2025-11-03 09:06:48Z INFO TfsGitSourceProvider] exposeCred=False
+[2025-11-03 09:06:48Z INFO TfsGitSourceProvider] fetchDepth=0
+[2025-11-03 09:06:48Z INFO TfsGitSourceProvider] gitLfsSupport=False
+[2025-11-03 09:06:48Z INFO TfsGitSourceProvider] acceptUntrustedCerts=False
+[2025-11-03 09:06:48Z INFO TfsGitSourceProvider] fetchTags=True
+[2025-11-03 09:06:48Z INFO GitCommandManager] Which: 'git'
+[2025-11-03 09:06:48Z INFO GitCommandManager] Location: '{matches.First()}'
+[2025-11-03 09:06:48Z INFO GitCommandManager] Which: 'git-lfs'
+[2025-11-03 09:06:48Z INFO GitCommandManager] Not found.
+[2025-11-03 09:06:48Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:48Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:48Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Starting process:
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   File name: '/usr/bin/git'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Arguments: 'version'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Working directory: '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   ContinueAfterCancelProcessTreeKillAttempt: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Sigint timeout: '00:00:07.5000000'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Sigterm timeout: '00:00:02.5000000'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Try to use graceful shutdown: False
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Exited process 2237 with exit code 0
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Process started with process id 2237, waiting for process exit.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Finished process 2237 with exit code 0, and elapsed time 00:00:00.0126494.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Starting process:
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   File name: '/usr/bin/git'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Arguments: 'init "/home/azureuser/myagent/_work/r2/a/_Rahebar Project 2"'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Working directory: '/home/azureuser/myagent/_work/r2/a/_Rahebar Project 2'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   ContinueAfterCancelProcessTreeKillAttempt: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Sigint timeout: '00:00:07.5000000'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Sigterm timeout: '00:00:02.5000000'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Try to use graceful shutdown: False
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Updated oom_score_adj to 500 for PID: 2239.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Process started with process id 2239, waiting for process exit.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Exited process 2239 with exit code 0
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Finished process 2239 with exit code 0, and elapsed time 00:00:00.0100100.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Starting process:
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   File name: '/usr/bin/git'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Arguments: 'remote add origin https://journey2azuredevops@dev.azure.com/journey2azuredevops/Rahebar%20Project%202/_git/Rahebar%20Project%202'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Working directory: '/home/azureuser/myagent/_work/r2/a/_Rahebar Project 2'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   ContinueAfterCancelProcessTreeKillAttempt: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Sigint timeout: '00:00:07.5000000'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Sigterm timeout: '00:00:02.5000000'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Try to use graceful shutdown: False
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Updated oom_score_adj to 500 for PID: 2241.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Process started with process id 2241, waiting for process exit.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Exited process 2241 with exit code 0
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Finished process 2241 with exit code 0, and elapsed time 00:00:00.0049389.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Starting process:
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   File name: '/usr/bin/git'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Arguments: 'config gc.auto 0'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Working directory: '/home/azureuser/myagent/_work/r2/a/_Rahebar Project 2'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   ContinueAfterCancelProcessTreeKillAttempt: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Sigint timeout: '00:00:07.5000000'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Sigterm timeout: '00:00:02.5000000'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Try to use graceful shutdown: False
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Updated oom_score_adj to 500 for PID: 2242.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Process started with process id 2242, waiting for process exit.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Exited process 2242 with exit code 0
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Finished process 2242 with exit code 0, and elapsed time 00:00:00.0038134.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Starting process:
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   File name: '/usr/bin/git'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Arguments: 'config http.version HTTP/1.1'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Working directory: '/home/azureuser/myagent/_work/r2/a/_Rahebar Project 2'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   ContinueAfterCancelProcessTreeKillAttempt: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Sigint timeout: '00:00:07.5000000'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Sigterm timeout: '00:00:02.5000000'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Try to use graceful shutdown: False
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Updated oom_score_adj to 500 for PID: 2243.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Process started with process id 2243, waiting for process exit.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Exited process 2243 with exit code 0
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Finished process 2243 with exit code 0, and elapsed time 00:00:00.0037531.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Starting process:
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   File name: '/usr/bin/git'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Arguments: 'config core.longpaths true'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Working directory: '/home/azureuser/myagent/_work/r2/a/_Rahebar Project 2'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   ContinueAfterCancelProcessTreeKillAttempt: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Sigint timeout: '00:00:07.5000000'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Sigterm timeout: '00:00:02.5000000'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Try to use graceful shutdown: False
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Updated oom_score_adj to 500 for PID: 2244.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Process started with process id 2244, waiting for process exit.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Exited process 2244 with exit code 0
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Finished process 2244 with exit code 0, and elapsed time 00:00:00.0043957.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Starting process:
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   File name: '/usr/bin/git'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Arguments: 'config --get-all http.https://journey2azuredevops@dev.azure.com/journey2azuredevops/Rahebar%20Project%202/_git/Rahebar%20Project%202.extraheader'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Working directory: '/home/azureuser/myagent/_work/r2/a/_Rahebar Project 2'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   ContinueAfterCancelProcessTreeKillAttempt: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Sigint timeout: '00:00:07.5000000'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Sigterm timeout: '00:00:02.5000000'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Try to use graceful shutdown: False
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Updated oom_score_adj to 500 for PID: 2245.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Process started with process id 2245, waiting for process exit.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Exited process 2245 with exit code 1
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Finished process 2245 with exit code 1, and elapsed time 00:00:00.0056545.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Starting process:
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   File name: '/usr/bin/git'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Arguments: 'config --get-all http.proxy'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Working directory: '/home/azureuser/myagent/_work/r2/a/_Rahebar Project 2'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   ContinueAfterCancelProcessTreeKillAttempt: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Sigint timeout: '00:00:07.5000000'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Sigterm timeout: '00:00:02.5000000'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Try to use graceful shutdown: False
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Updated oom_score_adj to 500 for PID: 2246.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Process started with process id 2246, waiting for process exit.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Exited process 2246 with exit code 1
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Finished process 2246 with exit code 1, and elapsed time 00:00:00.0050207.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Starting process:
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   File name: '/usr/bin/git'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Arguments: '--config-env=http.extraheader=env_var_http.extraheader fetch --tags --prune --prune-tags --progress --no-recurse-submodules origin'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Working directory: '/home/azureuser/myagent/_work/r2/a/_Rahebar Project 2'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   ContinueAfterCancelProcessTreeKillAttempt: 'False'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Sigint timeout: '00:00:07.5000000'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Sigterm timeout: '00:00:02.5000000'
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper]   Try to use graceful shutdown: False
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Updated oom_score_adj to 500 for PID: 2247.
+[2025-11-03 09:06:48Z INFO ProcessInvokerWrapper] Process started with process id 2247, waiting for process exit.
+[2025-11-03 09:06:49Z INFO JobServerQueue] Try to append 1 batches web console lines for record '02e86fa8-3bff-4bab-a492-72c3bc4c51de', success rate: 1/1.
+[2025-11-03 09:06:49Z INFO JobServerQueue] Try to upload 1 log files or attachments, success rate: 1/1.
+[2025-11-03 09:06:49Z INFO JobServerQueue] Try to append 1 batches web console lines for record '0c17f6f6-e005-570f-bbb0-c33762bd93bf', success rate: 1/1.
+[2025-11-03 09:06:50Z INFO JobServerQueue] Try to append 1 batches web console lines for record '76616436-557d-4794-a537-0f2d3e8577c1', success rate: 1/1.
+[2025-11-03 09:06:50Z INFO JobServerQueue] Try to append 1 batches web console lines for record '76616436-557d-4794-a537-0f2d3e8577c1', success rate: 1/1.
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper] Exited process 2247 with exit code 0
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:51Z INFO JobServerQueue] Try to append 1 batches web console lines for record '76616436-557d-4794-a537-0f2d3e8577c1', success rate: 1/1.
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper] Finished process 2247 with exit code 0, and elapsed time 00:00:02.6969890.
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper] Starting process:
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   File name: '/usr/bin/git'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   Arguments: 'checkout --progress --force e94f126ef30f9f5ecc3ac79657bae27b9a13e2b4'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   Working directory: '/home/azureuser/myagent/_work/r2/a/_Rahebar Project 2'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   ContinueAfterCancelProcessTreeKillAttempt: 'False'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   Sigint timeout: '00:00:07.5000000'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   Sigterm timeout: '00:00:02.5000000'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   Try to use graceful shutdown: False
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper] Updated oom_score_adj to 500 for PID: 2256.
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper] Process started with process id 2256, waiting for process exit.
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper] Exited process 2256 with exit code 0
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper] Finished process 2256 with exit code 0, and elapsed time 00:00:00.0212023.
+[2025-11-03 09:06:51Z INFO ExtensionManager] Getting extensions for interface: 'Microsoft.VisualStudio.Services.Agent.Worker.Release.IArtifactExtension'
+[2025-11-03 09:06:51Z INFO StepsRunner] Step main execution completed successfully: 'Download Artifacts'
+[2025-11-03 09:06:51Z INFO StepsRunner] Async command completion wait initiated for step: 'Download Artifacts' - Commands: 0
+[2025-11-03 09:06:51Z INFO StepsRunner] Step async command summary [Step:'Download Artifacts', TotalCommands:0, CommandResult:]
+[2025-11-03 09:06:51Z INFO StepsRunner] Step result: 'Download Artifacts', Result: 
+[2025-11-03 09:06:51Z INFO StepsRunner] Step execution summary - Step: 'Download Artifacts', FinalResult: Succeeded
+[2025-11-03 09:06:51Z INFO StepsRunner] RunStepAsync execution completed for step: 'Download Artifacts' - Result: Succeeded
+[2025-11-03 09:06:51Z INFO StepsRunner] Step cancellation registration cleanup [Step:'Download Artifacts', RegistrationActive:True]
+[2025-11-03 09:06:51Z INFO StepsRunner] Job result unchanged - Step: 'Download Artifacts', StepResult: Succeeded, JobResultKept:
+[2025-11-03 09:06:51Z INFO StepsRunner] Processing step 2/3: DisplayName='deploy', ContinueOnError=False, Enabled=True
+[2025-11-03 09:06:51Z INFO StepsRunner] ExecutionContext startup initiated for step: 'deploy'
+[2025-11-03 09:06:51Z INFO StepsRunner] Task step initiated [TaskName:KubernetesManifest, TaskId:dee316a2-586f-4def-be79-488a1f503dfe, Version:1.264.0, Stage:Main]
+[2025-11-03 09:06:51Z INFO StepsRunner] Variable expansion completed [Step:'deploy', Warnings:0, Target:None]
+[2025-11-03 09:06:51Z INFO StepsRunner] Job cancellation registration setup [Step:'deploy', JobCancellationRequested:False, RegistrationActive:True]
+[2025-11-03 09:06:51Z INFO ExpressionManager] Evaluating: succeeded()
+[2025-11-03 09:06:51Z INFO ExpressionManager] Result: True
+[2025-11-03 09:06:51Z INFO StepsRunner] Condition evaluation completed - Result: True, Step: 'deploy'
+[2025-11-03 09:06:51Z INFO StepsRunner] RunStepAsync execution initiated for step: 'deploy'
+[2025-11-03 09:06:51Z INFO StepsRunner] Individual step execution initiated: 'deploy'
+[2025-11-03 09:06:51Z INFO StepsRunner] UTF-8 codepage switching initiated for step: 'deploy'
+[2025-11-03 09:06:51Z INFO StepsRunner] UTF-8 codepage switching completed for step: 'deploy'
+[2025-11-03 09:06:51Z INFO StepsRunner] Codepage configuration [Platform:Unix, RetainEncoding:True, CurrentCodepage:65001]
+[2025-11-03 09:06:51Z INFO StepsRunner] Step main execution initiated: 'deploy'
+[2025-11-03 09:06:51Z INFO TaskRunner] Task execution initiated - Task: 'KubernetesManifest@1.264.0', Stage: Main
+[2025-11-03 09:06:51Z INFO TaskRunner] Core task execution initiated - transitioning to RunAsyncInternal()
+[2025-11-03 09:06:51Z INFO TaskRunner] Task execution pipeline initiated - Task: 'KubernetesManifest@1.264.0', Stage: Main
+[2025-11-03 09:06:51Z INFO TaskRunner] Task definition loading initiated - Task: 'KubernetesManifest@1.264.0', TaskId: 'dee316a2-586f-4def-be79-488a1f503dfe', Stage: 'Main'
+[2025-11-03 09:06:51Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:51Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:51Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:51Z INFO HostContext] Well known directory 'Tasks': '/home/azureuser/myagent/_work/_tasks'
+[2025-11-03 09:06:51Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:51Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:51Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:51Z INFO HostContext] Well known directory 'TaskZips': '/home/azureuser/myagent/_work/_taskzips'
+[2025-11-03 09:06:51Z INFO TaskManager] Loading task definition '/home/azureuser/myagent/_work/_tasks/KubernetesManifest_dee316a2-586f-4def-be79-488a1f503dfe/1.264.0/task.json'.
+[2025-11-03 09:06:51Z INFO TaskRunner] Handler selection initiated - Available handlers: 3
+[2025-11-03 09:06:51Z INFO TaskRunner] Get handler data for target platform Linux
+[2025-11-03 09:06:51Z INFO TaskRunner] Handler selected successfully - Type: Microsoft.VisualStudio.Services.Agent.Worker.Node20_1HandlerData
+[2025-11-03 09:06:51Z INFO TaskRunner] Task input loading completed - 36 inputs for available
+[2025-11-03 09:06:51Z INFO TaskRunner] Loading instance inputs - Processing 34 instance inputs
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'action' : deploy
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'connectionType' : azureResourceManager
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'azureSubscriptionEndpoint' : 89854baf-a3ff-472c-b3f4-d406e6139f98
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'azureResourceGroup' : Sicario
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'kubernetesCluster' : azuredevops
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'useClusterAdmin' : false
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'namespace' : votechor
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'strategy' : none
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'trafficSplitMethod' : pod
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'percentage' : 0
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'baselineAndCanaryReplicas' : 1
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'manifests' : $(System.DefaultWorkingDirectory)/_Rahebar Project 2/k8s-specifications/vote-deployment.yaml
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'containers' : 
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'imagePullSecrets' : 
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'renderType' : helm
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'dockerComposeFile' : 
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'helmChart' : 
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'releaseName' : 
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'overrideFiles' : 
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'overrides' : 
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'kustomizationPath' : 
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'resourceToPatch' : file
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'resourceFileToPatch' : 
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'kind' : 
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'name' : 
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'replicas' : 
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'mergeStrategy' : strategic
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'arguments' : 
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'patch' : 
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'secretType' : dockerRegistry
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'secretName' : 
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'secretArguments' : 
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'rolloutStatusTimeout' : 0
+[2025-11-03 09:06:51Z INFO TaskRunner] Processing instance input: 'resourceType' : Microsoft.ContainerService/managedClusters
+[2025-11-03 09:06:51Z INFO TaskRunner] Instance input merging completed - Total processed inputs: 36
+[2025-11-03 09:06:51Z INFO TaskRunner] Security validation completed - No secret injection detected
+[2025-11-03 09:06:51Z INFO TaskRunner] The original input is a rooted path, return absolute path: /home/azureuser/myagent/_work/r2/a/_Rahebar Project 2/k8s-specifications/vote-deployment.yaml
+[2025-11-03 09:06:51Z INFO ExtensionManager] Getting extensions for interface: 'Microsoft.VisualStudio.Services.Agent.Worker.IJobExtension'
+[2025-11-03 09:06:51Z INFO ReleaseJobExtension] Artifact root path is system.artifactsDirectory: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:51Z INFO ReleaseJobExtension] After prefix Artifact Path Root provide by JobExtension: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:51Z INFO ReleaseJobExtension] Return absolute path after prefix ArtifactPathRoot: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:51Z INFO TaskRunner] Release JobExtension resolved a rooted path:: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:51Z INFO ExtensionManager] Getting extensions for interface: 'Microsoft.VisualStudio.Services.Agent.Worker.IJobExtension'
+[2025-11-03 09:06:51Z INFO ReleaseJobExtension] Artifact root path is system.artifactsDirectory: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:51Z INFO ReleaseJobExtension] After prefix Artifact Path Root provide by JobExtension: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:51Z INFO ReleaseJobExtension] Return absolute path after prefix ArtifactPathRoot: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:51Z INFO TaskRunner] Release JobExtension resolved a rooted path:: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:51Z INFO ExtensionManager] Getting extensions for interface: 'Microsoft.VisualStudio.Services.Agent.Worker.IJobExtension'
+[2025-11-03 09:06:51Z INFO ReleaseJobExtension] Artifact root path is system.artifactsDirectory: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:51Z INFO ReleaseJobExtension] After prefix Artifact Path Root provide by JobExtension: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:51Z INFO ReleaseJobExtension] Return absolute path after prefix ArtifactPathRoot: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:51Z INFO TaskRunner] Release JobExtension resolved a rooted path:: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:51Z INFO ExtensionManager] Getting extensions for interface: 'Microsoft.VisualStudio.Services.Agent.Worker.IJobExtension'
+[2025-11-03 09:06:51Z INFO ReleaseJobExtension] Artifact root path is system.artifactsDirectory: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:51Z INFO ReleaseJobExtension] After prefix Artifact Path Root provide by JobExtension: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:51Z INFO ReleaseJobExtension] Return absolute path after prefix ArtifactPathRoot: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:51Z INFO TaskRunner] Release JobExtension resolved a rooted path:: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:51Z INFO TaskRunner] Environment setup completed - Loaded 0 environment variables
+[2025-11-03 09:06:51Z INFO TaskRunner] Service endpoint processing completed - Found 1 endpoint references
+[2025-11-03 09:06:51Z INFO TaskRunner] Endpoint resolution initiated - Resolving endpoint references
+[2025-11-03 09:06:51Z INFO TaskRunner] Endpoint resolution completed - Resolved 2 endpoints, Endpoints: Azure subscription 1 (48b36301-8ab0-4643-8e5a-831caace9045), SystemVssConnection
+[2025-11-03 09:06:51Z INFO TaskRunner] Secure file processing initiated - Extracting secure file references
+[2025-11-03 09:06:51Z INFO TaskRunner] Secure file processing completed - Found 0 secure file references
+[2025-11-03 09:06:51Z INFO TaskRunner] Secure file resolution initiated - Resolving secure file references
+[2025-11-03 09:06:51Z INFO TaskRunner] Secure file resolution completed - Resolved 0 secure files. Secure Files: 
+[2025-11-03 09:06:51Z INFO TaskRunner] Output variables setup completed - Configured 1 output variables
+[2025-11-03 09:06:51Z INFO ExtensionManager] Getting extensions for interface: 'Microsoft.VisualStudio.Services.Agent.Worker.IWorkerCommandExtension'
+[2025-11-03 09:06:51Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.TaskCommandExtension, Agent.Worker
+[2025-11-03 09:06:51Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.Build.ArtifactCommandExtension, Agent.Worker
+[2025-11-03 09:06:51Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.Build.BuildCommandExtension, Agent.Worker
+[2025-11-03 09:06:51Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.CodeCoverage.CodeCoverageCommandExtension, Agent.Worker
+[2025-11-03 09:06:51Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.TestResults.ResultsCommandExtension, Agent.Worker
+[2025-11-03 09:06:51Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.Telemetry.TelemetryCommandExtension, Agent.Worker
+[2025-11-03 09:06:51Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.Release.ReleaseCommandExtension, Agent.Worker
+[2025-11-03 09:06:51Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Worker.PluginInternalCommandExtension, Agent.Worker
+[2025-11-03 09:06:51Z INFO WorkerCommandManager] Register command extension for area task
+[2025-11-03 09:06:51Z INFO WorkerCommandManager] Register command extension for area artifact
+[2025-11-03 09:06:51Z INFO WorkerCommandManager] Register command extension for area build
+[2025-11-03 09:06:51Z INFO WorkerCommandManager] Register command extension for area codecoverage
+[2025-11-03 09:06:51Z INFO WorkerCommandManager] Register command extension for area results
+[2025-11-03 09:06:51Z INFO WorkerCommandManager] Register command extension for area telemetry
+[2025-11-03 09:06:51Z INFO WorkerCommandManager] Register command extension for area release
+[2025-11-03 09:06:51Z INFO WorkerCommandManager] Register command extension for area plugininternal
+[2025-11-03 09:06:51Z INFO NodeHandler] Handler.AfterExecutionContextInitialized _continueAfterCancelProcessTreeKillAttempt = False
+[2025-11-03 09:06:51Z INFO TaskRunner] Handler creation completed - Handler created: NodeHandler
+[2025-11-03 09:06:51Z INFO TaskRunner] Current handler is Node. Trying to determing the SDK version.
+[2025-11-03 09:06:51Z INFO TaskRunner] Node SDK version: 4.13.0. Correlation ID is required: True.
+[2025-11-03 09:06:51Z INFO TaskRunner] Task handler execution initiated - Task: 'deploy', Retry count: 0
+[2025-11-03 09:06:51Z INFO TaskRunner] Standard execution - Running handler without retry
+[2025-11-03 09:06:51Z INFO NodeHandler] AZP_AGENT_IGNORE_VSTSTASKLIB enabled, ignoring fix
+[2025-11-03 09:06:51Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:51Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:51Z INFO HostContext] Well known directory 'Externals': '/home/azureuser/myagent/externals'
+[2025-11-03 09:06:51Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:51Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:51Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper] Starting process:
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   File name: '/home/azureuser/myagent/externals/node20_1/bin/node'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   Arguments: '-v'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   Working directory: '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   ContinueAfterCancelProcessTreeKillAttempt: 'False'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   Sigint timeout: '00:00:07.5000000'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   Sigterm timeout: '00:00:02.5000000'
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper]   Try to use graceful shutdown: False
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper] Updated oom_score_adj to 500 for PID: 2257.
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper] Process started with process id 2257, waiting for process exit.
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper] Exited process 2257 with exit code 0
+[2025-11-03 09:06:51Z INFO ProcessInvokerWrapper] Finished process 2257 with exit code 0, and elapsed time 00:00:00.0112032.
+[2025-11-03 09:06:51Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-11-03 09:06:52Z INFO JobServerQueue] Skip 1 batches web console lines for last run
+[2025-11-03 09:06:52Z INFO JobServerQueue] Try to upload 1 log files or attachments, success rate: 1/1.
+[2025-11-03 09:06:52Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-11-03 09:06:52Z INFO JobServerQueue] Try to append 2 batches web console lines for record '76616436-557d-4794-a537-0f2d3e8577c1', success rate: 2/2.
+[2025-11-03 09:06:52Z INFO JobServerQueue] Try to append 1 batches web console lines for record '5e83eabc-15dc-5dcd-3617-51bab1cf5989', success rate: 1/1.
+[2025-11-03 09:06:53Z INFO NodeHandler] Task.json has node20_1 handler data: True node20ResultsInGlibCError = False
+[2025-11-03 09:06:53Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:53Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:53Z INFO HostContext] Well known directory 'Externals': '/home/azureuser/myagent/externals'
+[2025-11-03 09:06:53Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-11-03 09:06:54Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-11-03 09:06:54Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:54Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:54Z INFO HostContext] Well known directory 'Externals': '/home/azureuser/myagent/externals'
+[2025-11-03 09:06:54Z INFO ProcessInvokerWrapper] Starting process:
+[2025-11-03 09:06:54Z INFO ProcessInvokerWrapper]   File name: '/home/azureuser/myagent/externals/node20_1/bin/node'
+[2025-11-03 09:06:54Z INFO ProcessInvokerWrapper]   Arguments: '"/home/azureuser/myagent/_work/_tasks/KubernetesManifest_dee316a2-586f-4def-be79-488a1f503dfe/1.264.0/src//run.js"'
+[2025-11-03 09:06:54Z INFO ProcessInvokerWrapper]   Working directory: '/home/azureuser/myagent/_work/r2/a'
+[2025-11-03 09:06:54Z INFO ProcessInvokerWrapper]   Require exit code zero: 'True'
+[2025-11-03 09:06:54Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2025-11-03 09:06:54Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2025-11-03 09:06:54Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2025-11-03 09:06:54Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2025-11-03 09:06:54Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2025-11-03 09:06:54Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2025-11-03 09:06:54Z INFO ProcessInvokerWrapper]   ContinueAfterCancelProcessTreeKillAttempt: 'False'
+[2025-11-03 09:06:54Z INFO ProcessInvokerWrapper]   Sigint timeout: '00:00:07.5000000'
+[2025-11-03 09:06:54Z INFO ProcessInvokerWrapper]   Sigterm timeout: '00:00:02.5000000'
+[2025-11-03 09:06:54Z INFO ProcessInvokerWrapper]   Try to use graceful shutdown: False
+[2025-11-03 09:06:54Z INFO ProcessInvokerWrapper] Updated oom_score_adj to 500 for PID: 2258.
+[2025-11-03 09:06:54Z INFO ProcessInvokerWrapper] Process started with process id 2258, waiting for process exit.
+[2025-11-03 09:06:56Z INFO JobServerQueue] Try to append 1 batches web console lines for record '5e83eabc-15dc-5dcd-3617-51bab1cf5989', success rate: 1/1.
+[2025-11-03 09:06:57Z INFO JobServerQueue] Try to append 1 batches web console lines for record '5e83eabc-15dc-5dcd-3617-51bab1cf5989', success rate: 1/1.
+[2025-11-03 09:06:58Z INFO JobServerQueue] Try to append 1 batches web console lines for record '5e83eabc-15dc-5dcd-3617-51bab1cf5989', success rate: 1/1.
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper] Exited process 2258 with exit code 0
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper] Finished process 2258 with exit code 0, and elapsed time 00:00:03.7313045.
+[2025-11-03 09:06:58Z INFO TaskRunner] Task handler execution completed - Task: 'deploy'
+[2025-11-03 09:06:58Z INFO TaskRunner] Core task execution completed successfully - Task: 'deploy'
+[2025-11-03 09:06:58Z INFO TaskRunner] Task information removed from user agent - Task: 'deploy'
+[2025-11-03 09:06:58Z INFO StepsRunner] Step main execution completed successfully: 'deploy'
+[2025-11-03 09:06:58Z INFO StepsRunner] Async command completion wait initiated for step: 'deploy' - Commands: 0
+[2025-11-03 09:06:58Z INFO StepsRunner] Step async command summary [Step:'deploy', TotalCommands:0, CommandResult:]
+[2025-11-03 09:06:58Z INFO StepsRunner] Step result: 'deploy', Result: 
+[2025-11-03 09:06:58Z INFO StepsRunner] Step execution summary - Step: 'deploy', FinalResult: Succeeded
+[2025-11-03 09:06:58Z INFO StepsRunner] RunStepAsync execution completed for step: 'deploy' - Result: Succeeded
+[2025-11-03 09:06:58Z INFO StepsRunner] Step cancellation registration cleanup [Step:'deploy', RegistrationActive:True]
+[2025-11-03 09:06:58Z INFO StepsRunner] Job result unchanged - Step: 'deploy', StepResult: Succeeded, JobResultKept:
+[2025-11-03 09:06:58Z INFO StepsRunner] Task step completion - TaskName:KubernetesManifest, StepIndex:2/3, Result: Succeeded, TaskStage:Main
+[2025-11-03 09:06:58Z INFO StepsRunner] Processing step 3/3: DisplayName='deploy', ContinueOnError=False, Enabled=True
+[2025-11-03 09:06:58Z INFO StepsRunner] ExecutionContext startup initiated for step: 'deploy'
+[2025-11-03 09:06:58Z INFO StepsRunner] Task step initiated [TaskName:KubernetesManifest, TaskId:dee316a2-586f-4def-be79-488a1f503dfe, Version:1.264.0, Stage:Main]
+[2025-11-03 09:06:58Z INFO StepsRunner] Variable expansion completed [Step:'deploy', Warnings:0, Target:None]
+[2025-11-03 09:06:58Z INFO StepsRunner] Job cancellation registration setup [Step:'deploy', JobCancellationRequested:False, RegistrationActive:True]
+[2025-11-03 09:06:58Z INFO ExpressionManager] Evaluating: succeeded()
+[2025-11-03 09:06:58Z INFO ExpressionManager] Result: True
+[2025-11-03 09:06:58Z INFO StepsRunner] Condition evaluation completed - Result: True, Step: 'deploy'
+[2025-11-03 09:06:58Z INFO StepsRunner] RunStepAsync execution initiated for step: 'deploy'
+[2025-11-03 09:06:58Z INFO StepsRunner] Individual step execution initiated: 'deploy'
+[2025-11-03 09:06:58Z INFO StepsRunner] UTF-8 codepage switching initiated for step: 'deploy'
+[2025-11-03 09:06:58Z INFO StepsRunner] UTF-8 codepage switching completed for step: 'deploy'
+[2025-11-03 09:06:58Z INFO StepsRunner] Codepage configuration [Platform:Unix, RetainEncoding:True, CurrentCodepage:65001]
+[2025-11-03 09:06:58Z INFO StepsRunner] Step main execution initiated: 'deploy'
+[2025-11-03 09:06:58Z INFO TaskRunner] Task execution initiated - Task: 'KubernetesManifest@1.264.0', Stage: Main
+[2025-11-03 09:06:58Z INFO TaskRunner] Core task execution initiated - transitioning to RunAsyncInternal()
+[2025-11-03 09:06:58Z INFO TaskRunner] Task execution pipeline initiated - Task: 'KubernetesManifest@1.264.0', Stage: Main
+[2025-11-03 09:06:58Z INFO TaskRunner] Task definition loading initiated - Task: 'KubernetesManifest@1.264.0', TaskId: 'dee316a2-586f-4def-be79-488a1f503dfe', Stage: 'Main'
+[2025-11-03 09:06:58Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:58Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:58Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:58Z INFO HostContext] Well known directory 'Tasks': '/home/azureuser/myagent/_work/_tasks'
+[2025-11-03 09:06:58Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:58Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:58Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:58Z INFO HostContext] Well known directory 'TaskZips': '/home/azureuser/myagent/_work/_taskzips'
+[2025-11-03 09:06:58Z INFO TaskManager] Loading task definition '/home/azureuser/myagent/_work/_tasks/KubernetesManifest_dee316a2-586f-4def-be79-488a1f503dfe/1.264.0/task.json'.
+[2025-11-03 09:06:58Z INFO TaskRunner] Handler selection initiated - Available handlers: 3
+[2025-11-03 09:06:58Z INFO TaskRunner] Get handler data for target platform Linux
+[2025-11-03 09:06:58Z INFO TaskRunner] Handler selected successfully - Type: Microsoft.VisualStudio.Services.Agent.Worker.Node20_1HandlerData
+[2025-11-03 09:06:58Z INFO TaskRunner] Task input loading completed - 36 inputs for available
+[2025-11-03 09:06:58Z INFO TaskRunner] Loading instance inputs - Processing 34 instance inputs
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'action' : deploy
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'connectionType' : azureResourceManager
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'azureSubscriptionEndpoint' : 89854baf-a3ff-472c-b3f4-d406e6139f98
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'azureResourceGroup' : Sicario
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'kubernetesCluster' : azuredevops
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'useClusterAdmin' : false
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'namespace' : votechor
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'strategy' : none
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'trafficSplitMethod' : pod
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'percentage' : 0
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'baselineAndCanaryReplicas' : 1
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'manifests' : $(System.DefaultWorkingDirectory)/_Rahebar Project 2/k8s-specifications/vote-service.yaml
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'containers' : 
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'imagePullSecrets' : 
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'renderType' : helm
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'dockerComposeFile' : 
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'helmChart' : 
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'releaseName' : 
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'overrideFiles' : 
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'overrides' : 
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'kustomizationPath' : 
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'resourceToPatch' : file
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'resourceFileToPatch' : 
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'kind' : 
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'name' : 
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'replicas' : 
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'mergeStrategy' : strategic
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'arguments' : 
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'patch' : 
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'secretType' : dockerRegistry
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'secretName' : 
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'secretArguments' : 
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'rolloutStatusTimeout' : 0
+[2025-11-03 09:06:58Z INFO TaskRunner] Processing instance input: 'resourceType' : Microsoft.ContainerService/managedClusters
+[2025-11-03 09:06:58Z INFO TaskRunner] Instance input merging completed - Total processed inputs: 36
+[2025-11-03 09:06:58Z INFO TaskRunner] Security validation completed - No secret injection detected
+[2025-11-03 09:06:58Z INFO TaskRunner] The original input is a rooted path, return absolute path: /home/azureuser/myagent/_work/r2/a/_Rahebar Project 2/k8s-specifications/vote-service.yaml
+[2025-11-03 09:06:58Z INFO ExtensionManager] Getting extensions for interface: 'Microsoft.VisualStudio.Services.Agent.Worker.IJobExtension'
+[2025-11-03 09:06:58Z INFO ReleaseJobExtension] Artifact root path is system.artifactsDirectory: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:58Z INFO ReleaseJobExtension] After prefix Artifact Path Root provide by JobExtension: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:58Z INFO ReleaseJobExtension] Return absolute path after prefix ArtifactPathRoot: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:58Z INFO TaskRunner] Release JobExtension resolved a rooted path:: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:58Z INFO ExtensionManager] Getting extensions for interface: 'Microsoft.VisualStudio.Services.Agent.Worker.IJobExtension'
+[2025-11-03 09:06:58Z INFO ReleaseJobExtension] Artifact root path is system.artifactsDirectory: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:58Z INFO ReleaseJobExtension] After prefix Artifact Path Root provide by JobExtension: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:58Z INFO ReleaseJobExtension] Return absolute path after prefix ArtifactPathRoot: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:58Z INFO TaskRunner] Release JobExtension resolved a rooted path:: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:58Z INFO ExtensionManager] Getting extensions for interface: 'Microsoft.VisualStudio.Services.Agent.Worker.IJobExtension'
+[2025-11-03 09:06:58Z INFO ReleaseJobExtension] Artifact root path is system.artifactsDirectory: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:58Z INFO ReleaseJobExtension] After prefix Artifact Path Root provide by JobExtension: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:58Z INFO ReleaseJobExtension] Return absolute path after prefix ArtifactPathRoot: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:58Z INFO TaskRunner] Release JobExtension resolved a rooted path:: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:58Z INFO ExtensionManager] Getting extensions for interface: 'Microsoft.VisualStudio.Services.Agent.Worker.IJobExtension'
+[2025-11-03 09:06:58Z INFO ReleaseJobExtension] Artifact root path is system.artifactsDirectory: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:58Z INFO ReleaseJobExtension] After prefix Artifact Path Root provide by JobExtension: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:58Z INFO ReleaseJobExtension] Return absolute path after prefix ArtifactPathRoot: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:58Z INFO TaskRunner] Release JobExtension resolved a rooted path:: /home/azureuser/myagent/_work/r2/a
+[2025-11-03 09:06:58Z INFO TaskRunner] Environment setup completed - Loaded 0 environment variables
+[2025-11-03 09:06:58Z INFO TaskRunner] Service endpoint processing completed - Found 1 endpoint references
+[2025-11-03 09:06:58Z INFO TaskRunner] Endpoint resolution initiated - Resolving endpoint references
+[2025-11-03 09:06:58Z INFO TaskRunner] Endpoint resolution completed - Resolved 2 endpoints, Endpoints: Azure subscription 1 (48b36301-8ab0-4643-8e5a-831caace9045), SystemVssConnection
+[2025-11-03 09:06:58Z INFO TaskRunner] Secure file processing initiated - Extracting secure file references
+[2025-11-03 09:06:58Z INFO TaskRunner] Secure file processing completed - Found 0 secure file references
+[2025-11-03 09:06:58Z INFO TaskRunner] Secure file resolution initiated - Resolving secure file references
+[2025-11-03 09:06:58Z INFO TaskRunner] Secure file resolution completed - Resolved 0 secure files. Secure Files: 
+[2025-11-03 09:06:58Z INFO TaskRunner] Output variables setup completed - Configured 1 output variables
+[2025-11-03 09:06:58Z INFO NodeHandler] Handler.AfterExecutionContextInitialized _continueAfterCancelProcessTreeKillAttempt = False
+[2025-11-03 09:06:58Z INFO TaskRunner] Handler creation completed - Handler created: NodeHandler
+[2025-11-03 09:06:58Z INFO TaskRunner] Current handler is Node. Trying to determing the SDK version.
+[2025-11-03 09:06:58Z INFO TaskRunner] Node SDK version: 4.13.0. Correlation ID is required: True.
+[2025-11-03 09:06:58Z INFO TaskRunner] Task handler execution initiated - Task: 'deploy', Retry count: 0
+[2025-11-03 09:06:58Z INFO TaskRunner] Standard execution - Running handler without retry
+[2025-11-03 09:06:58Z INFO NodeHandler] AZP_AGENT_IGNORE_VSTSTASKLIB enabled, ignoring fix
+[2025-11-03 09:06:58Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:58Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:58Z INFO HostContext] Well known directory 'Externals': '/home/azureuser/myagent/externals'
+[2025-11-03 09:06:58Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:06:58Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:06:58Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper] Starting process:
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper]   File name: '/home/azureuser/myagent/externals/node20_1/bin/node'
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper]   Arguments: '-v'
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper]   Working directory: '/home/azureuser/myagent/_work'
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper]   ContinueAfterCancelProcessTreeKillAttempt: 'False'
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper]   Sigint timeout: '00:00:07.5000000'
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper]   Sigterm timeout: '00:00:02.5000000'
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper]   Try to use graceful shutdown: False
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper] Updated oom_score_adj to 500 for PID: 2327.
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper] Process started with process id 2327, waiting for process exit.
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper] Exited process 2327 with exit code 0
+[2025-11-03 09:06:58Z INFO ProcessInvokerWrapper] Finished process 2327 with exit code 0, and elapsed time 00:00:00.0064544.
+[2025-11-03 09:06:58Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-11-03 09:06:58Z INFO JobServerQueue] Try to append 1 batches web console lines for record '5e83eabc-15dc-5dcd-3617-51bab1cf5989', success rate: 1/1.
+[2025-11-03 09:06:59Z INFO JobServerQueue] Try to append 1 batches web console lines for record '77e12b80-11e3-5f52-5158-225f5b384192', success rate: 1/1.
+[2025-11-03 09:06:59Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-11-03 09:06:59Z INFO JobServerQueue] Try to upload 1 log files or attachments, success rate: 1/1.
+[2025-11-03 09:07:00Z INFO JobServerQueue] Stop aggressive process web console line queue.
+[2025-11-03 09:07:00Z INFO NodeHandler] Task.json has node20_1 handler data: True node20ResultsInGlibCError = False
+[2025-11-03 09:07:00Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:07:00Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:07:00Z INFO HostContext] Well known directory 'Externals': '/home/azureuser/myagent/externals'
+[2025-11-03 09:07:00Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-11-03 09:07:01Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-11-03 09:07:01Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:07:01Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:07:01Z INFO HostContext] Well known directory 'Externals': '/home/azureuser/myagent/externals'
+[2025-11-03 09:07:01Z INFO ProcessInvokerWrapper] Starting process:
+[2025-11-03 09:07:01Z INFO ProcessInvokerWrapper]   File name: '/home/azureuser/myagent/externals/node20_1/bin/node'
+[2025-11-03 09:07:01Z INFO ProcessInvokerWrapper]   Arguments: '"/home/azureuser/myagent/_work/_tasks/KubernetesManifest_dee316a2-586f-4def-be79-488a1f503dfe/1.264.0/src//run.js"'
+[2025-11-03 09:07:01Z INFO ProcessInvokerWrapper]   Working directory: '/home/azureuser/myagent/_work/r2/a'
+[2025-11-03 09:07:01Z INFO ProcessInvokerWrapper]   Require exit code zero: 'True'
+[2025-11-03 09:07:01Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2025-11-03 09:07:01Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2025-11-03 09:07:01Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2025-11-03 09:07:01Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2025-11-03 09:07:01Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2025-11-03 09:07:01Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2025-11-03 09:07:01Z INFO ProcessInvokerWrapper]   ContinueAfterCancelProcessTreeKillAttempt: 'False'
+[2025-11-03 09:07:01Z INFO ProcessInvokerWrapper]   Sigint timeout: '00:00:07.5000000'
+[2025-11-03 09:07:01Z INFO ProcessInvokerWrapper]   Sigterm timeout: '00:00:02.5000000'
+[2025-11-03 09:07:01Z INFO ProcessInvokerWrapper]   Try to use graceful shutdown: False
+[2025-11-03 09:07:01Z INFO ProcessInvokerWrapper] Updated oom_score_adj to 500 for PID: 2328.
+[2025-11-03 09:07:01Z INFO ProcessInvokerWrapper] Process started with process id 2328, waiting for process exit.
+[2025-11-03 09:07:03Z INFO JobServerQueue] Try to append 1 batches web console lines for record '77e12b80-11e3-5f52-5158-225f5b384192', success rate: 1/1.
+[2025-11-03 09:07:04Z INFO JobServerQueue] Try to append 1 batches web console lines for record '77e12b80-11e3-5f52-5158-225f5b384192', success rate: 1/1.
+[2025-11-03 09:07:05Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:07:05Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-11-03 09:07:05Z INFO ProcessInvokerWrapper] Exited process 2328 with exit code 0
+[2025-11-03 09:07:05Z INFO ProcessInvokerWrapper] Finished process 2328 with exit code 0, and elapsed time 00:00:03.2021879.
+[2025-11-03 09:07:05Z INFO TaskRunner] Task handler execution completed - Task: 'deploy'
+[2025-11-03 09:07:05Z INFO TaskRunner] Core task execution completed successfully - Task: 'deploy'
+[2025-11-03 09:07:05Z INFO TaskRunner] Task information removed from user agent - Task: 'deploy'
+[2025-11-03 09:07:05Z INFO StepsRunner] Step main execution completed successfully: 'deploy'
+[2025-11-03 09:07:05Z INFO StepsRunner] Async command completion wait initiated for step: 'deploy' - Commands: 0
+[2025-11-03 09:07:05Z INFO StepsRunner] Step async command summary [Step:'deploy', TotalCommands:0, CommandResult:]
+[2025-11-03 09:07:05Z INFO StepsRunner] Step result: 'deploy', Result: 
+[2025-11-03 09:07:05Z INFO StepsRunner] Step execution summary - Step: 'deploy', FinalResult: Succeeded
+[2025-11-03 09:07:05Z INFO StepsRunner] RunStepAsync execution completed for step: 'deploy' - Result: Succeeded
+[2025-11-03 09:07:05Z INFO StepsRunner] Step cancellation registration cleanup [Step:'deploy', RegistrationActive:True]
+[2025-11-03 09:07:05Z INFO StepsRunner] Job result unchanged - Step: 'deploy', StepResult: Succeeded, JobResultKept:
+[2025-11-03 09:07:05Z INFO StepsRunner] Task step completion - TaskName:KubernetesManifest, StepIndex:3/3, Result: Succeeded, TaskStage:Main
+[2025-11-03 09:07:05Z INFO StepsRunner] Step iteration loop completed - All 3 steps processed, Final job result: 
+[2025-11-03 09:07:05Z INFO JobRunner] Step execution pipeline completed successfully - all job steps finished execution
+[2025-11-03 09:07:05Z INFO JobRunner] Finalize job.
+[2025-11-03 09:07:05Z INFO ExecutionContext] Logs streaming mode: StreamToServer
+[2025-11-03 09:07:05Z INFO HostContext] Well known directory 'Bin': '/home/azureuser/myagent/bin'
+[2025-11-03 09:07:05Z INFO HostContext] Well known directory 'Root': '/home/azureuser/myagent'
+[2025-11-03 09:07:05Z INFO HostContext] Well known directory 'Work': '/home/azureuser/myagent/_work'
+[2025-11-03 09:07:05Z INFO ReleaseJobExtension] Total accessible running process: 113.
+[2025-11-03 09:07:05Z INFO JobRunner] Job result after all job steps finish: Succeeded
+[2025-11-03 09:07:05Z INFO JobRunner] Completing the job execution context.
+[2025-11-03 09:07:05Z INFO JobRunner] Job finalization initiated - Job: 'Agent job', JobId: 0c17f6f6-e005-570f-bbb0-c33762bd93bf
+[2025-11-03 09:07:05Z INFO JobRunner] Job result calculation completed - Final result: Succeeded
+[2025-11-03 09:07:05Z INFO JobRunner] Shutting down the job server queue.
+[2025-11-03 09:07:05Z INFO JobServerQueue] Fire signal to shutdown all queues.
+[2025-11-03 09:07:05Z INFO JobServerQueue] All queue process task stopped.
+[2025-11-03 09:07:06Z INFO JobServerQueue] Try to append 1 batches web console lines for record '77e12b80-11e3-5f52-5158-225f5b384192', success rate: 1/1.
+[2025-11-03 09:07:06Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'da6ddc24-9a71-4b28-9e09-b457fad95d9f', success rate: 1/1.
+[2025-11-03 09:07:06Z INFO JobServerQueue] Try to append 1 batches web console lines for record '0c17f6f6-e005-570f-bbb0-c33762bd93bf', success rate: 1/1.
+[2025-11-03 09:07:06Z INFO JobServerQueue] Web console line queue drained.
+[2025-11-03 09:07:06Z INFO JobServerQueue] Uploading 3 files in one shot.
+[2025-11-03 09:07:08Z INFO JobServerQueue] Try to upload 3 log files or attachments, success rate: 3/3.
+[2025-11-03 09:07:08Z INFO JobServerQueue] File upload queue drained.
+[2025-11-03 09:07:08Z INFO JobServerQueue] Timeline update queue drained.
+[2025-11-03 09:07:08Z INFO JobServerQueue] All queue process tasks have been stopped, and all queues are drained.
+[2025-11-03 09:07:08Z INFO JobRunner] Job extension finalization completed - Job server queue shutdown successful
+[2025-11-03 09:07:08Z INFO TempDirectoryManager] Cleaning agent temp folder: /home/azureuser/myagent/_work/_temp
+[2025-11-03 09:07:08Z INFO JobRunner] Resource disposal completed - Temporary directory cleanup finished
+[2025-11-03 09:07:08Z INFO JobRunner] Timeline record updates initiated - Raising job completed event for JobId: 0c17f6f6-e005-570f-bbb0-c33762bd93bf
+[2025-11-03 09:07:08Z INFO JobRunner] Raising job completed event.
+[2025-11-03 09:07:08Z INFO JobRunner] Timeline record updates - Attempting completion event with retry limit: 5
+[2025-11-03 09:07:08Z INFO JobRunner] Timeline record updates completed - Job completed event raised successfully - Final result: Succeeded
+[2025-11-03 09:07:08Z INFO JobRunner] Job server queue shutdown completed - all resources cleaned up successfully
+[2025-11-03 09:07:08Z INFO Worker] Worker process termination initiated - Cancelling channel communication
+[2025-11-03 09:07:08Z INFO Worker] JobRunner completion detected - Job execution finished with result: 100
+[2025-11-03 09:07:08Z INFO Program] Worker process entry point completed [ExitCode:100]
