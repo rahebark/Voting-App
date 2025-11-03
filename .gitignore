@@ -1,3 +1,44 @@
+# ==============================
+#  Git Ignore for DevOps AKS Project
+# ==============================
+
+# Ignore Azure DevOps agent work folders
+_work/
+*/_work/
+
+# Ignore build outputs and temp files
+*.log
+*.tmp
+*.bak
+*.swp
+*.pid
+__pycache__/
+.env
+.DS_Store
+
+# Ignore Node / Python / Container artifacts
+node_modules/
+dist/
+build/
+venv/
+.pytest_cache/
+
+# Ignore Docker build files (if generated locally)
+*.tar
+*.tar.gz
+
+# Ignore Visual Studio Code or IDE settings
+.vscode/
+.idea/
+*.code-workspace
+
+# Ignore large binaries and Azure agent dependencies
+externals/
+vsts-agent-linux-x64-*.tar.gz
+
+# Ignore OS and cache files
+Thumbs.db
+.cache/
 
 externals/
 vsts-agent-linux-x64-*.tar.gz
